@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="only light">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Biodata & Portofolio · Digital Marketing PT DAS 2026</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+
+/* Layout: peta level di kiri (strip horizontal di HP), kartu misi di tengah; ruang fasilitator = halaman terpisah dalam tautan yang sama */
+:root{
+  --bg:#F1F6EE; --paper:#FFFFFF; --paper-2:#F7FBF4; --ink:#1B261C; --muted:#55635A; --line:#D6E4D0;
+  --brand:#2E6B33; --brand-ink:#1E4D22; --amber:#2E6B33; --gold:#E2EEDA; --soft:#E3F0DE; --soft-amber:#EDF5E8;
+  --ok:#2F7A55; --ok-soft:#E3F2EA; --warn:#A35F00; --warn-soft:#FDF0DA; --shadow:0 1px 2px rgba(20,50,25,.06),0 8px 28px rgba(20,50,25,.07);
+  --f-display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --f-body:"Source Sans 3","Segoe UI",system-ui,-apple-system,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --r:18px; --rs:11px;
+}
+
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--brand-ink)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* ── Header band ── */
+.band{background:#2E6B33;color:#F1F6EE;position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;right:-60px;top:-80px;width:340px;height:340px;border-radius:50%;border:44px solid rgba(255,255,255,.06)}
+.band .wrap{padding-block:22px 26px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;position:relative;z-index:1}
+.logo{background:#fff;border-radius:14px;padding:6px 10px;display:grid;place-items:center;flex:none;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.logo img{height:46px;width:auto;display:block}
+.band .tt{flex:1;min-width:220px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.85}
+.band h1{font-size:clamp(26px,4.4vw,40px);font-weight:800;margin-top:2px;letter-spacing:-.02em;color:#F1F6EE}
+.band p{margin:4px 0 0;opacity:.9;font-size:15px}
+.band-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.pill-glass{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff}
+.pill-glass .dot{width:8px;height:8px;border-radius:50%;background:#7CF0B0;box-shadow:0 0 0 3px rgba(124,240,176,.25)}
+.btn-ghost-w{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.btn-ghost-w:hover{background:rgba(255,255,255,.12)}
+
+/* ── XP bar ── */
+.xp{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.xp .wrap{padding-block:10px;display:flex;gap:14px;align-items:center}
+.xp-track{flex:1;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.xp-fill{height:100%;width:0;border-radius:99px;background:var(--brand);transition:width .5s cubic-bezier(.3,1.3,.6,1)}
+.xp-num{font:600 13px var(--f-mono);color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.xp-badge{font-family:var(--f-display);font-weight:800;font-size:14px;color:var(--brand);white-space:nowrap}
+
+/* ── Main layout ── */
+.main{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;padding-block:28px 60px}
+@media (max-width:860px){.main{grid-template-columns:minmax(0,1fr);gap:16px;padding-block:16px 48px}}
+.map{display:flex;flex-direction:column;gap:8px;position:sticky;top:76px;align-self:start}
+.map-h{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--muted);margin:0 0 4px 4px}
+.lvl{display:flex;gap:12px;align-items:center;text-align:left;width:100%;background:transparent;border:1px solid transparent;border-radius:14px;padding:10px 12px}
+.lvl:hover:not([disabled]){background:var(--paper)}
+.lvl .ic{width:38px;height:38px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--paper);border:1px solid var(--line);color:var(--muted);font:800 15px var(--f-display)}
+.lvl .ic svg{width:18px;height:18px}
+.lvl .lb{min-width:0}
+.lvl .lb b{display:block;font-size:15px;line-height:1.2}
+.lvl .lb small{color:var(--muted);font-size:12.5px}
+.lvl[disabled]{opacity:.55;cursor:not-allowed}
+.lvl.done .ic{background:var(--ok-soft);color:var(--ok);border-color:transparent}
+.lvl.cur{background:var(--paper);border-color:var(--line);box-shadow:var(--shadow)}
+.lvl.cur .ic{background:var(--brand);color:#fff;border-color:transparent}
+.map-note{margin-top:10px;font-size:13px;color:var(--muted);padding:12px 14px;border-radius:14px;background:var(--soft-amber)}
+@media (max-width:860px){
+  .map{position:static;flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:4px;scrollbar-width:none}
+  .map::-webkit-scrollbar{display:none}
+  .map-h,.map-note{display:none}
+  .lvl{flex:none;width:auto;padding:6px 10px 6px 6px}
+  .lvl .lb small{display:none}
+  .lvl .lb b{font-size:13.5px}
+  .lvl .ic{width:30px;height:30px;border-radius:9px;font-size:13px}
+}
+
+/* ── Mission card ── */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);min-width:0}
+.card-h{padding:26px 28px 18px;border-bottom:1px dashed var(--line);display:flex;gap:16px;align-items:flex-start}
+.card-h .num{font:800 13px var(--f-mono);color:var(--brand);background:var(--soft);border-radius:8px;padding:4px 8px;white-space:nowrap}
+.card-h h2{font-size:clamp(22px,3vw,30px);font-weight:800}
+.card-h p{margin:6px 0 0;color:var(--muted);max-width:62ch}
+.card-b{padding:22px 28px 8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 22px}
+.card-f{padding:18px 28px 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+@media (max-width:640px){.card-h,.card-b,.card-f{padding-left:18px;padding-right:18px}.card-b{grid-template-columns:minmax(0,1fr)}}
+.f{display:flex;flex-direction:column;gap:7px;min-width:0}
+.f.full{grid-column:1/-1}
+.f > label,.f .lbl{font-weight:600;font-size:15px;line-height:1.35}
+.f .req{color:var(--brand);margin-left:3px}
+.f .hint{font-size:13px;color:var(--muted);margin-top:-3px}
+.in{width:100%;border:1.5px solid var(--line);background:var(--paper-2);border-radius:var(--rs);padding:11px 13px;transition:border-color .15s,box-shadow .15s}
+.in:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 4px color-mix(in srgb,var(--amber) 22%,transparent);background:var(--paper)}
+textarea.in{min-height:96px;resize:vertical;line-height:1.5}
+.f.err .in,.f.err .chips,.f.err .scale{border-color:var(--brand)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 18%,transparent);border-radius:var(--rs)}
+.f.err .lbl,.f.err > label{color:var(--brand)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;border:1.5px solid transparent}
+.chip{border:1.5px solid var(--line);background:var(--paper-2);border-radius:999px;padding:7px 14px;font-size:14.5px;font-weight:500;transition:transform .12s,background .15s}
+.chip:hover{border-color:var(--amber)}
+.chip:active{transform:scale(.96)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.scale{display:flex;gap:6px;flex-wrap:wrap;border:1.5px solid transparent}
+.sc{width:40px;height:40px;border-radius:11px;border:1.5px solid var(--line);background:var(--paper-2);font:700 15px var(--f-mono);font-variant-numeric:tabular-nums}
+.sc:hover{border-color:var(--amber)}
+.sc.on{background:var(--brand);color:#fff;border-color:transparent}
+.sc-ends{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);max-width:470px}
+.mission{border:1.5px solid var(--line);background:var(--paper-2);border-radius:16px;padding:16px}
+.mission.star{background:var(--paper-2);border-color:#2E6B33}
+.mission .tag{display:inline-block;font:700 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin-bottom:2px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:15px;padding:14px;border-radius:14px;background:var(--paper-2);border:1.5px solid var(--line)}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--brand);flex:none}
+
+/* repeater */
+.rep{display:flex;flex-direction:column;gap:10px}
+.rep-row{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr)) 36px;gap:8px;align-items:start;padding:12px;border-radius:14px;background:var(--paper-2);border:1px solid var(--line)}
+.rep-row .in{background:var(--paper);padding:9px 11px;font-size:15px}
+.rep-row .wide{grid-column:1/-2}
+.rep-row .x{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--muted);font-size:18px;line-height:1}
+.rep-row .x:hover{color:var(--brand);border-color:var(--brand)}
+.rep-add{align-self:flex-start;border:1.5px dashed var(--amber);color:var(--warn);background:transparent;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
+.rep-add:hover{background:var(--soft-amber)}
+@media (max-width:640px){.rep-row{grid-template-columns:minmax(0,1fr) 36px}.rep-row > :not(.x){grid-column:1}.rep-row .x{grid-column:2;grid-row:1}}
+
+.btn{border:0;border-radius:999px;padding:12px 22px;font-weight:700;font-size:15.5px;display:inline-flex;align-items:center;gap:8px;transition:transform .12s,filter .15s}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--brand);color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--brand) 30%,transparent)}
+.btn-p:hover{filter:brightness(1.07)}
+.btn-s{background:var(--paper-2);border:1.5px solid var(--line);color:var(--ink)}
+.btn-s:hover{border-color:var(--amber)}
+.btn-ok{background:var(--ok);color:#fff}
+.btn-sm{padding:8px 14px;font-size:14px}
+.btn-danger{background:transparent;border:1.5px solid var(--line);color:var(--brand)}
+.btn-danger.arm{background:var(--brand);color:#fff;border-color:var(--brand)}
+.foot-note{font-size:13px;color:var(--muted)}
+
+/* unlock overlay */
+.unlock{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;z-index:40}
+.unlock .u{background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:20px;padding:18px 24px;display:flex;gap:14px;align-items:center;transform:scale(.7);opacity:0;transition:transform .35s cubic-bezier(.3,1.5,.6,1),opacity .25s}
+.unlock.show .u{transform:scale(1);opacity:1}
+.unlock .u .ic{width:46px;height:46px;border-radius:14px;background:var(--brand);display:grid;place-items:center;color:#fff}
+.unlock .u b{font-family:var(--f-display);font-size:19px;display:block}
+.unlock .u small{color:var(--muted)}
+
+/* done */
+.donecard{padding:34px 28px;text-align:left;display:grid;gap:18px}
+@media (max-width:640px){.donecard{padding:24px 18px}}
+.donecard h2{font-size:clamp(26px,4vw,38px)}
+.codebox{font:500 12.5px/1.5 var(--f-mono);width:100%;min-height:120px;word-break:break-all;border:1.5px dashed var(--amber);background:var(--soft-amber);border-radius:14px;padding:14px;resize:vertical;color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.bdg{display:inline-flex;gap:6px;align-items:center;padding:6px 12px;border-radius:999px;background:var(--ok-soft);color:var(--ok);font-weight:700;font-size:13.5px}
+.bdg svg{width:14px;height:14px}
+
+.toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--ink);color:var(--paper);padding:11px 18px;border-radius:999px;font-weight:600;font-size:14.5px;opacity:0;transition:.25s;z-index:50;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:45}
+
+/* ── Facilitator room ── */
+.dash{padding-block:26px 60px;display:grid;gap:20px}
+.gate{max-width:420px;margin:30px auto;padding:28px;display:grid;gap:14px}
+.dash-top{display:flex;gap:14px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.dash-top h2{font-size:clamp(24px,3.4vw,32px);font-weight:800}
+.dash-top p{margin:4px 0 0;color:var(--muted)}
+.import{padding:18px;display:grid;gap:10px}
+.import textarea{min-height:76px;font:500 13px var(--f-mono)}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{padding:14px 16px;border-radius:14px;background:var(--paper);border:1px solid var(--line)}
+.stat b{font:800 26px var(--f-display);display:block;font-variant-numeric:tabular-nums}
+.stat small{color:var(--muted);font-size:13px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.filters .in{max-width:260px;padding:8px 12px}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.pc{padding:16px;display:grid;gap:10px;text-align:left;cursor:pointer;transition:transform .15s,border-color .15s}
+.pc:hover{transform:translateY(-2px);border-color:var(--amber)}
+.pc-top{display:flex;gap:10px;align-items:center}
+.av{width:42px;height:42px;border-radius:13px;flex:none;display:grid;place-items:center;font:800 16px var(--f-display);color:#fff;background:var(--brand)}
+.pc-top b{display:block;font-size:16px;line-height:1.2}
+.pc-top small{color:var(--muted);font-size:13px}
+.kat{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:700;background:var(--soft);color:var(--brand-ink)}
+.pc q{font-style:italic;color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.flags{display:flex;gap:6px;flex-wrap:wrap}
+.fl{font-size:12px;font-weight:700;padding:3px 8px;border-radius:7px;background:var(--warn-soft);color:var(--warn)}
+.fl.g{background:var(--ok-soft);color:var(--ok)}
+.empty{padding:36px 24px;text-align:center;display:grid;gap:10px;justify-items:center;color:var(--muted)}
+.empty b{color:var(--ink);font-family:var(--f-display);font-size:20px}
+
+/* detail */
+.det-h{padding:24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.det-h .av{width:64px;height:64px;font-size:24px;border-radius:18px}
+.det-h h2{font-size:clamp(22px,3vw,30px)}
+.det-h .meta{color:var(--muted);font-size:14.5px}
+.hl{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}
+@media (max-width:820px){.hl{grid-template-columns:minmax(0,1fr)}}
+.hl .card{padding:20px}
+.hl h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-family:var(--f-body);font-weight:700;margin-bottom:10px}
+.sp{font-family:var(--f-display);font-size:clamp(20px,2.6vw,26px);font-weight:800;line-height:1.2;color:var(--brand)}
+.sp-why{margin-top:6px;color:var(--ink)}
+.kv{display:grid;gap:12px;margin-top:14px}
+.kv div small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.meter{display:grid;grid-template-columns:150px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:14px;margin-bottom:9px}
+.meter .t{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.meter .t i{display:block;height:100%;border-radius:99px;background:var(--brand)}
+.meter .t i.low{background:var(--warn)}
+.meter span{font:600 13px var(--f-mono);text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.sec{padding:20px 24px}
+.sec h3{font-size:19px;margin-bottom:12px;display:flex;gap:10px;align-items:center}
+.sec h3 .num{font:800 12px var(--f-mono);color:var(--brand);background:var(--soft);border-radius:7px;padding:3px 7px}
+.qa{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:4px 18px;padding:10px 0;border-top:1px solid var(--line)}
+.qa:first-of-type{border-top:0}
+.qa dt{color:var(--muted);font-size:14px}
+.qa dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.qa dd.nil{color:var(--muted)}
+@media (max-width:640px){.qa{grid-template-columns:minmax(0,1fr)}}
+.tbl-wrap{overflow-x:auto}
+table.mini{border-collapse:collapse;font-size:14px;width:100%;min-width:420px}
+table.mini th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:4px 8px 6px 0;font-weight:700}
+table.mini td{padding:6px 8px 6px 0;border-top:1px solid var(--line);vertical-align:top}
+.probe{padding:20px 24px;background:var(--soft);border:1px solid var(--line);border-radius:var(--r)}
+.probe h3{font-size:19px;margin-bottom:6px}
+.probe ul{margin:8px 0 0;padding-left:20px;display:grid;gap:6px}
+/* kode tersimpan & pemulihan */
+.codebanner{display:flex;gap:10px 14px;align-items:center;flex-wrap:wrap;padding:12px 16px;margin-bottom:14px;border-radius:14px;background:var(--ok-soft);border:1px solid color-mix(in srgb,var(--ok) 35%,transparent);font-size:14.5px}
+.codebanner b{color:var(--ok)}
+.codebanner span{flex:1;min-width:200px}
+.savednote{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:var(--ok);background:var(--ok-soft);border-radius:12px;padding:10px 14px}
+.savednote.bad{color:var(--warn);background:var(--warn-soft)}
+.savednote svg{width:16px;height:16px;flex:none}
+.restore{margin-top:14px;font-size:14.5px;color:var(--muted);display:grid;gap:10px}
+.restore textarea{min-height:80px;font:500 13px var(--f-mono)}
+.linkbtn{background:none;border:0;padding:0;color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.pwrow{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
+.pwrow input{accent-color:var(--brand);width:16px;height:16px}
+/* footer: © GOOL Talent Lab (tautan ke landing page) + gembok samar di kanan bawah */
+.sitefoot{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;color:var(--muted);font-size:13.5px;padding-block:8px 28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sitefoot .copy{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.brandlink{display:inline-flex;align-items:center;gap:7px;padding:7px 14px 7px 9px;border-radius:999px;background:#121724;border:1px solid #334059;color:#EAEEF6;font:600 14px var(--f-body);box-shadow:0 4px 14px rgba(10,13,20,.18);transition:transform .15s,box-shadow .15s,border-color .15s}
+.brandlink b{font:800 15px var(--f-display);letter-spacing:.04em;color:#F4C15C}
+.brandlink svg{width:20px;height:20px;flex:none}
+.brandlink:hover{transform:translateY(-2px);border-color:#D89A3E;box-shadow:0 8px 22px rgba(216,154,62,.28)}
+.roomlink{justify-self:end;background:none;border:0;padding:6px;border-radius:8px;color:var(--muted);opacity:.35;display:grid;place-items:center}
+.roomlink:hover,.roomlink:focus-visible{opacity:1}
+.roomlink svg{width:14px;height:14px}
+/* landing page GOOL di layar penuh */
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ── tambahan PT DAS ── */
+.logo.txt{padding:8px 12px;font:800 15px/1.05 var(--f-display);color:#1B4720;text-align:center}
+.logo.txt small{display:block;font:700 10px var(--f-body);letter-spacing:.12em;color:#8F6208}
+.cnt{font-size:12.5px;color:var(--muted);margin-top:-2px}
+.cnt.ok{color:var(--ok);font-weight:600}
+.prs{display:grid;gap:8px}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:stretch}
+.pr-o{border:1.5px solid var(--line);background:var(--paper-2);border-radius:14px;padding:11px 13px;text-align:left;font-size:14.5px;line-height:1.35;transition:transform .12s,background .15s,border-color .15s}
+.pr-o:hover{border-color:var(--amber)}
+.pr-o:active{transform:scale(.98)}
+.pr-o.on{background:var(--brand);border-color:transparent;color:#fff;box-shadow:0 6px 16px color-mix(in srgb,var(--brand) 25%,transparent)}
+.pr-x{align-self:center;font:700 11px var(--f-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+@media (max-width:560px){.pr{grid-template-columns:minmax(0,1fr)}.pr-x{justify-self:center}}
+.rk{display:grid;gap:8px}
+.rk-o{display:flex;gap:10px;align-items:center;text-align:left;border:1.5px solid var(--line);background:var(--paper-2);border-radius:14px;padding:10px 12px;font-size:14.5px;line-height:1.35}
+.rk-o:hover{border-color:var(--amber)}
+.rk-o .no{width:30px;height:30px;flex:none;border-radius:10px;display:grid;place-items:center;font:800 14px var(--f-mono);background:var(--paper);border:1.5px dashed var(--line);color:var(--muted)}
+.rk-o.on{border-color:var(--brand);background:var(--soft)}
+.rk-o.on .no{background:var(--brand);border:0;color:#fff}
+.mx{display:grid;gap:8px}
+.mx-r{padding:10px 12px;border-radius:14px;background:var(--paper-2);border:1px solid var(--line)}
+.mx-r.done{border-color:color-mix(in srgb,var(--ok) 40%,var(--line))}
+.mx-t{font-weight:600;font-size:14.5px;margin-bottom:7px;display:block}
+.mx-b{display:flex;flex-wrap:wrap;gap:6px}
+.mx-b .chip{padding:5px 11px;font-size:13.5px}
+.gd{overflow-x:auto}
+.gd table{border-collapse:separate;border-spacing:5px;min-width:330px}
+.gd th{font:700 12px var(--f-mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.gd td button{width:44px;height:38px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper-2);font-size:16px}
+.gd td button.on{background:var(--brand);border-color:transparent;color:#fff}
+.gd th.rh{text-align:left;padding-right:6px}
+.scene{border-left:0;background:var(--paper-2);border:1.5px dashed var(--line);border-radius:14px;padding:12px 14px;font-size:15px;margin-bottom:4px}
+.f.scen .chips{flex-direction:column;align-items:stretch}
+.f.scen .chip{border-radius:14px;text-align:left;padding:10px 14px}
+.trust{font-size:13.5px;color:var(--ok);background:var(--ok-soft);border-radius:12px;padding:10px 14px;margin:0 28px 4px}
+@media (max-width:640px){.trust{margin:0 18px 4px}}
+.jcard{border-radius:20px;padding:22px;color:#F5FAF2;background:#2E6B33;display:grid;gap:8px;box-shadow:0 14px 34px rgba(18,48,22,.28)}
+.jcard small{opacity:.8;letter-spacing:.14em;text-transform:uppercase;font-weight:700;font-size:11.5px}
+.jcard h3{font-size:26px;color:#fff}
+.jcard q{font-style:italic;font-size:16px;opacity:.95}
+.jcard .jt{display:flex;flex-wrap:wrap;gap:6px}
+.jcard .jt span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:600}
+/* gate di ruang fasilitator */
+.gt{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:12.5px;padding:4px 10px;border-radius:999px}
+.gt.H{background:var(--ok-soft);color:var(--ok)}
+.gt.K{background:var(--warn-soft);color:var(--warn)}
+.gt.M{background:var(--soft);color:var(--brand)}
+.gi{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.gi:first-of-type{border-top:0}
+.gi .d{width:22px;height:22px;border-radius:50%;margin-top:2px;background:var(--ok-soft);border:2px solid var(--ok)}
+.gi .d.on{background:var(--brand);border-color:var(--brand)}
+.gi small{display:block;color:var(--muted);font-size:13px}
+.pill-s{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--paper-2);border:1px solid var(--line)}
+/* daftar pertanyaan / cetak */
+.dp{max-width:980px;margin:0 auto;padding:26px 16px 60px;display:grid;gap:18px}
+.dp h2{font-size:28px}
+.dp h3{font-size:20px;margin:6px 0}
+.dp p{margin:0}
+.dp table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--paper)}
+.dp th{background:#2E6B33;color:#fff;text-align:left;padding:7px 8px;font-size:12.5px}
+.dp td{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top}
+.dp .lvh{background:var(--soft);font-weight:800;font-family:var(--f-display);font-size:15px;color:var(--brand-ink)}
+.dp .asp{font:700 11.5px var(--f-mono);color:var(--brand);white-space:nowrap}
+.dp .opt{color:var(--muted);font-size:12.5px;display:block;margin-top:3px}
+.dp .box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.dp ul,.dp ol{margin:6px 0 0;padding-left:20px}
+.dp li{margin:3px 0}
+.noprint{}
+@media print{
+  @page{size:A4;margin:14mm 12mm}
+  body{background:#fff;font-size:12px}
+  body:not(.pr-detail) .band,body:not(.pr-detail) .sitefoot,.noprint,#vForm,#vDone{display:none!important}
+  body.pr-list #vRoom{display:none!important}
+  .dp{padding:0;max-width:none}
+  .dp table{font-size:10.5px}
+  .dp tr{break-inside:avoid}
+  .dp h2,.dp h3{break-after:avoid}
+  .dp .box{break-inside:avoid}
+}
+
+
+/* ── logo & foto ── */
+.logos{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:6px 12px;box-shadow:0 4px 16px rgba(0,0,0,.18);flex:none}
+.logos i{width:1px;height:34px;background:#DCE5D8}.logos .l-d{height:28px}.logos .l-j{height:44px}.logos .l-s{height:46px}
+@media (max-width:520px){.logos{gap:7px;padding:5px 9px}.logos .l-d{height:20px}.logos .l-j{height:32px}.logos .l-s{height:34px}.logos i{height:26px}}
+.phx{border:1.5px dashed color-mix(in srgb,var(--amber) 55%,var(--line));border-radius:16px;padding:14px;background:var(--paper-2)}
+.phx.over{border-color:var(--brand);background:var(--soft)}
+.ph-empty,.ph-saved,.ph-edit{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:start}
+.ph-edit{grid-template-columns:minmax(0,260px) minmax(0,1fr)}
+@media (max-width:560px){.ph-empty,.ph-saved,.ph-edit{grid-template-columns:minmax(0,1fr)}.ph-empty .ph-ex{max-width:120px}.ph-saved .ph-big{max-width:170px}}
+.ph-ex{position:relative;aspect-ratio:4/5;border-radius:14px;background:var(--paper);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center}
+.ph-ex svg{position:absolute;inset:0;width:100%;height:100%}.ph-ex span{font-size:44px;margin-top:-18%}
+.ph-side{display:grid;gap:10px;min-width:0}.ph-side small{color:var(--muted);font-size:13px;line-height:1.45}
+.ph-tips{display:flex;flex-wrap:wrap;gap:6px}.ph-tips span{font-size:13px;font-weight:600;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.ph-btns{display:flex;flex-wrap:wrap;gap:10px}.ph-btns .btn{flex:1 1 180px;justify-content:center;padding:14px 18px;font-size:16px}
+.ph-btns.sm .btn{flex:0 1 auto;padding:8px 14px;font-size:14px}
+.ph-pick{position:relative;overflow:hidden;cursor:pointer}.ph-pick input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:0;width:100%}
+.ph-big{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;box-shadow:var(--shadow);display:block}
+.ph-ok{display:flex;gap:7px;align-items:center;color:var(--ok);font-size:15.5px}.ph-ok svg{width:18px;height:18px}
+.ph-stage{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;touch-action:none;cursor:grab;background:#222;box-shadow:var(--shadow)}
+.ph-stage canvas,.ph-stage .ph-guide{position:absolute;inset:0;width:100%;height:100%;display:block}.ph-guide{pointer-events:none}
+.ph-zoom{display:flex;gap:10px;align-items:center;font-size:13.5px;font-weight:600;color:var(--muted)}.ph-zoom input{flex:1;accent-color:var(--brand)}
+.ph-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ph-q{display:flex;flex-wrap:wrap;gap:6px}.ph-q span{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--ok-soft);color:var(--ok)}.ph-q span.w{background:var(--warn-soft);color:var(--warn)}
+.ph-busy{display:flex;gap:10px;align-items:center;justify-content:center;padding:34px;font-weight:600;color:var(--muted)}
+.spin{width:22px;height:22px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--brand);animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.ph-err{font-size:14px;font-weight:600;color:var(--brand);background:var(--soft);border-radius:10px;padding:9px 12px}
+.skipbtn{align-self:flex-start;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600;color:var(--muted)}
+.skipbtn:hover{border-color:var(--amber);color:var(--ink)}
+.jcard{grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:18px}.jcard .jph{grid-row:1/span 4;width:96px;aspect-ratio:4/5;object-fit:cover;border-radius:14px;border:3px solid rgba(255,255,255,.6)}
+.jcard>*:not(.jph){grid-column:2}
+.hdrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--muted)}
+.pc-top img.av,.det-h img.av{object-fit:cover;padding:0;background:var(--line)}
+.crisis{background:var(--brand);color:#fff;border-radius:14px;padding:12px 16px;font-weight:600}
+.keybox{display:grid;gap:8px}
+@media print{.toast,canvas#fx{display:none!important}}
+.cnote{margin:0 0 8px;font-size:14px;line-height:1.5;color:var(--muted);background:var(--ok-soft);border-radius:12px;padding:11px 14px}
+
+.lg-btn{border:0;background:none;padding:0;margin:0;cursor:pointer;display:grid;place-items:center;border-radius:8px}.lg-btn:focus-visible{outline:3px solid var(--brand)}
+.anl .narasi{margin:0 0 12px;line-height:1.6}.anlt td{font-size:13.5px}.anlt ul{margin:0;padding-left:16px}.ind{display:inline-block;color:#fff;font:800 11px var(--f-mono);letter-spacing:.06em;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.small-m{font-size:12.5px;color:var(--muted);margin:10px 0 0}.pr-head,.pronly,.pronly2{display:none}
+.abs{display:grid;gap:10px}.ab{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper-2);break-inside:avoid}
+.ab-h{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}.ab-h b{font:800 16px var(--f-display)}.ab-h .sk{margin-left:auto;font-size:13px;color:var(--muted)}
+.ab-g{display:grid;grid-template-columns:1.35fr 1fr 1.15fr;gap:14px;font-size:14px;line-height:1.5}.ab-g small{display:block;font:700 11px var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}.ab-g ul{margin:0;padding-left:16px}
+@media (max-width:760px){.ab-g{grid-template-columns:1fr}}
+.ab-n{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px;min-height:46px;font-size:12.5px;color:var(--muted)}
+@media print{
+ body.pr-detail .band,body.pr-detail .sitefoot,body.pr-detail .noprint,body.pr-detail #vForm,body.pr-detail #vDone,body.pr-detail #vList,body.pr-detail .toast{display:none!important}
+ body.pr-detail #vRoom{display:block!important}body.pr-detail .dash{padding:0;gap:10px}
+ body.pr-detail .pr-head{display:flex;gap:16px;align-items:center;border-bottom:3px solid #2E6B33;padding-bottom:8px;margin-bottom:6px}
+ body.pr-detail .pr-head .logos{box-shadow:none;padding:0}body.pr-detail .pr-head b{display:block;font:800 17px var(--f-display)}body.pr-detail .pr-head small{color:#55635A}
+ body.pr-detail .pronly{display:table-cell;width:70px;border-left:1px dashed #ccc}body.pr-detail .pronly2{display:block}body.pr-detail .ab-h .sk{display:inline}body.pr-detail .ab-g{font-size:12.5px}
+ body.pr-detail .card{box-shadow:none;break-inside:avoid}body.pr-detail .sec{break-inside:auto}body.pr-detail .qa{break-inside:avoid}
+ body.pr-detail tr{break-inside:avoid}body.pr-detail .hl{grid-template-columns:1fr 1fr}
+ body.pr-list #vRoom{display:none!important}
+ body.pr-detail{font-size:12px}body.pr-detail .sec,body.pr-detail .hl .card,body.pr-detail .card.sec{break-inside:auto;padding:12px 14px}
+ body.pr-detail .qa{grid-template-columns:40% 60%;padding:4px 0;font-size:11px;gap:2px 12px}body.pr-detail .qa dt{font-size:11px}
+ body.pr-detail .ab{padding:9px 11px}body.pr-detail .ab-g{font-size:11px;gap:10px}body.pr-detail .ab-h b{font-size:14px}body.pr-detail .ab-n{min-height:34px}
+ body.pr-detail .kv{font-size:11.5px;gap:6px;margin-top:8px}body.pr-detail .hl h3{margin-bottom:4px}body.pr-detail .det-h{padding:14px}body.pr-detail .gi{padding:6px 0}body.pr-detail .anl .narasi{font-size:12px}
+}
+body{margin:0}
+.sitefoot{grid-template-columns:1fr auto;text-align:left}.sitefoot>span:first-child{display:none}.sitefoot .copy{white-space:normal}
+.tag{display:inline-block;font:700 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--brand);margin-bottom:2px}
+.chip,.skipbtn{min-height:44px}.skipbtn{padding:8px 14px}
+.pr{border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--paper)}.pr-n{grid-column:1/-1;font:700 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.mx-b{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.mx-b .chip{text-align:center}
+.gd table{min-width:0;width:100%;max-width:420px}.gd td button{width:100%;min-width:52px;height:44px}.gd th.rh{font-size:13px;padding-right:8px}
+.ph-saved .ph-ex{max-width:110px}
+ol.steps{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15.5px}
+[hidden]{display:none!important}
+.sendopts{display:grid;gap:12px}@media(min-width:720px){.sendopts{grid-template-columns:1fr 1fr}}
+.so{border:1.5px solid var(--line);background:var(--paper-2);border-radius:16px;padding:14px 16px;display:grid;gap:8px;align-content:start}
+.so p{margin:0;font-size:15px;color:var(--muted)}
+.so-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:16px}.so-h small{color:var(--muted);font-weight:500}
+.so-n{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--grad-s,#2E6B33);color:#fff;font:800 14px var(--f-display)}
+.so .btn{width:100%;justify-content:center}
+.btn-wa{background:#1FA855;color:#fff;box-shadow:0 8px 20px rgba(31,168,85,.30)}
+.backup{display:grid;gap:8px;font-size:14.5px;color:var(--muted);border:1.5px dashed var(--line);border-radius:14px;padding:12px 14px}
+.bk-row{display:flex;flex-wrap:wrap;gap:8px}
+.sentrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+.cpmodal{position:fixed;inset:0;background:rgba(10,25,12,.55);display:grid;place-items:center;padding:16px;z-index:60}
+.cpbox{background:var(--paper);border-radius:20px;padding:20px;max-width:560px;width:100%;display:grid;gap:10px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.cpbox h3{margin:0}.cpbox p{margin:0;color:var(--muted)}.cpbox .codebox{min-height:120px;user-select:text;-webkit-user-select:text}
+.openhint{border:1.5px solid #C98A16;background:#F3F8EE;border-radius:14px;padding:10px 14px;font-size:14.5px;margin-bottom:12px}
+.openhint.warn{border-color:var(--brand);background:var(--soft);font-weight:600}
+@media print{.cpmodal,.openhint{display:none!important}}
+:root{color-scheme:only light}html,body{background-color:#F2F8EE}.camwrap{position:relative;border-radius:16px;overflow:hidden;background:#111;aspect-ratio:4/3}
+.camwrap video{width:100%;height:100%;object-fit:cover;transform:scaleX(-1);display:block}
+.camguide{position:absolute;left:50%;top:50%;width:46%;aspect-ratio:4/5;transform:translate(-50%,-52%);border:3px dashed rgba(255,255,255,.8);border-radius:45%}
+.autost{border-radius:16px;padding:14px 16px;font-size:15.5px;line-height:1.5}
+.autost.wait{background:#FBF7E8;border:1.5px solid #F2B33D}.autost.ok{background:#E9F8EF;border:1.5px solid #1FA855}.autost.bad{background:var(--soft);border:1.5px solid var(--brand)}
+.autost .btn{margin:6px 0}.linkbtn{background:none;border:0;color:var(--muted);text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;padding:4px 0;justify-self:start}
+/* ═ TEMA GRADASI: marun → merah → jingga (meriah, tetap elegan) ═ */
+:root{--grad:linear-gradient(118deg,#143317 0%,#1E4D22 26%,#2E6B33 56%,#B27A12 80%,#E9A930 100%);
+--grad-s:linear-gradient(118deg,#1B4720,#2E6B33 60%,#C98A16);
+--amber:#C98A16;--gold:#FFC76B;--soft:#E4F0DE;--soft-amber:#EAF3E4;--bg:#F2F8EE}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:radial-gradient(900px 420px at 88% -80px,rgba(233,169,48,.20),transparent 70%),radial-gradient(700px 380px at -10% 0,rgba(30,77,34,.10),transparent 70%),#F2F8EE!important}
+.band,.jcard{background:var(--grad)!important;color:#F5FAF2;box-shadow:0 14px 34px rgba(18,48,22,.28)}
+.band::after{border-color:rgba(255,199,107,.20)!important}
+.band::before{content:"";position:absolute;left:-40px;bottom:-90px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,199,107,.28),transparent 68%);pointer-events:none}
+.btn-p,.btn.btn-p{background:var(--grad-s)!important;box-shadow:0 8px 20px rgba(46,107,51,.32)!important}
+.xp-fill,.meter .t i{background:linear-gradient(90deg,#1E4D22,#2E6B33 55%,#E9A930)!important}
+.chip.on,.sc.on,.pr-o.on,.gd td button.on,.gi .d.on,.lvl.cur .ic,.av,.rk-o.on .no{background:var(--grad-s)!important;border-color:transparent!important}
+.dp th{background:linear-gradient(90deg,#173D1B,#2E6B33)!important}
+h2{border-bottom-color:var(--amber)!important}
+.mission.star{background:linear-gradient(135deg,#F3F8EE,#E4F0DC)!important;border-color:#C98A16!important}
+.mission .tag{color:#A8720F!important}
+.card,.mission{box-shadow:0 6px 22px rgba(30,77,34,.07)}
+.badge,.bdg{border-color:#C4DCB9}
+
+/* ===== PT DAS ===== */
+.logos .l-das{height:54px;width:auto;display:block;background:#fff;border-radius:12px;padding:5px 8px}
+.lg-btn{background:none;border:0;padding:0}
+@media (max-width:640px){.logos .l-das{height:42px}}
+
+:root{--soft-char:#E3EEDF;--char:#2E6B33;--line-2:#C9DBC2;--most-soft:#E7F2E2;--least-soft:#FBE9E7;--brand-deep:#1E4D22}
+.stepper{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}
+.stp{display:inline-flex;align-items:center;gap:7px;padding:6px 12px 6px 6px;border-radius:999px;background:var(--paper-2);border:1px solid var(--line);font-weight:600;font-size:13.5px;color:var(--muted)}
+.stp b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--line);color:var(--ink);font-size:12.5px}
+.stp.cur{border-color:var(--brand);color:var(--ink)}.stp.cur b{background:var(--brand);color:#fff}
+.stp.ok b{background:var(--ok);color:#fff}
+.nv-ex{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:12px;margin:12px 0}
+.nv-ex img{width:220px;max-width:100%;border-radius:10px}.nv-ex p{flex:1;min-width:200px;margin:0}
+.nv-sel{text-align:center;margin:0 0 6px;color:var(--muted)}.nv-sel b{color:var(--brand);font-size:1.25em}
+.nv-clock{font-family:var(--f-mono);font-size:20px}.nv-clock.warn{color:#C0392B}
+.tbar div{background:linear-gradient(90deg,#2E6B33,#E9A930)!important;transition:width .5s linear}
+.nv-endrow{display:flex;justify-content:flex-end;margin-top:10px}
+.krcard{position:relative}
+.kr-pad{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:12px;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.kr-key{font:800 26px var(--f-mono);padding:14px 0;border-radius:14px;border:1.5px solid var(--line-2);background:#fff;color:var(--ink);box-shadow:0 2px 0 var(--line-2)}
+.kr-key.hit{background:var(--brand);color:#fff;transform:translateY(2px);box-shadow:none}
+.kr-fslot.benar{color:#1F7A3A;background:#E3F4E6}.kr-fslot.salah{color:#B3121F;background:#FBE5E7}
+.kr-pindah{position:absolute;inset:0;display:grid;place-items:center;background:rgba(30,77,34,.92);color:#fff;font:800 clamp(40px,10vw,84px) var(--f-display);letter-spacing:.08em;border-radius:inherit;z-index:5}
+.kr-pindah[hidden]{display:none}
+.kr-last{margin-top:8px;font-size:14px;color:var(--muted)}.kr-last .ok{color:#1F7A3A}.kr-last .no{color:#B3121F}
+.kr-focus{min-height:280px}
+.opts.pp .opt{min-height:84px;font-size:17px}
+.mixb{margin-left:auto;font:800 22px var(--f-display);color:var(--brand);background:var(--soft);border-radius:12px;padding:4px 10px;align-self:flex-start}
+.pc-top{display:flex;align-items:center;gap:10px}
+.mixbig{text-align:center;background:var(--soft);border-radius:16px;padding:12px 18px}.mixbig b{display:block;font:800 40px var(--f-display);color:var(--brand)}.mixbig small{color:var(--muted)}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0 12px}
+.kgrid>div{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kgrid small{display:block;color:var(--muted);font-size:12.5px}.kgrid b{display:block;font-size:20px;line-height:1.25}.kgrid span{display:block;font-size:13px;color:var(--muted)}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.dg{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}.dg b{display:block}.dg small{color:var(--muted)}.dg svg{width:100%;max-width:230px}
+.krsvg{width:100%;height:auto;background:var(--paper-2);border-radius:12px;border:1px solid var(--line)}
+.leg{display:flex;gap:16px;font-size:13px;color:var(--muted);margin:4px 0 8px}.leg i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
+table.kt{width:100%;border-collapse:collapse;font-size:14px}table.kt th,table.kt td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}table.kt th{background:var(--soft)}
+.kat{display:inline-block;padding:2px 9px;border-radius:999px;font-weight:700;font-size:12.5px;color:#fff;white-space:nowrap}.kat.k5{background:#1F6B47}.kat.k4{background:#2F7A55}.kat.k3{background:#8A6410}.kat.k2{background:#C2520A}.kat.k1{background:#B3121F}
+.aspg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:10px 0}
+.aspg>div{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.aspg h4{margin:0 0 4px;font-size:15px}.aspg p,.aspg ul{margin:0;font-size:14px}
+.ppgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.ppg h4{margin:6px 0;color:var(--brand)}.ppr{margin-bottom:10px}.pph{display:flex;gap:8px;align-items:center}.pph b{flex:1;font-size:14px}.ppv{font-family:var(--f-mono);font-size:13px}
+.ppbar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:4px 0}.ppbar i{display:block;height:100%;background:#9BB89A}.ppbar i.hi{background:#2E6B33}.ppbar i.lo{background:#C98A16}
+.ppr p{margin:0;font-size:13px;color:var(--muted)}
+.pill-s.hi{background:#2E6B33;color:#fff;border-color:#2E6B33}.pill-s.lo{background:#FBF0DA;color:#8F6208;border-color:#E9C987}
+.krcard .kr-pad{grid-template-columns:repeat(5,1fr)!important;max-width:620px;margin-left:auto;margin-right:auto}
+.krcard .kr-key-nol{grid-column:auto!important}
+
+</style>
+</head>
+<body>
+<noscript><p style="padding:16px;margin:0;background:#FDF0DA;font:16px sans-serif">Halaman ini perlu dibuka di Chrome atau Safari (bukan pratinjau WA). Ketuk menu ⋮ atau Bagikan, lalu pilih Buka di Chrome/Safari.</p></noscript>
+<div id="app">
+  <header class="band">
+    <div class="wrap">
+      <div class="logos"><button type="button" class="lg-btn" id="btnAsesor" title="PT Distribusi Air Santri · Tim Asesor"><img src="data:image/png;base64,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" alt="PT Distribusi Air Santri" class="l-das"></button></div>
+      <div class="tt">
+        <div class="eyebrow">Seleksi MagangHub PT DAS · Digital Marketing 2026</div>
+        <h1 id="hTitle">Biodata & Portofolio Kandidat</h1>
+      </div>
+      <div class="band-actions">
+        <span class="pill pill-glass" id="savePill"><span class="dot"></span><span id="saveTxt">Tersimpan otomatis</span></span>
+        <button class="btn-ghost-w" id="btnRoomBack" type="button" hidden>← Kembali ke biodata</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="vForm">
+    <div class="xp"><div class="wrap">
+      <span class="xp-badge" id="xpBadge">Level 1</span>
+      <div class="xp-track" aria-hidden="true"><div class="xp-fill" id="xpFill"></div></div>
+      <span class="xp-num" id="xpNum">0% · 0 XP</span>
+    </div></div>
+    <div class="wrap main">
+      <nav class="map" id="map" aria-label="Level"></nav>
+      <div style="min-width:0">
+        <div class="openhint" id="openHint">📌 <b>Supaya jawaban tidak hilang:</b> buka tautan ini di <b>Chrome</b> (Android) atau <b>Safari</b> (iPhone), bukan di pratinjau WhatsApp. Jawaban tersimpan otomatis di browser itu; bila tertutup, buka lagi tautan yang sama di browser yang sama.</div>
+<div id="codeBanner" hidden></div>
+        <form class="card" id="card" novalidate></form>
+        
+      </div>
+    </div>
+  </section>
+
+  <section id="vDone" hidden>
+    <div class="wrap" style="padding-block:28px 60px;max-width:820px">
+      <div class="card donecard">
+        <span class="eyebrow" style="color:var(--amber)">Semua pos terisi</span>
+        <h2 id="doneTitle">Mantap! Biodata Anda sudah lengkap.</h2>
+        <div class="jcard" id="jcard"></div>
+        <div class="autost" id="autoSt" hidden></div><div id="manualSend"><p style="margin:0;color:var(--muted)"><b>Cadangan bila penyimpanan otomatis gagal:</b> kirim kode hasil ke <b>Asesor PT DAS</b> lewat WhatsApp panitia. Pilih salah satu cara:</p>
+        <div class="sendopts">
+          <div class="so"><div class="so-h"><span class="so-n">1</span><b>Kirim lewat WhatsApp</b></div>
+            <p>Kode dikirim sebagai <b>file</b>, jadi pasti utuh. Ketuk tombol → pilih <b>WhatsApp</b> → chat <b>Asesor PT DAS</b> → <b>Kirim</b>.</p>
+            <button class="btn btn-wa" type="button" id="btnWA">💬 Kirim file kode lewat WhatsApp</button></div>
+          <div class="so"><div class="so-h"><span class="so-n">2</span><b>Salin kode, kirim manual</b></div>
+            <p>Salin kode, buka chat pribadi Asesor PT DAS, tempel, lalu kirim. Pastikan diakhiri <b>#SELESAI#</b>.</p>
+            <button class="btn btn-p" type="button" id="btnCopy">Salin kode</button></div>
+        </div>
+        <div class="savednote" id="copyStat" hidden></div>
+        <div class="backup"><span><b>Tombol di atas gagal?</b> Simpan kode sebagai file, lalu kirim filenya (📎 → Dokumen):</span>
+          <div class="bk-row"><button class="btn btn-s btn-sm" type="button" id="btnFile">💾 Simpan kode sebagai file</button></div></div>
+        <div class="sentrow" id="sentRow" hidden><button class="btn btn-ok" type="button" id="btnSent">✅ Kode sudah terkirim</button><span>Ketuk ini setelah kode benar-benar terkirim.</span></div>
+        </div><button class="linkbtn" type="button" id="btnShowManual" hidden>Tampilkan cara kirim manual (hanya bila diminta asesor)</button><div class="cpmodal" id="cpModal" hidden><div class="cpbox"><h3>Salin manual dulu, ya</h3>
+          <p id="cpMsg">Aplikasi yang Anda pakai tidak mengizinkan salin otomatis. Caranya: <b>tekan lama</b> kotak di bawah → <b>Pilih semua</b> → <b>Salin</b>.</p>
+          <textarea class="codebox" id="cpBox" readonly></textarea>
+          <div class="bk-row"><button class="btn btn-wa" type="button" id="cpWA">Sudah tersalin, buka WhatsApp Asesor</button><button class="btn btn-s" type="button" id="cpClose">Tutup</button></div></div></div>
+        <div class="badges" id="doneBadges"></div>
+        <div class="savednote bad" id="fotoNanti" hidden><span>📩 Jangan lupa kirim 1 foto formal Anda ke Asesor PT DAS.</span></div>
+        <div class="savednote" id="savedNote"></div>
+        <textarea class="codebox" id="codeBox" readonly aria-label="Kode hasil"></textarea>
+        <div class="row">
+          <button class="btn btn-s" type="button" id="btnBack">Ubah jawaban</button>
+        </div>
+        <div class="hdrow" id="hdRow" hidden><button class="btn btn-s btn-sm" type="button" id="btnHD">📤 Kirim / simpan foto HD</button><span>Opsional, bila panitia meminta foto ukuran besar untuk cetak.</span></div>
+        <div class="hdrow" id="wipeRow" hidden><button class="btn btn-danger btn-sm" type="button" id="btnWipe">Hapus data dari HP ini</button><span>Lakukan bila HP/laptop ini dipakai bersama. Hasil Anda sudah aman di server.</span></div>
+        <p class="foot-note" style="margin:0">Kode tersimpan di perangkat ini. Bila Anda mengubah jawaban sebelum tenggat, selesaikan lagi bagian terakhir agar hasil diperbarui otomatis.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="vRoom" hidden><div class="wrap dash" id="room"></div></section>
+  <section id="vList" hidden><div class="dp" id="dp"></div></section>
+
+
+  <footer class="sitefoot"><span></span><span class="copy">© PT Distribusi Air Santri · GOOL Talent Lab</span><span></span></footer>
+</div>
+<div class="unlock" id="unlock"><div class="u"><div class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 7.6-1.7"/></svg></div><div><b id="unlockT">Pos terbuka</b><small id="unlockS"></small></div></div></div>
+<canvas id="fx"></canvas>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+'use strict';
+/* ══════════ DATA ══════════ */
+const DEADLINE='Sabtu 5 Desember 2026, pukul 07.00 WIB';
+const DEADLINE_TS=Date.UTC(2026,11,5,0,0); /* 07.00 WIB */
+const SHORT='Cukup 1–3 kalimat.';
+const SKIP_TXT='Belum ingin cerita';
+const HARI=['Sen','Sel','Rab','Kam','Jum','Sab','Min'], SLOT=['Pagi','Siang','Malam'];
+const HARI_L={Sen:'Senin',Sel:'Selasa',Rab:'Rabu',Kam:'Kamis',Jum:'Jumat',Sab:'Sabtu',Min:'Minggu'};
+const TOTAL_PESERTA=38;
+const ASP={ID:'Identitas & syarat',PD:'Pendidikan',PF:'Pengalaman & portofolio',PR:'Produksi foto/video',DM:'Kompetensi digital marketing',SR:'Penilaian diri',KS:'Kesediaan & komitmen',JJ:'Kejujuran',MT:'Motivasi'};
+const DMCAT={S:'Strategi & konsep',H:'Hitungan metrik',P:'Produksi foto & video',E:'Etika & operasional'};
+const Q=(id,cat,label,opts,k)=>({id,cat,label,type:'chips',opts,sc:opts.map((_,i)=>i===k?1:0),req:1,full:1,asp:'DM',why:'Kunci: '+opts[k]});
+const DMQ=[
+ Q('q01','H','Engagement rate (ER) sebuah postingan dihitung dari…',['Jumlah follower ÷ jumlah postingan','(Like + komentar + share + save) ÷ jangkauan atau follower × 100%','Jumlah view ÷ durasi video','Jumlah like ÷ jumlah komentar'],1),
+ Q('q02','S','Apa arti CTR (click-through rate)?',['Klik ÷ tayangan (impressions) × 100%','Konversi ÷ klik × 100%','Biaya ÷ klik','Tayangan ÷ jangkauan'],0),
+ Q('q03','S','Apa beda reach dan impressions?',['Keduanya sama saja','Reach = jumlah like; impressions = jumlah follower baru','Reach = jumlah akun unik yang melihat; impressions = total berapa kali konten tampil','Reach = tayangan berbayar; impressions = tayangan organik'],2),
+ Q('q04','H','Iklan Rp1.500.000 menghasilkan 300.000 impressions. Berapa CPM-nya?',['Rp500','Rp15.000','Rp50.000','Rp5.000'],3),
+ Q('q05','H','Anggaran iklan Rp2.000.000 menghasilkan 40 pembelian. Berapa CPA (biaya per akuisisi)?',['Rp50.000','Rp80.000','Rp20.000','Rp5.000'],0),
+ Q('q06','H','Biaya iklan Rp1.000.000, omzet dari iklan Rp4.000.000. Berapa ROAS-nya?',['0,25','3','4 (400%)','5'],2),
+ Q('q07','H','Sebuah postingan menjangkau 8.000 akun dan mendapat 400 like, 60 komentar, 20 share, 120 save. Berapa ER berdasarkan jangkauan?',['5%','6%','12,5%','7,5%'],3),
+ Q('q08','H','Iklan tayang 50.000 kali dan diklik 750 kali. Berapa CTR-nya?',['1,5%','0,15%','15%','7,5%'],0),
+ Q('q09','P','Pada video pendek (Reels/TikTok), "hook" paling efektif diletakkan di…',['Akhir video','1–3 detik pertama','Tengah video','Caption saja'],1),
+ Q('q10','S','Urutan funnel pemasaran yang tepat adalah…',['Konversi → Kesadaran → Pertimbangan → Loyalitas','Loyalitas → Pertimbangan → Kesadaran → Konversi','Kesadaran → Pertimbangan → Konversi → Loyalitas','Pertimbangan → Kesadaran → Loyalitas → Konversi'],2),
+ Q('q11','S','Tujuan kampanye: menambah kunjungan ke website toko online. Objective Meta Ads yang paling tepat adalah…',['Awareness','Engagement','App promotion','Traffic'],3),
+ Q('q12','S','Retargeting adalah…',['Menayangkan iklan ke orang yang pernah berinteraksi dengan brand atau website','Mengganti target pasar setiap bulan','Mengunggah ulang konten lama','Menghapus iklan yang gagal'],0),
+ Q('q13','S','Content pillar adalah…',['Jadwal jam posting harian','Beberapa tema utama konten yang diulang secara terencana','Tiang lampu untuk studio foto','Jumlah konten per minggu'],1),
+ Q('q14','S','A/B testing pada konten atau iklan berarti…',['Membuat dua akun berbeda','Menguji ke dua kota sekaligus','Membandingkan dua versi dengan satu perbedaan untuk melihat mana yang lebih efektif','Memposting konten yang sama dua kali'],2),
+ Q('q15','S','UGC (user generated content) adalah…',['Konten yang dibuat pelanggan/pengguna tentang brand','Konten buatan tim internal','Iklan berbayar di Google','Konten yang dibuat dengan AI'],0),
+ Q('q16','S','Cara paling tepat menentukan jam posting terbaik adalah…',['Mengikuti artikel di internet','Selera admin','Melihat data insight jam aktif audiens akun sendiri','Mengikuti jam kerja kantor'],2),
+ Q('q17','P','Rasio aspek video untuk Reels/TikTok yang ideal adalah…',['16:9','1:1','4:3','9:16'],3),
+ Q('q18','E','Ada komentar negatif yang mulai viral tentang produk perusahaan. Respons pertama yang paling tepat…',['Tanggapi cepat dan sopan, akui keluhan, arahkan ke jalur pribadi, laporkan ke atasan','Hapus semua komentar negatif','Balas dan debat agar terlihat tegas','Diamkan sampai reda sendiri'],0),
+ Q('q19','E','Menggunakan lagu populer di konten akun bisnis sebaiknya…',['Pakai lagu apa pun asal sedang viral','Pakai musik dari pustaka resmi platform untuk bisnis atau musik berlisensi','Ambil dari YouTube lalu unggah ulang','Tidak masalah karena semua orang melakukannya'],1),
+ Q('q20','S','KPI yang paling tepat untuk kampanye awareness adalah…',['Jumlah pembelian','ROAS','Jangkauan (reach) dan impressions','CPA'],2),
+ Q('q21','P','Teknik rule of thirds dalam fotografi berarti…',['Memotret tiga kali lalu pilih yang terbaik','Menempatkan objek utama pada garis atau titik potong sepertiga bingkai','Memakai tiga lampu sekaligus','Mengurangi exposure sepertiga stop'],1),
+ Q('q22','P','Tiga pengaturan utama "exposure triangle" pada kamera adalah…',['ISO, aperture, shutter speed','White balance, fokus, zoom','Resolusi, frame rate, bitrate','Kontras, saturasi, ketajaman'],0),
+ Q('q23','P','Agar hasil slow motion halus, video sebaiknya direkam di…',['24 fps lalu diperlambat','30 fps lalu dipercepat','Resolusi 4K tanpa memperhatikan fps','60–120 fps lalu diperlambat saat editing'],3),
+ Q('q24','P','B-roll dalam produksi video adalah…',['Rekaman utama narasumber','Gulungan kabel cadangan','Footage pendukung yang disisipkan di atas narasi utama','Bagian akhir video'],2),
+ Q('q25','E','Penggunaan hashtag yang paling efektif adalah…',['Selalu 30 hashtag populer','Beberapa hashtag relevan yang sesuai niche dan audiens','Tanpa hashtag sama sekali','Hashtag acak yang sedang trending'],1)
+];
+const RATE_COLS=['Pemula','Dasar','Cukup','Mahir','Ahli'];
+const RATE=[{id:'r_foto',t:'Fotografi produk/acara'},{id:'r_video',t:'Videografi (pengambilan gambar)'},{id:'r_edit',t:'Editing video'},{id:'r_desain',t:'Desain grafis'},{id:'r_copy',t:'Copywriting / caption'},{id:'r_ads',t:'Iklan berbayar (Meta/TikTok/Google Ads)'},{id:'r_data',t:'Analisis data insight'},{id:'r_strategi',t:'Menyusun strategi & kalender konten'}];
+const SEDIA_COLS=['Bersedia','Tidak bersedia'];
+const SEDIA=[
+ {id:'k1',t:'Mengikuti jam kerja dan absensi harian sesuai aturan perusahaan',wajib:1},
+ {id:'k2',t:'Membuat laporan kerja harian/mingguan kepada atasan',wajib:1},
+ {id:'k3',t:'Konsep konten disetujui atasan sebelum tayang, termasuk menerima revisi',wajib:1},
+ {id:'k4',t:'Mengikuti kegiatan keislaman dan budaya kerja PT DAS (mis. doa pagi, kajian, salat berjamaah)',wajib:1},
+ {id:'k5',t:'Berpakaian sopan dan menutup aurat sesuai ketentuan perusahaan',wajib:1},
+ {id:'k6',t:'Semua konten, file mentah, dan akun yang dibuat untuk perusahaan menjadi milik perusahaan',wajib:1},
+ {id:'k7',t:'Menjaga kerahasiaan data perusahaan dan menandatangani NDA',wajib:1},
+ {id:'k8',t:'Tidak memposting materi perusahaan di akun pribadi tanpa izin',wajib:1},
+ {id:'k9',t:'Bertugas liputan/produksi di luar kantor atau di luar jam kerja bila dijadwalkan'},
+ {id:'k10',t:'Mengikuti program MagangHub sampai selesai sesuai ketentuan (uang saku program, bukan gaji karyawan)',wajib:1},
+ {id:'k11',t:'Memakai perangkat pribadi (HP/laptop) untuk bekerja bila fasilitas kantor belum tersedia'},
+ {id:'k12',t:'Bekerja dalam tim kecil dengan tugas beragam, tidak hanya satu bidang'}
+];
+const JUJUR_COLS=['Ya, ini saya','Bukan saya'];
+const JUJUR=[
+ {id:'j1',t:'Saya tidak pernah sekali pun terlambat menyerahkan tugas',lie:1},
+ {id:'j2',t:'Saya lebih suka bekerja pagi daripada malam'},
+ {id:'j3',t:'Saya tidak pernah kesal saat karya saya dikritik',lie:1},
+ {id:'j4',t:'Saya suka mencoba aplikasi baru'},
+ {id:'j5',t:'Saya selalu mematuhi semua aturan tanpa kecuali',lie:1},
+ {id:'j6',t:'Saya tidak pernah menunda pekerjaan',lie:1},
+ {id:'j7',t:'Saya lebih suka kopi daripada teh'},
+ {id:'j8',t:'Saya tidak pernah membicarakan orang lain di belakangnya',lie:1}
+];
+const ALAT=['CapCut','Adobe Premiere Pro','After Effects','DaVinci Resolve','Final Cut Pro','VN','Adobe Lightroom','Adobe Photoshop','Canva','Figma','Adobe Illustrator','Meta Business Suite','Google Analytics'];
+const LEVELS=[
+ {key:'diri',title:'Data Diri',short:'Identitas & kontak',mnt:6,badge:'Siap Melangkah',
+  intro:'Biodata ini wajib diisi sebelum psikotes Zoom ('+DEADLINE+'). Sekitar 35–45 menit, sebagian besar cukup diketuk. Jawaban tersimpan otomatis, jadi boleh dicicil di browser yang sama.',
+  fields:[
+   {id:'izin',label:'Saya sudah membaca penjelasan ini dan bersedia mengisi dengan jujur.',type:'check',req:1,full:1,asp:'ID',
+    note:'🔒 Biodata ini dipakai Tim Asesor PT Distribusi Air Santri untuk seleksi posisi Digital Marketing program MagangHub. Jawaban terkunci (terenkripsi) dan hanya dibaca Tim Asesor & Direksi PT DAS. Yang ikut tercatat: lama pengisian tiap bagian dan berapa kali halaman ditinggalkan. Data disimpan paling lama 12 bulan.'},
+   {id:'nama',label:'Nama lengkap (sesuai KTP)',type:'text',req:1,asp:'ID'},
+   {id:'panggilan',label:'Nama panggilan',type:'text',req:1,asp:'ID'},
+   {id:'foto',label:'Foto formal Anda',type:'photo',full:1,asp:'ID',hint:'Opsional tetapi sangat disarankan: untuk daftar kandidat Tim Asesor. Ambil foto sekarang atau pilih dari galeri; foto dirapikan otomatis.'},
+   {id:'gender',label:'Jenis kelamin',type:'chips',opts:['Laki-laki','Perempuan'],req:1,asp:'ID'},
+   {id:'tempat_lahir',label:'Tempat lahir',type:'text',req:1,asp:'ID'},
+   {id:'tgl_lahir',label:'Tanggal lahir',type:'date',req:1,asp:'ID'},
+   {id:'domisili',label:'Kota domisili saat ini',type:'text',req:1,asp:'ID',ph:'mis. Sidoarjo'},
+   {id:'alamat',label:'Alamat tinggal sekarang',type:'text',req:1,full:1,asp:'ID',ph:'Jalan, RT/RW, kelurahan, kecamatan'},
+   {id:'wa',label:'Nomor WhatsApp aktif',type:'tel',req:1,asp:'ID',ph:'mis. 081234567890'},
+   {id:'email',label:'Email',type:'text',req:1,asp:'ID',ph:'nama@email.com'},
+   {id:'nikah',label:'Status pernikahan',type:'chips',opts:['Belum menikah','Menikah','Lainnya'],req:1,full:1,asp:'ID'},
+   {id:'sm_ig',label:'Instagram pribadi',type:'text',asp:'ID',ph:'@namaakun',hint:'Tulis nama akun (@...) atau link. Kosongkan bila tidak punya.',tag:'Akun media sosial pribadi'},
+   {id:'sm_tiktok',label:'TikTok pribadi',type:'text',asp:'ID',ph:'@namaakun'},
+   {id:'sm_yt',label:'YouTube',type:'text',asp:'ID',ph:'nama channel atau link'},
+   {id:'sm_li',label:'LinkedIn',type:'text',asp:'ID',ph:'link profil'},
+   {id:'sm_lain',label:'Akun lain (Facebook, X, Threads, Behance, dll.)',type:'text',asp:'ID'}
+  ]},
+ {key:'studi',title:'Pendidikan & Pelatihan',short:'Riwayat belajar',mnt:4,badge:'Si Pembelajar',
+  intro:'Posisi ini ditujukan untuk lulusan sarjana. Isi sesuai ijazah terakhir.',
+  fields:[
+   {id:'jenjang',label:'Pendidikan terakhir',type:'chips',opts:['S1','D4','D3','S2','SMA/SMK'],req:1,full:1,asp:'PD'},
+   {id:'jurusan',label:'Jurusan / program studi',type:'text',req:1,asp:'PD',ph:'mis. Ilmu Komunikasi'},
+   {id:'kampus',label:'Nama kampus',type:'text',req:1,asp:'PD'},
+   {id:'lulus',label:'Tahun lulus',type:'number',req:1,asp:'PD',ph:'mis. 2025'},
+   {id:'ipk',label:'IPK terakhir',type:'text',asp:'PD',ph:'mis. 3,45'},
+   {id:'status_mh',label:'Status Anda di program MagangHub',type:'chips',opts:['Sudah terdaftar resmi sebagai peserta MagangHub','Sedang proses pendaftaran','Belum terdaftar'],req:1,full:1,asp:'ID'},
+   {id:'sertifikat',label:'Pelatihan/sertifikasi yang relevan (digital marketing, ads, fotografi, videografi, desain)',type:'textarea',full:1,asp:'PD',ph:'mis. Google Digital Garage 2025; Meta Blueprint; Kelas fotografi produk 2024'},
+   {id:'organisasi',label:'Pengalaman organisasi/kepanitiaan yang paling relevan',type:'textarea',full:1,asp:'PD',ph:'mis. Divisi Pubdok BEM 2023–2024: mengelola IG kampus'}
+  ]},
+ {key:'porto',title:'Pengalaman & Portofolio',short:'Bukti karya nyata',mnt:12,badge:'Si Kreator',
+  intro:'Bagian terpenting. Tunjukkan bukti nyata: akun yang pernah Anda kelola, kampanye yang pernah Anda jalankan, dan karya foto/video Anda. Pastikan semua link bisa dibuka tanpa izin akses (atur "siapa saja yang memiliki link").',
+  fields:[
+   {id:'lama',label:'Total pengalaman mengelola media sosial untuk brand/organisasi/klien',type:'chips',opts:['Belum ada','< 6 bulan','6–12 bulan','1–2 tahun','> 2 tahun'],sc:[0,1,2,3,4],req:1,full:1,asp:'PF'},
+   {id:'peran',label:'Peran yang pernah Anda jalankan',type:'multi',opts:['Admin/pengelola akun','Content creator','Copywriter','Desain grafis','Fotografer','Videografer/editor','Pengelola iklan berbayar','Social media strategist','Host/talent konten','KOL/influencer'],req:1,full:1,asp:'PF'},
+   {id:'jenis_akun',label:'Jenis akun yang pernah Anda kelola',type:'multi',opts:['Akun pribadi','UMKM/toko online','Perusahaan/brand','Organisasi/kampus','Lembaga/instansi','Klien freelance'],req:1,full:1,asp:'PF'},
+   {id:'platform',label:'Platform yang Anda kuasai',type:'multi',opts:['Instagram','TikTok','Facebook','YouTube','X/Twitter','LinkedIn','Shopee/Tokopedia (Live/Feed)','WhatsApp Business'],req:1,full:1,asp:'PF'},
+   {id:'jml_akun',label:'Jumlah akun brand/organisasi yang pernah Anda kelola',type:'chips',opts:['0','1','2–3','4–6','7 atau lebih'],sc:[0,1,2,3,4],req:1,full:1,asp:'PF'},
+   {id:'follower',label:'Jumlah follower terbesar dari akun yang pernah Anda kelola',type:'chips',opts:['< 1.000','1.000–10.000','10.000–50.000','50.000–100.000','> 100.000'],sc:[0,1,2,3,4],req:1,full:1,asp:'PF'},
+   {id:'akun_kelola',label:'Sebutkan akun yang pernah Anda kelola: nama akun/link, peran Anda, dan periodenya',type:'textarea',req:1,full:1,asp:'PF',minc:20,ph:'mis. @kopisantri (instagram.com/kopisantri) · admin & content creator · Jan–Des 2025'},
+   {id:'kampanye',label:'Ceritakan 1 kampanye media sosial terbaik yang Anda pegang: tujuan, ide, eksekusi, durasi, dan HASILNYA dalam angka',type:'textarea',req:1,full:1,asp:'PF',minc:120,tag:'Kampanye terbaik',
+    hint:'Contoh hasil angka: jangkauan naik dari 5 rb menjadi 40 rb, follower +1.200 dalam 1 bulan, 85 prospek WA, penjualan Rp12 juta.'},
+   {id:'kampanye_angka',label:'Satu angka hasil paling penting dari kampanye itu',type:'text',req:1,full:1,asp:'PF',ph:'mis. jangkauan 40.000 akun dalam 30 hari'},
+   {id:'ads',label:'Pengalaman iklan berbayar',type:'chips',opts:['Belum pernah','Pernah coba boost post','Pernah mengelola Meta Ads/TikTok Ads','Rutin mengelola iklan dengan anggaran'],sc:[0,1,2,3],req:1,full:1,asp:'PF'},
+   {id:'ads_budget',label:'Anggaran iklan bulanan terbesar yang pernah Anda kelola',type:'chips',opts:['< Rp1 juta','Rp1–5 juta','Rp5–20 juta','> Rp20 juta'],req:1,full:1,asp:'PF',show:a=>a.ads&&a.ads!=='Belum pernah'},
+   {id:'link_porto',label:'Link portofolio utama (Google Drive, website, Behance, atau Notion)',type:'text',req:1,full:1,asp:'PF',ph:'https://…',tag:'Link karya'},
+   {id:'link_foto',label:'Link 3 karya foto terbaik Anda (boleh 1 folder)',type:'text',req:1,full:1,asp:'PR',ph:'https://…'},
+   {id:'link_video',label:'Link 2 karya video terbaik Anda (boleh 1 folder)',type:'text',req:1,full:1,asp:'PR',ph:'https://…'},
+   {id:'link_insight',label:'Link screenshot insight/hasil kampanye (opsional, sangat membantu)',type:'text',full:1,asp:'PF',ph:'https://…'},
+   {id:'alat',label:'Aplikasi yang Anda kuasai',type:'multi',opts:ALAT,req:1,full:1,asp:'PR'},
+   {id:'kamera',label:'Perlengkapan produksi yang Anda miliki',type:'chips',opts:['HP saja','HP + gimbal/lampu/mikrofon','Kamera mirrorless/DSLR','Kamera + lensa/drone/perlengkapan lengkap'],sc:[0,1,2,3],req:1,full:1,asp:'PR'},
+   {id:'rate',label:'Nilai kemampuan Anda sendiri secara jujur',type:'matrix',rows:RATE,cols:RATE_COLS,req:1,full:1,asp:'SR',hint:'Akan dicocokkan dengan hasil tes dan tugas produksi, jadi pilih yang paling sesuai kenyataan.'}
+  ]},
+ {key:'dm',title:'Kompetensi Digital Marketing',short:'25 soal pilihan',mnt:15,badge:'Si Strategis',
+  intro:'25 soal tentang metrik, strategi, iklan, produksi foto/video, dan etika media sosial. Kerjakan sendiri tanpa mencari di internet; skor dipakai untuk seleksi. Ketuk satu jawaban yang paling tepat.',
+  trust:'Soal hitungan boleh memakai kalkulator. Jawab semua soal; tebakan lebih baik daripada kosong.',
+  fields:DMQ},
+ {key:'komit',title:'Kesediaan & Komitmen',short:'Aturan & budaya kerja',mnt:6,badge:'Si Amanah',
+  intro:'PT DAS adalah perusahaan yang sedang berkembang dengan budaya kerja islami. Jawab jujur: tidak ada gunanya mengaku bersedia bila sebenarnya tidak.',
+  fields:[
+   {id:'sedia',label:'Apakah Anda bersedia dengan ketentuan berikut?',type:'matrix',rows:SEDIA,cols:SEDIA_COLS,req:1,full:1,asp:'KS',tag:'Kesediaan'},
+   {id:'harap',label:'Yang paling Anda harapkan dari magang di PT DAS (pilih maksimal 2)',type:'multi',max:2,opts:['Pengalaman nyata & portofolio','Ilmu dan bimbingan','Peluang menjadi karyawan tetap','Uang saku','Lingkungan kerja islami','Relasi & jaringan'],req:1,full:1,asp:'MT'},
+   {id:'setelah',label:'Bila nanti belum ada posisi tetap setelah magang, sikap Anda…',type:'chips',opts:['Tetap menuntaskan magang dengan sungguh-sungguh','Belum tahu','Mungkin mencari peluang lain di tengah jalan'],sc:[2,1,0],req:1,full:1,asp:'KS'},
+   {id:'kegiatan_lain',label:'Selama magang, apakah Anda punya kegiatan lain yang terikat jadwal (kuliah, kerja lain, freelance)?',type:'chips',opts:['Tidak ada','Ada, tapi fleksibel','Ada, terikat jadwal tetap'],sc:[2,1,0],req:1,full:1,asp:'KS'},
+   {id:'kegiatan_detail',label:'Sebutkan kegiatannya dan jadwalnya',type:'text',req:1,full:1,asp:'KS',show:a=>a.kegiatan_lain&&a.kegiatan_lain!=='Tidak ada'},
+   {id:'jujur',label:'Kebiasaan kecil: pilih yang paling sesuai dengan Anda',type:'matrix',rows:JUJUR,cols:JUJUR_COLS,req:1,full:1,asp:'JJ'},
+   {id:'motivasi',label:'Mengapa Anda menginginkan posisi Digital Marketing di PT DAS?',type:'textarea',req:1,full:1,asp:'MT',minc:80},
+   {id:'rencana30',label:'Bila terpilih, apa yang akan Anda lakukan di 30 hari pertama untuk media sosial PT DAS?',type:'textarea',req:1,full:1,asp:'MT',minc:60}
+  ]},
+ {key:'akhir',title:'Penutup',short:'Kesiapan tes',mnt:2,badge:'Siap Dites',
+  intro:'Hampir selesai. Setelah ini kode hasil terkirim otomatis ke Tim Asesor.',
+  fields:[
+   {id:'perangkat',label:'Perangkat untuk psikotes Zoom Sabtu',type:'chips',opts:['Laptop dengan kamera','Laptop + HP untuk kamera Zoom','HP saja'],req:1,full:1,asp:'ID'},
+   {id:'mulai',label:'Bila terpilih, kapan Anda bisa mulai?',type:'chips',opts:['Siap kapan saja','Dalam 1 minggu','Lebih dari 1 minggu'],req:1,full:1,asp:'KS'},
+   {id:'sumber',label:'Dari mana Anda mengetahui lowongan ini?',type:'chips',opts:['Portal MagangHub','Media sosial PT DAS','Teman/keluarga','Kampus','Lainnya'],req:1,full:1,asp:'ID'},
+   {id:'pesan',label:'Hal lain yang ingin Anda sampaikan kepada Tim Asesor (opsional)',type:'textarea',full:1,asp:'MT'},
+   {id:'benar',label:'Saya menyatakan seluruh data dan karya yang saya lampirkan adalah benar dan milik/hasil kerja saya sendiri.',type:'check',req:1,full:1,asp:'ID'}
+  ]}
+];
+
+const ALL_FIELDS=LEVELS.flatMap(l=>l.fields);
+
+
+/* ══════════ UTIL ══════════ */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
+const DRAFT_KEY='dasdm26_bio_draft',CODE_KEY='dasdm26_bio_kode',ROOM_KEY='dasdm26_bio_room';
+let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2600)}
+const ICON_CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const ICON_LOCK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="4.5" y="11" width="15" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>';
+const lenOf=v=>String(v||'').trim().length;
+const shown=(f,a)=>!f.show||f.show(a);
+function isFilled(f,v){
+  if(f.type==='multi')return Array.isArray(v)&&v.length>0;
+  if(f.type==='rank')return Array.isArray(v)&&v.length>=f.k;
+  if(f.type==='grid')return Array.isArray(v)&&v.length>0;
+  if(f.type==='pairs')return !!v&&typeof v==='object'&&f.items.every(p=>v[p.id]);
+  if(f.type==='matrix')return !!v&&typeof v==='object'&&f.rows.every(r=>v[r.id]!=null);
+  if(f.type==='check')return v===true;
+  if(f.type==='tel')return String(v||'').replace(/\D/g,'').length>=10;
+  if(f.type==='photo')return okFoto(v)||v==='nanti';
+  if(f.skip&&/belum ingin cerita/i.test(String(v||'')))return true;
+  if(f.type==='textarea'&&f.minc&&f.req)return lenOf(v)>=f.minc;
+  return v!=null&&String(v).trim()!=='';
+}
+function age(d){if(!d)return '';const b=new Date(d);if(isNaN(b))return '';const n=new Date();let a=n.getFullYear()-b.getFullYear();if(n<new Date(n.getFullYear(),b.getMonth(),b.getDate()))a--;return a>0&&a<90?a:''}
+function initials(n){return String(n||'?').trim().split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase()||'?'}
+const cntTxt=(f,v)=>{if(f.skip&&/belum ingin cerita/i.test(String(v||'')))return '✓ Dihargai, bisa dibahas nanti bila Anda siap';const n=lenOf(v);return n>=f.minc?'✓ Cukup ('+n+' huruf)':n+' / min. '+f.minc+' huruf'};
+
+/* kode hasil */
+function b64u(bytes){let s='';for(let i=0;i<bytes.length;i+=0x8000)s+=String.fromCharCode.apply(null,bytes.subarray(i,i+0x8000));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function unb64u(str){str=str.replace(/-/g,'+').replace(/_/g,'/');while(str.length%4)str+='=';const bin=atob(str);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u}
+const PUBKEY={"kty": "RSA", "n": "osUjTvwHKe9FhDQh6AhuDXmKAqxuM1hbs4F2slUtvpwhLnTrOu3ItfxEYFnYwpbxPj2Lrkkga2XJ3z5pdPljM2O_dsQM4Ma-ANlwqCj3WzBMIjyl7oyl6dkca2APzuPMO69QYCSGIsO9SCqUwXBEw05DbtnNhqaMxTsZYwifCczSNEw7HMI2qagVAqCm0_Hy3ghgOomDm1p1ZrAR-Ln-GqpJU8-f_0RmNY5b5N3wY4u1ArL0qD_hL2d8yVu2JgLWPn1DSP4aJSFpefI8E-hGzVMlxbL-IdK_XjvPdSOTBxV2KJMR1WECtLE_1F2UQ0UvNDYf9KP5zW4j5I0dgg8BEQ", "e": "AQAB"};
+async function deflate(u8){return new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer())}
+async function inflate(u8){return new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer())}
+/* PT DAS2 = terenkripsi: hanya bisa dibuka file Ruang Asesor + kata sandi tim. PT DAS1/0 = cadangan bila browser tidak mendukung enkripsi. */
+async function encodeCode(obj){let raw=new TextEncoder().encode(JSON.stringify(obj)),z=0;
+  try{if(window.CompressionStream){raw=await deflate(raw);z=1}}catch(e){}
+  try{if(window.crypto&&crypto.subtle){const sb=crypto.subtle;
+    const pk=await sb.importKey('jwk',Object.assign({alg:'RSA-OAEP-256',ext:true},PUBKEY),{name:'RSA-OAEP',hash:'SHA-256'},false,['encrypt']);
+    const ak=await sb.generateKey({name:'AES-GCM',length:256},true,['encrypt']),iv=crypto.getRandomValues(new Uint8Array(12));
+    const ct=new Uint8Array(await sb.encrypt({name:'AES-GCM',iv},ak,raw));
+    const wk=new Uint8Array(await sb.encrypt({name:'RSA-OAEP'},pk,await sb.exportKey('raw',ak)));
+    const out=new Uint8Array(1+wk.length+12+ct.length);out[0]=z;out.set(wk,1);out.set(iv,1+wk.length);out.set(ct,13+wk.length);
+    return 'DASB2.'+b64u(out)}}catch(e){}
+  return (z?'DASB1.':'DASB0.')+b64u(raw)}
+const CODE_RE=/DASB[012]\.[A-Za-z0-9_-]{20,}/g;
+
+let PRIV=null;
+async function decodeCode(code){code=code.trim();const m=/^DASB([012])\.([A-Za-z0-9_-]+)$/.exec(code);if(!m)return null;
+  try{let bytes=unb64u(m[2]),z=m[1]==='1';
+    if(m[1]==='2'){if(!PRIV)return {needKey:1};const sb=crypto.subtle;z=bytes[0]===1;
+      const rk=await sb.decrypt({name:'RSA-OAEP'},PRIV,bytes.subarray(1,257));
+      const ak=await sb.importKey('raw',rk,'AES-GCM',false,['decrypt']);
+      bytes=new Uint8Array(await sb.decrypt({name:'AES-GCM',iv:bytes.subarray(257,269)},ak,bytes.subarray(269)))}
+    if(z)bytes=await inflate(bytes);
+    const o=JSON.parse(new TextDecoder().decode(bytes));return o&&o.a?o:null}catch(e){return null}}
+
+
+/* ══════════ STATE ══════════ */
+const draft=store.get(DRAFT_KEY,{a:{},lvl:0,max:0});
+const S={done:!!draft.done,a:draft.a||{},lvl:Math.min(draft.lvl||0,LEVELS.length-1),max:Math.min(draft.max||0,LEVELS.length-1),m:draft.m||{t0:Date.now(),lt:{},blur:0}};
+S.m.enter=Date.now();
+function tick(){const now=Date.now(),k=LEVELS[S.lvl].key;const dt=Math.min(now-(S.m.enter||now),30*60e3);S.m.lt[k]=(S.m.lt[k]||0)+dt;S.m.enter=now}
+document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('.ph-pick'))window._phPick=Date.now()},true);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&!$('#vForm').hidden&&!(window._phPick&&Date.now()-window._phPick<90000)){S.m.blur=(S.m.blur||0)+1;const k=LEVELS[S.lvl].key;S.m.bl=S.m.bl||{};S.m.bl[k]=(S.m.bl[k]||0)+1;tick();saveDraft()}else S.m.enter=Date.now()});
+let saveT;
+function saveDraft(){clearTimeout(saveT);const ok0=store.set(DRAFT_KEY,{a:S.a,lvl:S.lvl,max:S.max,done:S.done,m:S.m,ts:Date.now()});
+  saveT=setTimeout(()=>{const ok=ok0;
+    const t=new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'});
+    $('#saveTxt').textContent=ok?('Tersimpan otomatis · '+t):'Draf tidak bisa disimpan di browser ini'},350)}
+function levelValid(i){return LEVELS[i].fields.every(f=>!f.req||!shown(f,S.a)||isFilled(f,S.a[f.id]))}
+
+/* ══════════ FOTO PESERTA ══════════
+   Prinsip: 2 tombol besar (Selfie / Galeri) memakai pemilih file bawaan HP (paling andal: jalan di Chrome, Safari,
+   browser bawaan WA, file lokal, laptop). Tanpa kamera live, tanpa izin kamera, tanpa unggah ke internet.
+   Otomatis: putar sesuai EXIF, potong 4:5 (wajah di tengah bila HP mendukung deteksi wajah), cerahkan bila gelap,
+   kompres. Foto langsung tersimpan; geser/zoom hanya opsional.
+   Hasil: foto kartu 360×450 (≤26 KB) masuk kode hasil; foto HD 1080×1350 disimpan di perangkat untuk dikirim bila diminta. */
+const FOTO={W:360,H:450,MAXB:26000,HDW:1080,HDH:1350,SRC:2400,R:1.25};
+const HD_KEY='dasdm26_bio_foto_hd';
+const okFoto=v=>typeof v==='string'&&v.length<200000&&/^data:image\/(jpeg|webp|png);base64,[A-Za-z0-9+/=]+$/.test(v);
+const PH={src:null,crop:null,open:false,busy:false,q:[],from:'',face:false,err:''};
+const PH_GUIDE='<svg class="ph-guide" viewBox="0 0 80 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H80V100H0Z M20 40a20 26 0 1 0 40 0a20 26 0 1 0-40 0Z" fill="rgba(20,6,6,.38)" fill-rule="evenodd"/><ellipse cx="40" cy="40" rx="20" ry="26" fill="none" stroke="#fff" stroke-width=".7" stroke-dasharray="2.2 1.6"/><path d="M6 100C8 86 22 80 30 78M74 100C72 86 58 80 50 78" fill="none" stroke="#fff" stroke-width=".6" stroke-dasharray="2 1.6" opacity=".85"/></svg>';
+const PH_TIPS=[['☀️','Hadap cahaya'],['🧱','Latar polos'],['🙂','Wajah & bahu terlihat'],['🧢','Tanpa topi/masker/kacamata hitam'],['👔','Pakaian rapi & sopan']];
+
+async function phRead(file){
+  if(!file)throw new Error('kosong');
+  if(/heic|heif/i.test(file.type||'')||/\.hei[cf]$/i.test(file.name||'')){
+    // Safari iPhone otomatis mengubah HEIC ke JPEG; browser lain tidak bisa membacanya
+    try{const c=await phDecode(file);return c}catch(e){throw new Error('heic')}}
+  return phDecode(file);
+}
+async function phDecode(file){
+  let src,w,h;
+  try{src=await createImageBitmap(file,{imageOrientation:'from-image'});w=src.width;h=src.height}
+  catch(e){src=await new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{res(im);setTimeout(()=>URL.revokeObjectURL(u),3000)};im.onerror=rej;im.src=u});w=src.naturalWidth;h=src.naturalHeight}
+  if(!w||!h)throw new Error('kosong');
+  const k=Math.min(1,FOTO.SRC/Math.max(w,h)),c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);
+  const x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(src,0,0,c.width,c.height);return c;
+}
+function phRotate(){const s=PH.src,o=document.createElement('canvas');o.width=s.height;o.height=s.width;const x=o.getContext('2d');x.translate(o.width/2,o.height/2);x.rotate(Math.PI/2);x.drawImage(s,-s.width/2,-s.height/2);PH.src=o;phAutoCrop(false)}
+const phMaxW=()=>Math.min(PH.src.width,PH.src.height/FOTO.R);
+const phMinW=()=>Math.min(phMaxW(),Math.max(90,phMaxW()/5));
+function phClamp(){const c=PH.crop,s=PH.src;c.w=Math.max(phMinW(),Math.min(phMaxW(),c.w));const h=c.w*FOTO.R;
+  c.cx=Math.max(c.w/2,Math.min(s.width-c.w/2,c.cx));c.cy=Math.max(h/2,Math.min(s.height-h/2,c.cy))}
+async function phAutoCrop(tryFace){
+  const s=PH.src,W=s.width,H=s.height;PH.face=false;
+  // tebakan aman: potret → wajah biasanya di sepertiga atas-tengah
+  let w=Math.min(W*.92,H/FOTO.R*.92);PH.crop={cx:W/2,cy:(H>W?H*.08:H*.04)+w*FOTO.R/2,w};
+  if(tryFace&&'FaceDetector' in window){
+    try{const fs=await new window.FaceDetector({fastMode:true,maxDetectedFaces:3}).detect(s);
+      if(fs&&fs.length){const b=fs.map(f=>f.boundingBox).sort((p,q)=>q.width*q.height-p.width*p.height)[0];
+        const cw=b.width/0.44;PH.crop={cx:b.x+b.width/2,cy:b.y+b.height*0.42+cw*FOTO.R*0.02,w:cw};PH.face=true}}catch(e){}
+  }
+  phClamp();
+}
+/* render potongan → kanvas ukuran tujuan, dengan koreksi cahaya ringan */
+function phRender(ow,oh){
+  const s=PH.src,c=PH.crop,h=c.w*FOTO.R,o=document.createElement('canvas');o.width=ow;o.height=oh;
+  const x=o.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';
+  x.drawImage(s,c.cx-c.w/2,c.cy-h/2,c.w,h,0,0,ow,oh);
+  const img=x.getImageData(0,0,ow,oh),d=img.data,st=phStats(img);
+  // rentang tonal 1%–99% diregangkan lembut + gamma bila wajah gelap
+  const lo=st.p1,hi=Math.max(st.p99,lo+40),g=st.c<.2?.5:st.c<.40?Math.max(.62,st.c/.47):st.c>.80?1.12:1;
+  const need=st.c<.38||st.p99<200||st.c>.82;
+  if(need&&(lo>6||hi<249||g!==1)){const L=new Uint8ClampedArray(256);
+    for(let i=0;i<256;i++){let v=(i-lo*.7)/((hi+(255-hi)*.3)-lo*.7);v=Math.max(0,Math.min(1,v));L[i]=Math.round(255*Math.pow(v,g))}
+    for(let i=0;i<d.length;i+=4){d[i]=L[d[i]];d[i+1]=L[d[i+1]];d[i+2]=L[d[i+2]]}x.putImageData(img,0,0)}
+  return {canvas:o,st};
+}
+function phStats(img){const {data:d,width:w,height:h}=img,H=new Uint32Array(256);let cs=0,cn=0,os=0,on=0,n=0;
+  for(let y=0;y<h;y+=2)for(let x=0;x<w;x+=2){const i=(y*w+x)*4,l=(.2126*d[i]+.7152*d[i+1]+.0722*d[i+2]);H[l|0]++;n++;
+    const fx=x/w-.5,fy=y/h-.4,e=(fx/.25)*(fx/.25)+(fy/.26)*(fy/.26);if(e<1){cs+=l;cn++}else if(fy<.1){os+=l;on++}}
+  let a=0,p1=0,p99=255;for(let i=0;i<256;i++){a+=H[i];if(a<n*.01)p1=i;if(a<n*.99)p99=i}
+  return {c:(cn?cs/cn:128)/255,o:(on?os/on:128)/255,p1,p99}}
+function phSharp(cv){const s=160,t=document.createElement('canvas');t.width=s;t.height=Math.round(s*FOTO.R);const x=t.getContext('2d',{willReadFrequently:true});
+  x.drawImage(cv,0,0,t.width,t.height);const {data:d,width:w,height:h}=x.getImageData(0,0,t.width,t.height),g=new Float32Array(w*h);
+  for(let i=0;i<w*h;i++)g[i]=.299*d[i*4]+.587*d[i*4+1]+.114*d[i*4+2];let m=0,m2=0,n=0;
+  for(let y=Math.round(h*.15);y<Math.round(h*.7);y++)for(let x2=Math.round(w*.2);x2<Math.round(w*.8);x2++){const i=y*w+x2,v=4*g[i]-g[i-1]-g[i+1]-g[i-w]-g[i+w];m+=v;m2+=v*v;n++}
+  m/=n;return m2/n-m*m}
+function phJpeg(cv,maxB){let q=.9,u='';for(let k=0;k<9;k++){u=cv.toDataURL('image/jpeg',q);if((u.length-23)*.75<=maxB)return u;q-=.07}return u}
+/* simpan: foto kartu (ke kode) + HD (di perangkat) + catatan kualitas */
+function phSave(){
+  if(!PH.src||!PH.crop)return;
+  const r=phRender(FOTO.W,FOTO.H),sharp=phSharp(r.canvas),srcW=Math.round(PH.crop.w),q=[];
+  if(r.st.c<.25)q.push(['w','Wajah agak gelap · sudah dicerahkan otomatis. Lebih bagus ulang sambil menghadap jendela/lampu.']);
+  else if(r.st.o-r.st.c>.30&&r.st.c<.42)q.push(['w','Cahaya dari belakang · lebih bagus menghadap cahaya.']);
+  else if(r.st.c>.88)q.push(['w','Terlalu terang/silau.']);else q.push(['','Cahaya pas']);
+  q.push(sharp<60?['w','Agak buram · tahan HP lebih stabil atau bersihkan lensa.']:['','Tajam']);
+  if(srcW<300)q.push(['w','Wajah kecil di foto asli · hasil bisa pecah. Lebih bagus foto lebih dekat.']);else q.push(['','Resolusi cukup']);
+  if(PH.face)q.push(['','Wajah terdeteksi & dipusatkan']);
+  PH.q=q;
+  S.a.foto=phJpeg(r.canvas,FOTO.MAXB);
+  S.a.foto_info=[PH.from,srcW+' px',...q.filter(x=>x[0]).map(x=>x[1].split(' · ')[0])].join(' · ');
+  try{const sw=Math.min(FOTO.HDW,srcW),hd=phRender(sw,Math.round(sw*FOTO.R)).canvas;localStorage.setItem(HD_KEY,phJpeg(hd,420000))}catch(e){}
+  saveDraft();renderXP();
+}
+async function phLoad(file,from){
+  PH.busy=true;PH.err='';phRefresh();
+  try{PH.src=await phRead(file);PH.from=from;await phAutoCrop(true);PH.open=true;phSave()}
+  catch(e){PH.src=null;PH.err=e&&e.message==='heic'?'Format foto HEIC belum terbaca di browser ini. Coba tombol "Selfie sekarang", pilih foto lain, atau lewati dulu dan kirim foto lewat WA.':'Foto tidak terbaca. Coba ambil ulang, pilih foto lain (JPG/PNG), atau lewati dulu dan kirim foto lewat WA.'}
+  PH.busy=false;phRefresh();
+  const w=document.querySelector('[data-wrap="foto"]');if(w){w.classList.remove('err');w.scrollIntoView({behavior:'smooth',block:'center'})}
+}
+function phRefresh(){const w=document.querySelector('[data-wrap="foto"]');if(!w)return;const f=ALL_FIELDS.find(x=>x.id==='foto');w.outerHTML=fieldHTML(f);phBind()}
+function phPickBtns(small){
+  return `<div class="ph-btns${small?' sm':''}"><label class="btn ${small?'btn-s':'btn-p'} ph-pick"><input type="file" accept="image/*" capture="user" data-photoin="kamera">🤳 ${small?'Coba selfie lagi':'Selfie sekarang'}</label><label class="btn btn-s ph-pick"><input type="file" accept="image/*" data-photoin="galeri">🖼️ ${small?'Coba dari galeri':'Pilih foto terbaik'}</label></div>`}
+function photoFieldHTML(f,cls,req,v){
+  const has=okFoto(v);let inner;
+  if(PH.busy)inner='<div class="ph-busy"><span class="spin"></span>Merapikan foto Anda…</div>';
+  else if(PH.open&&PH.src){
+    inner=`<div class="ph-edit"><div class="ph-stage" id="phStage"><canvas id="phCv"></canvas>${PH_GUIDE}</div>
+      <div class="ph-side"><b class="ph-ok">${ICON_CHECK} Foto sudah tersimpan</b><small>Ingin dirapikan? Geser foto dengan jari/mouse atau pakai zoom sampai wajah pas di dalam oval. Ini tidak wajib.</small>
+      <label class="ph-zoom"><span>Zoom</span><input type="range" id="phZ" min="0" max="100" step="1" aria-label="Zoom foto"></label>
+      <div class="ph-tools"><button type="button" class="btn btn-s btn-sm" data-photo="rot">⟳ Putar</button><button type="button" class="btn btn-s btn-sm" data-photo="auto">↺ Atur ulang</button></div>
+      <div class="ph-q" id="phQ">${PH.q.map(([c,t])=>`<span class="${c}">${c?'!':'✓'} ${esc(t)}</span>`).join('')}</div>
+      <div class="ph-tools"><button type="button" class="btn btn-ok btn-sm" data-photo="done">✓ Sudah pas</button>${phPickBtns(true)}</div></div></div>`}
+  else if(v==='nanti')inner=`<div class="ph-saved"><div class="ph-ex" aria-hidden="true"><span>📩</span></div><div class="ph-side"><b class="ph-ok" style="color:var(--warn)">Foto menyusul</b><small>Tidak masalah, biodata tetap bisa dilanjutkan. Setelah selesai, kirim <b>1 foto wajah</b> (selfie biasa) ke Asesor PT DAS lewat WA (<a href="https://wa.me/" target="_blank" rel="noopener"><b></b></a>), bersama kode hasil Anda. Atau coba lagi sekarang:</small>${phPickBtns(true)}${PH.err?`<div class="ph-err">${esc(PH.err)}</div>`:''}</div></div>`;
+  else if(has)inner=`<div class="ph-saved"><img src="${v}" alt="Foto peserta" class="ph-big"><div class="ph-side"><b class="ph-ok">${ICON_CHECK} Foto tersimpan</b><small>Foto ini tampil di Kartu Kandidat dan di daftar tim asesor. Mau mengganti? Pilih tombol di bawah.</small>${PH.src?'<button type="button" class="btn btn-s btn-sm" data-photo="edit">Atur posisi</button>':''}${phPickBtns(true)}</div></div>`;
+  else inner=`<div class="ph-empty"><div class="ph-ex" aria-hidden="true">${PH_GUIDE.replace('rgba(20,6,6,.38)','rgba(179,18,28,.10)').replace(/stroke="#fff"/g,'stroke="#D4161D"')}<span>🙂</span></div><div class="ph-side">
+     <div class="ph-tips">${PH_TIPS.map(t=>`<span>${t[0]} ${esc(t[1])}</span>`).join('')}</div>
+     ${phPickBtns(false)}<small>Foto dirapikan otomatis (dipotong, diterangkan, diperkecil) dan hanya tersimpan di kode hasil Anda, tidak diunggah ke internet. Di laptop, kedua tombol membuka pilihan file.</small>
+     ${PH.err?`<div class="ph-err">${esc(PH.err)}</div>`:''}
+     <button type="button" class="linkbtn ph-skip" data-photo="skip">Kamera atau galeri bermasalah? Lewati dulu, foto dikirim lewat WA nanti</button></div></div>`;
+  return `<div class="${cls}" data-wrap="${f.id}">${f.tag?`<span class="tag">${esc(f.tag)}</span>`:''}<span class="lbl">${esc(f.label)}${req}</span>${f.hint?`<span class="hint">${esc(f.hint)}</span>`:''}<div class="phx" id="phDrop">${inner}</div></div>`;
+}
+function phBind(){
+  const drop=document.getElementById('phDrop');
+  if(drop&&!drop.dataset.b){drop.dataset.b=1;
+    drop.addEventListener('dragover',e=>{e.preventDefault();drop.classList.add('over')});
+    drop.addEventListener('dragleave',()=>drop.classList.remove('over'));
+    drop.addEventListener('drop',e=>{e.preventDefault();drop.classList.remove('over');const f=e.dataTransfer.files&&e.dataTransfer.files[0];if(f)phLoad(f,'galeri')})}
+  const st=document.getElementById('phStage');if(!st||!PH.src)return;
+  const cv=document.getElementById('phCv'),zs=document.getElementById('phZ');
+  const fit=()=>{const W=st.clientWidth,d=Math.min(2,window.devicePixelRatio||1);cv.width=Math.round(W*d);cv.height=Math.round(W*FOTO.R*d)};
+  let raf=0;const draw=()=>{raf=0;const c=PH.crop,h=c.w*FOTO.R,x=cv.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(PH.src,c.cx-c.w/2,c.cy-h/2,c.w,h,0,0,cv.width,cv.height);
+    const mx=phMaxW(),mn=phMinW();zs.value=mx>mn?Math.round(Math.log(mx/c.w)/Math.log(mx/mn)*100):0};
+  const redraw=()=>{if(!raf)raf=requestAnimationFrame(draw)};
+  let tS;const later=()=>{clearTimeout(tS);tS=setTimeout(()=>{phSave();const q=document.getElementById('phQ');if(q)q.innerHTML=PH.q.map(([c,t])=>`<span class="${c}">${c?'!':'✓'} ${esc(t)}</span>`).join('')},250)};
+  fit();draw();
+  const pts=new Map();let last=null;
+  const gest=()=>{const a=[...pts.values()];if(!a.length)return null;return {n:a.length,x:a.reduce((t,p)=>t+p.x,0)/a.length,y:a.reduce((t,p)=>t+p.y,0)/a.length,d:a.length>1?Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y):0}};
+  const zoomBy=f=>{PH.crop.w*=f;phClamp()};
+  st.addEventListener('pointerdown',e=>{try{st.setPointerCapture(e.pointerId)}catch(_){}pts.set(e.pointerId,{x:e.clientX,y:e.clientY});last=gest()});
+  st.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});const g=gest();
+    if(last&&g&&g.n===last.n){const k=PH.crop.w/st.clientWidth;PH.crop.cx-=(g.x-last.x)*k;PH.crop.cy-=(g.y-last.y)*k;if(g.n>1&&last.d>0&&g.d>0)zoomBy(last.d/g.d);phClamp();redraw()}last=g});
+  const up=e=>{pts.delete(e.pointerId);last=gest();if(!pts.size)later()};st.addEventListener('pointerup',up);st.addEventListener('pointercancel',up);
+  st.addEventListener('wheel',e=>{e.preventDefault();zoomBy(Math.exp(e.deltaY*.001));redraw();later()},{passive:false});
+  zs.addEventListener('input',()=>{const mx=phMaxW(),mn=phMinW();PH.crop.w=mx*Math.pow(mn/mx,zs.value/100);phClamp();redraw();later()});
+}
+function phAction(a){
+  if(a==='rot'&&PH.src){phRotate();phSave();phRefresh()}
+  else if(a==='auto'&&PH.src){phAutoCrop(true).then(()=>{phSave();phRefresh()})}
+  else if(a==='done'){PH.open=false;phRefresh()}
+  else if(a==='edit'&&PH.src){PH.open=true;phRefresh()}
+  else if(a==='skip'){S.a.foto='nanti';S.a.foto_info='Foto menyusul lewat WA';PH.err='';PH.src=null;PH.open=false;saveDraft();renderXP();phRefresh();toast('Baik, foto bisa dikirim lewat WA nanti')}
+}
+function phHD(){try{const v=localStorage.getItem(HD_KEY);return okFotoHD(v)?v:null}catch(e){return null}}
+const okFotoHD=v=>typeof v==='string'&&/^data:image\/jpeg;base64,/.test(v);
+function phFileName(a){return ('Foto_DM_PTDAS_'+(a.kategori||'')+'_'+(a.nama||'peserta')).replace(/[^A-Za-z0-9_\- ]+/g,'').trim().replace(/\s+/g,'_')+'.jpg'}
+function dataURLtoBlob(u){const [h,b]=u.split(',');const bin=atob(b),n=bin.length,a=new Uint8Array(n);for(let i=0;i<n;i++)a[i]=bin.charCodeAt(i);return new Blob([a],{type:h.slice(5,h.indexOf(';'))})}
+function downloadURL(u,name){const l=document.createElement('a');l.href=typeof u==='string'?u:URL.createObjectURL(u);l.download=name;document.body.appendChild(l);l.click();l.remove();if(typeof u!=='string')setTimeout(()=>URL.revokeObjectURL(l.href),3000)}
+async function phShareHD(){const u=phHD()||S.a.foto;if(!u){toast('Belum ada foto');return}
+  const file=new File([dataURLtoBlob(u)],phFileName(S.a),{type:'image/jpeg'});
+  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'Foto PT DAS 2026',text:'Foto HD '+(S.a.nama||'')});return}}catch(e){if(e&&e.name==='AbortError')return}
+  downloadURL(file,file.name);toast('Foto HD diunduh. Kirim lewat WA bila panitia meminta.')}
+
+/* ══════════ RENDER PESERTA ══════════ */
+function renderMap(){
+  $('#map').innerHTML='<div class="map-h">Langkah Pengisian</div>'+LEVELS.map((l,i)=>{const locked=i>S.max;
+    const cls=['lvl',i===S.lvl?'cur':'',(i<S.max)?'done':''].join(' ');const ic=locked?ICON_LOCK:(i<S.max?ICON_CHECK:String(i+1));
+    return `<button type="button" class="${cls}" data-go="${i}" ${locked?'disabled aria-disabled="true"':''}><span class="ic">${ic}</span><span class="lb"><b>${esc(l.title)}</b><small>${locked?'Terkunci':esc(l.short)+' · ±'+l.mnt+' mnt'}</small></span></button>`}).join('')
+   +'<div class="map-note">Jawaban tersimpan otomatis di perangkat ini. Batas pengisian: <b>'+DEADLINE+'</b>.</div>'}
+function renderXP(){const fs=ALL_FIELDS.filter(f=>f.type!=='check'&&f.req&&shown(f,S.a));const filled=fs.filter(f=>isFilled(f,S.a[f.id])).length;
+  const pct=Math.round(filled/fs.length*100);$('#xpFill').style.width=pct+'%';$('#xpNum').textContent=filled+' dari '+fs.length+' isian';$('#xpBadge').textContent='Pos '+(S.lvl+1)+' / '+LEVELS.length}
+function fieldHTML(f){
+  const v=S.a[f.id];const req=f.req?'<span class="req" aria-hidden="true">*</span>':'';
+  const hint=f.hint?`<span class="hint">${esc(f.hint)}</span>`:'';
+  const cls=['f',f.full?'full':'',f.scen?'scen':'',f.mission?('mission'+(f.mission==='star'?' star':'')):''].join(' ');
+  const tag=f.tag?`<span class="tag">${esc(f.tag)}</span>`:'';
+  const scene=f.scene?`<div class="scene">${esc(f.scene)}</div>`:'';
+  switch(f.type){
+    case 'text':case 'tel':case 'number':case 'date':
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<label for="f_${f.id}">${esc(f.label)}${req}</label>${hint}<input class="in" id="f_${f.id}" data-f="${f.id}" type="${f.type}" ${f.type==='number'?'inputmode="numeric" min="1990" max="2026"':''} placeholder="${esc(f.ph||'')}" value="${esc(v||'')}" autocomplete="off"></div>`;
+    case 'textarea':{const cnt=f.minc?`<span class="cnt ${lenOf(v)>=f.minc?'ok':''}" id="cnt_${f.id}">${esc(cntTxt(f,v))}</span>`:'';
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<label for="f_${f.id}">${esc(f.label)}${req}</label>${hint}<textarea class="in" id="f_${f.id}" data-f="${f.id}" maxlength="2000" placeholder="${esc(f.ph||'')}">${esc(v||'')}</textarea>${cnt}${f.skip?`<button type="button" class="skipbtn" data-skip="${f.id}">Lewati: belum ingin cerita</button>`:''}</div>`}
+    case 'photo':return photoFieldHTML(f,cls,req,v);
+    case 'chips':case 'multi':{const arr=f.type==='multi'?(Array.isArray(v)?v:[]):[v];const OPTS=typeof f.opts==='function'?f.opts(S.a):f.opts;
+      return `<div class="${cls}" data-wrap="${f.id}" role="group" aria-labelledby="l_${f.id}">${tag}<span class="lbl" id="l_${f.id}">${esc(f.scen?f.label:f.label)}${req}</span>${scene}${hint}${f.type==='multi'&&f.max?`<span class="hint">Pilih maksimal ${f.max}.</span>`:''}<div class="chips">${OPTS.map(o=>`<button type="button" class="chip ${arr.includes(o)?'on':''}" aria-pressed="${arr.includes(o)}" data-chip="${f.id}" data-val="${esc(o)}">${esc(o)}</button>`).join('')}</div></div>`}
+    case 'scale':{let b='';for(let i=1;i<=f.max;i++)b+=`<button type="button" class="sc ${Number(v)===i?'on':''}" aria-pressed="${Number(v)===i}" data-scale="${f.id}" data-val="${i}">${i}</button>`;
+      return `<div class="${cls}" data-wrap="${f.id}" role="group" aria-labelledby="l_${f.id}">${tag}<span class="lbl" id="l_${f.id}">${esc(f.label)}${req}</span>${hint}<div class="scale">${b}</div><div class="sc-ends" style="max-width:${f.max*46}px"><span>1 · ${esc(f.ends[0])}</span><span>${f.max} · ${esc(f.ends[1])}</span></div></div>`}
+    case 'check':return `<div class="${cls}" data-wrap="${f.id}">${f.note?`<p class="cnote">${esc(f.note)}</p>`:''}<label class="check"><input type="checkbox" id="f_${f.id}" data-f="${f.id}" ${v===true?'checked':''}><span>${esc(f.label)}${req}</span></label></div>`;
+    case 'pairs':{const o=(v&&typeof v==='object')?v:{};
+      const rows=f.items.map((p,ix)=>{const btn=(k,t)=>`<button type="button" class="pr-o${o[p.id]===k?' on':''}" aria-pressed="${o[p.id]===k}" data-pair="${f.id}" data-item="${p.id}" data-val="${k}">${esc(t)}</button>`;
+        return `<div class="pr" role="group" aria-label="Pasangan ${ix+1}"><span class="pr-n">Pasangan ${ix+1} dari ${f.items.length}</span>${btn('a',p.a)}<span class="pr-x">atau</span>${btn('b',p.b)}</div>`}).join('');
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<span class="lbl">${esc(f.label)}${req}</span>${hint}<div class="prs">${rows}</div></div>`}
+    case 'rank':{const arr=Array.isArray(v)?v:[];
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<span class="lbl">${esc(f.label)}${req}</span>${hint}<div class="rk">${f.items.map((it,ix)=>{const p=arr.indexOf(ix);
+        return `<button type="button" class="rk-o ${p>-1?'on':''}" aria-pressed="${p>-1}" data-rank="${f.id}" data-val="${ix}"><span class="no">${p>-1?p+1:''}</span><span>${esc(it.t)}</span></button>`}).join('')}</div></div>`}
+    case 'matrix':{const o=(v&&typeof v==='object')?v:{};
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<span class="lbl">${esc(f.label)}${req}</span>${hint}<div class="mx">${f.rows.map(r=>`<div class="mx-r ${o[r.id]!=null?'done':''}"><span class="mx-t">${esc(r.t)}</span><div class="mx-b">${f.cols.map((c,ci)=>`<button type="button" class="chip ${o[r.id]===ci?'on':''}" aria-pressed="${o[r.id]===ci}" data-mx="${f.id}" data-row="${r.id}" data-val="${ci}">${esc(c)}</button>`).join('')}</div></div>`).join('')}</div></div>`}
+    case 'grid':{const arr=Array.isArray(v)?v:[];
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<span class="lbl">${esc(f.label)}${req}</span>${hint}<div class="gd"><table><thead><tr><th></th>${SLOT.map(s=>`<th>${s}</th>`).join('')}</tr></thead><tbody>${HARI.map(h=>`<tr><th class="rh">${HARI_L[h]}</th>${SLOT.map(s=>{const k=h+'-'+s,on=arr.includes(k);return `<td><button type="button" class="${on?'on':''}" aria-pressed="${on}" aria-label="${HARI_L[h]} ${s}" data-grid="${f.id}" data-val="${k}">${on?'✓':''}</button></td>`}).join('')}</tr>`).join('')}</tbody></table></div><span class="hint">${arr.length} waktu dipilih</span></div>`}
+  }
+}
+function renderCard(){
+  const L=LEVELS[S.lvl],last=S.lvl===LEVELS.length-1;
+  const body=L.fields.filter(f=>shown(f,S.a)).map(fieldHTML).join('');
+  $('#card').innerHTML=`<div class="card-h"><span class="num">POS ${S.lvl+1}</span><div><h2>${esc(L.title)}</h2><p>${esc(L.intro)}</p></div></div>${L.trust?`<div class="trust">${esc(L.trust)}</div>`:''}
+   <div class="card-b">${body}</div>
+   <div class="card-f">${S.lvl>0?'<button type="button" class="btn btn-s" id="btnPrev">← Sebelumnya</button>':'<span class="foot-note"><span style="color:var(--brand)">*</span> wajib diisi</span>'}
+   <button type="submit" class="btn btn-p">${last?'Selesai & buat kode hasil':'Buka pos berikutnya →'}</button></div>`;
+  renderMap();renderXP();renderBanner();phBind();
+  const cur=document.querySelector('.lvl.cur');if(cur&&innerWidth<=860){$('#map').scrollLeft=cur.offsetLeft-16}
+}
+function goLevel(i){tick();S.lvl=i;renderCard();saveDraft();window.scrollTo({top:0,behavior:'smooth'})}
+const card=$('#card');
+function keepScroll(fn){const y=window.scrollY;fn();window.scrollTo(0,y)}
+function onField(t){if(!t.dataset.f)return;const f=ALL_FIELDS.find(x=>x.id===t.dataset.f);
+  S.a[f.id]=f.type==='check'?t.checked:t.value;
+  if(f.minc){const c=$('#cnt_'+f.id);if(c){c.textContent=cntTxt(f,t.value);c.classList.toggle('ok',lenOf(t.value)>=f.minc)}}
+  const w=t.closest('.f');if(w)w.classList.remove('err');renderXP();saveDraft()}
+card.addEventListener('input',e=>onField(e.target));
+card.addEventListener('change',e=>{if(e.target.type==='checkbox')onField(e.target);
+  if(e.target.dataset&&e.target.dataset.photoin){const f=e.target.files&&e.target.files[0];const from=e.target.dataset.photoin;e.target.value='';if(f)phLoad(f,from)}});
+card.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(b.id==='btnPrev'){goLevel(S.lvl-1);return}
+  if(d.photo){phAction(d.photo);return}
+  if(d.skip){S.a[d.skip]=SKIP_TXT;keepScroll(renderCard);saveDraft();return}
+  if(d.chip){const f=ALL_FIELDS.find(x=>x.id===d.chip);
+    if(f.type==='multi'){const arr=Array.isArray(S.a[f.id])?S.a[f.id].slice():[];const k=arr.indexOf(d.val);
+      if(k>-1)arr.splice(k,1);else if(f.excl&&f.excl.includes(d.val)){arr.length=0;arr.push(d.val)}else{for(const x of (f.excl||[])){const j=arr.indexOf(x);if(j>-1)arr.splice(j,1)}if(f.max&&arr.length>=f.max){toast('Maksimal '+f.max+' pilihan');return}arr.push(d.val)}S.a[f.id]=arr}
+    else{S.a[f.id]=S.a[f.id]===d.val?'':d.val;if(f.id==='kategori')S.a.jabatan=''}
+    keepScroll(renderCard);saveDraft();return}
+  if(d.scale){S.a[d.scale]=+d.val;keepScroll(renderCard);saveDraft();return}
+  if(d.pair){const o=Object.assign({},S.a[d.pair]||{});o[d.item]=d.val;S.a[d.pair]=o;keepScroll(renderCard);saveDraft();return}
+  if(d.mx){const o=Object.assign({},S.a[d.mx]||{});o[d.row]=+d.val;S.a[d.mx]=o;keepScroll(renderCard);saveDraft();return}
+  if(d.rank){const f=ALL_FIELDS.find(x=>x.id===d.rank);const arr=Array.isArray(S.a[f.id])?S.a[f.id].slice():[];const ix=+d.val,k=arr.indexOf(ix);
+    if(k>-1)arr.splice(k,1);else{if(arr.length>=f.k){toast('Sudah '+f.k+' pilihan. Ketuk salah satu untuk membatalkan.');return}arr.push(ix)}
+    S.a[f.id]=arr;keepScroll(renderCard);saveDraft();return}
+  if(d.grid){const arr=Array.isArray(S.a[d.grid])?S.a[d.grid].slice():[];const k=arr.indexOf(d.val);k>-1?arr.splice(k,1):arr.push(d.val);S.a[d.grid]=arr;keepScroll(renderCard);saveDraft();return}
+});
+$('#map').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b&&!b.disabled)goLevel(+b.dataset.go)});
+card.addEventListener('submit',async e=>{e.preventDefault();const L=LEVELS[S.lvl];
+  const miss=L.fields.filter(f=>f.req&&shown(f,S.a)&&!isFilled(f,S.a[f.id]));
+  document.querySelectorAll('.f.err').forEach(x=>x.classList.remove('err'));
+  if(miss.length){miss.forEach(f=>{const w=document.querySelector(`[data-wrap="${f.id}"]`);if(w)w.classList.add('err')});
+    const first=document.querySelector(`[data-wrap="${miss[0].id}"]`);if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+    const shortTxt=miss.find(f=>f.type==='textarea'&&f.minc&&lenOf(S.a[f.id])>0);
+    toast(shortTxt?'Ceritanya masih terlalu singkat, mohon ditambah sedikit lagi':(miss.length===1?'Satu isian wajib masih kosong':miss.length+' isian wajib masih kosong'));return}
+  if(S.lvl<LEVELS.length-1){const next=S.lvl+1,fresh=next>S.max;if(fresh)S.max=next;goLevel(next);
+    if(fresh)showUnlock(LEVELS[next-1].badge,'Pos '+(next+1)+': '+LEVELS[next].title+' terbuka')}
+  else{try{await finish()}catch(err){showInsecure()}}});
+function showInsecure(){toast('Browser ini belum bisa mengunci jawaban.');const c=$('#card');if(c.querySelector('.insec'))return;const d=document.createElement('div');d.className='ph-err insec';d.style.margin='0 28px 18px';d.innerHTML='Jawaban Anda aman tersimpan di HP ini, tetapi browser yang sedang dipakai belum bisa membuat kode terkunci. Buka tautan biodata ini di <b>Chrome</b> (Android) atau <b>Safari</b> (iPhone), lalu tekan tombol Selesai lagi.';c.appendChild(d)}
+function showUnlock(t,s){$('#unlockT').textContent='Lencana "'+t+'" didapat!';$('#unlockS').textContent=s;const u=$('#unlock');u.classList.add('show');setTimeout(()=>u.classList.remove('show'),1700)}
+
+/* selesai */
+const allValid=()=>LEVELS.every((l,i)=>levelValid(i));
+const savedCode=()=>{const c=store.get(CODE_KEY,null);return c&&typeof c.code==='string'&&/^DASB[012]\./.test(c.code)?c:null};
+const fmtTime=ts=>new Date(ts).toLocaleString('id-ID',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+async function finish(quiet){tick();S.max=LEVELS.length-1;const ts=Date.now();
+  const code=await encodeCode({v:2,ts,a:S.a,m:{t0:S.m.t0,lt:S.m.lt,blur:S.m.blur||0,bl:S.m.bl||{}}});S.done=true;
+  store.set(DRAFT_KEY,{a:S.a,lvl:S.lvl,max:S.max,m:S.m,ts,done:true});
+  const ok=store.set(CODE_KEY,{code,ts,nama:S.a.nama||'',sig:JSON.stringify(S.a)});showDone(code,ts,ok,quiet)}
+
+function jcardHTML(a){const tg=(a.platform||[]).slice(0,4);
+  return `${okFoto(a.foto)?`<img class="jph" src="${a.foto}" alt="">`:''}<small>Kartu Kandidat · Digital Marketing PT DAS</small><h3>${esc(a.panggilan||a.nama||'Kandidat')}</h3>${a.kampanye_angka?`<q>${esc(a.kampanye_angka)}</q>`:''}<div class="jt">${tg.map(k=>`<span>${esc(k)}</span>`).join('')}</div>`}
+function showDone(code,ts,ok,quiet){$('#codeBox').value=code;$('#doneTitle').textContent='Terima kasih, '+(S.a.panggilan||S.a.nama||'Kandidat')+'! Biodata Anda sudah lengkap.';
+  $('#jcard').innerHTML=jcardHTML(S.a);
+  $('#doneBadges').innerHTML=LEVELS.map(l=>`<span class="bdg">${ICON_CHECK}${esc(l.badge)}</span>`).join('');
+  const n=$('#savedNote');n.className='savednote'+(ok?'':' bad');
+  n.innerHTML=ok?`${ICON_CHECK}<span>Kode tersimpan di perangkat ini · dibuat ${esc(fmtTime(ts))}</span>`:'<span>Browser ini tidak mengizinkan penyimpanan. Salin kode sekarang dan kirim ke panitia sebelum file ditutup.</span>';
+  const hd=$('#hdRow');if(hd){hd.hidden=!okFoto(S.a.foto)}
+  const sn=$('#savedNote');if(!/^DASB2\./.test(code))sn.insertAdjacentHTML('beforeend','<span style="display:block;font-weight:500">Browser ini tidak mendukung penguncian, kode tetap sah. Kirim hanya lewat chat pribadi ke Asesor PT DAS.</span>');
+  const fn=$('#fotoNanti');if(fn)fn.hidden=S.a.foto!=='nanti';
+  show('vDone');if(!quiet)confetti()}
+/* ── kirim kode: salin yang bisa dicek + cadangan bagikan/file ── */
+const WA_NO='';
+function copySync(txt){let ok=false;const t=document.createElement('textarea');t.value=txt;t.setAttribute('aria-hidden','true');
+  t.style.cssText='position:fixed;top:0;left:-9999px;width:1px;height:1px;opacity:0;font-size:16px';t.contentEditable='true';t.readOnly=false;document.body.appendChild(t);
+  try{t.focus();t.select();const r=document.createRange();r.selectNodeContents(t);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);t.setSelectionRange(0,txt.length);ok=document.execCommand('copy')}catch(e){ok=false}
+  t.remove();try{getSelection().removeAllRanges()}catch(e){}return ok}
+async function copyAsync(txt){try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(txt);return true}}catch(e){}return false}
+function copyText(txt,box,okMsg){if(copySync(txt)){markCopied();toast(okMsg);return}copyAsync(txt).then(ok=>{if(ok){markCopied();toast(okMsg)}else manualCopy(false)})}
+function markCopied(){const c=$('#copyStat'),n=$('#codeBox').value.length;c.hidden=false;c.className='savednote';
+  c.innerHTML=ICON_CHECK+'<span>Kode tersalin ('+n.toLocaleString('id-ID')+' karakter) pukul '+new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'})+'. Di WhatsApp: tekan lama kolom pesan → Tempel → Kirim. Kalau yang tertempel kosong, kembali ke halaman ini dan pakai cara cadangan.</span>';
+  $('#sentRow').hidden=false}
+function waURL(full){const nm=((S.a&&S.a.nama)||'').trim();const head='Kode hasil Biodata Digital Marketing PT DAS'+(nm?' - '+nm:'')+':\n';
+  return 'https://wa.me/'+WA_NO+'?text='+encodeURIComponent(full?head+$('#codeBox').value+'\n#SELESAI#':head)}
+function openWA(full){const l=document.createElement('a');l.href=waURL(full);l.target='_blank';l.rel='noopener';document.body.appendChild(l);l.click();l.remove();$('#sentRow').hidden=false}
+function manualCopy(withWA){const m=$('#cpModal'),bx=$('#cpBox');bx.value=$('#codeBox').value;m.hidden=false;$('#cpWA').hidden=!withWA;
+  setTimeout(()=>{try{bx.focus();bx.select();bx.setSelectionRange(0,bx.value.length)}catch(e){}},50);$('#sentRow').hidden=false}
+$('#cpClose').onclick=()=>{$('#cpModal').hidden=true};
+$('#cpWA').onclick=()=>{$('#cpModal').hidden=true;openWA()};
+$('#cpBox').addEventListener('focus',e=>e.target.select());
+$('#btnCopy').addEventListener('click',()=>{const box=$('#codeBox');copyText(box.value+'\n#SELESAI#',box,'Kode tersalin. Tempel di chat pribadi Asesor PT DAS.')});
+$('#btnWA').addEventListener('click',async()=>{const code=$('#codeBox').value;let f=null;
+  try{f=new File([code+'\n#SELESAI#\n'],codeFileName(),{type:'text/plain'})}catch(e){}
+  if(f&&navigator.canShare&&navigator.canShare({files:[f]})){
+    try{await navigator.share({files:[f],title:'Kode Biodata PT DAS'});$('#sentRow').hidden=false;toast('Pastikan file terkirim ke chat Asesor PT DAS.');return}
+    catch(e){if(e&&e.name==='AbortError')return}}
+  if(copySync(code+'\n#SELESAI#')){markCopied();toast('Kode tersalin. Di WhatsApp: tekan lama kolom pesan → Tempel → Kirim.');openWA(false);return}
+  copyAsync(code+'\n#SELESAI#').then(ok=>{if(ok){markCopied();$('#cpMsg').innerHTML='<b>Kode sudah tersalin.</b> Ketuk tombol hijau untuk membuka chat Asesor PT DAS, lalu tekan lama kolom pesan → Tempel → Kirim.';$('#cpBox').value=code;$('#cpModal').hidden=false;$('#cpWA').hidden=false}else manualCopy(true)})});
+function codeFileName(){return 'Kode_Biodata_DM_PTDAS_'+String((S.a&&S.a.nama)||'peserta').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,40)+'.txt'}
+$('#btnFile').addEventListener('click',()=>{const code=$('#codeBox').value;
+  try{const u=URL.createObjectURL(new Blob([code+'\n#SELESAI#\n'],{type:'text/plain'}));const l=document.createElement('a');l.href=u;l.download=codeFileName();document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+    $('#sentRow').hidden=false;toast('File tersimpan di folder Download. Kirim file itu ke WA Asesor PT DAS (ikon 📎 → Dokumen).')}catch(e){manualCopy(false)}});
+$('#btnSent').addEventListener('click',()=>{$('#wipeRow').hidden=false;$('#btnSent').textContent='✅ Terima kasih, tercatat terkirim';toast('Mantap! Kode Anda tetap tersimpan di sini sebagai cadangan.')});
+$('#btnHD').addEventListener('click',phShareHD);
+armDanger($('#btnWipe'),()=>{try{[DRAFT_KEY,CODE_KEY,HD_KEY].forEach(k=>localStorage.removeItem(k))}catch(e){}location.reload()});
+$('#codeBox').addEventListener('focus',e=>e.target.select());
+function armDanger(btn,fn){btn.onclick=()=>{if(btn.classList.contains('arm')){fn()}else{btn.classList.add('arm');const o=btn.textContent;btn.textContent='Yakin? Klik lagi';setTimeout(()=>{btn.classList.remove('arm');btn.textContent=o},3000)}}}
+armDanger($('#btnBack'),()=>{S.done=false;saveDraft();show('vForm');goLevel(0);toast('Kode lama Anda tetap tersimpan')});
+function renderBanner(){const c=savedCode(),b=$('#codeBanner');
+  if(c&&!S.done){const changed=c.sig&&c.sig!==JSON.stringify(S.a);b.className='codebanner';b.hidden=false;
+    b.innerHTML=`<span><b>Kode hasil Anda masih tersimpan</b> (dibuat ${esc(fmtTime(c.ts))}).${changed?' Jawaban Anda sudah berubah, jadi kode akan dibuat ulang dari jawaban terbaru.':''}</span><button type="button" class="btn btn-ok btn-sm" id="btnShowCode">Lihat kode hasil</button>`;
+    $('#btnShowCode').onclick=async()=>{const ch=c.sig&&c.sig!==JSON.stringify(S.a);if(!ch){S.done=true;saveDraft();showDone(c.code,c.ts,true,true);return}
+      if(allValid()){try{await finish(true);toast('Kode diperbarui sesuai jawaban terbaru')}catch(err){showInsecure()}return}
+      const i=LEVELS.findIndex((l,k)=>!levelValid(k));S.done=true;saveDraft();showDone(c.code,c.ts,true,true);toast('Ini kode lama. Ada isian wajib yang kosong di Pos '+(i+1)+'.')}}
+  else b.hidden=true;
+}
+function show(id){['vForm','vDone','vRoom','vList'].forEach(v=>{const el=$('#'+v);if(el)el.hidden=v!==id});window.scrollTo(0,0)}
+function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const c=$('#fx'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;const cols=['#D4161D','#FDF0E6','#1A1A1A','#F9C9A8','#FFFFFF'];
+  const P=Array.from({length:140},()=>({x:innerWidth/2,y:innerHeight*0.35,vx:(Math.random()-.5)*14,vy:Math.random()*-13-3,s:Math.random()*7+4,r:Math.random()*6,c:cols[Math.random()*cols.length|0]}));
+  let n=0;(function f(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.vy+=.38;p.x+=p.vx;p.y+=p.vy;p.r+=.15;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);x.restore()});if(++n<130)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})()}
+
+const SOSMED=[['sm_ig','IG'],['sm_tiktok','TikTok'],['sm_fb','FB'],['sm_yt','YouTube'],['sm_li','LinkedIn'],['sm_x','X'],['sm_lain','Lain']];
+function sosmed(a){return SOSMED.filter(([k])=>String(a[k]||'').trim()).map(([k,n])=>n+': '+String(a[k]).trim()).join(' · ')}
+
+
+/* ══════════ ANALISA ══════════ */
+const F=id=>ALL_FIELDS.find(f=>f.id===id);
+const pick=(a,id)=>{const f=F(id);return f&&Array.isArray(f.opts)?f.opts.indexOf(a[id]):-1};
+const scOf=(a,id)=>{const f=F(id),i=pick(a,id);return f&&f.sc&&i>-1?f.sc[i]:null};
+const RX_ANGKA=/\d/;
+const isURL=v=>/^https?:\/\/\S+\.\S+/i.test(String(v||'').trim());
+const linkHTML=v=>{v=String(v||'').trim();if(!v)return '<span style="color:var(--muted)">—</span>';return isURL(v)?`<a href="${esc(v)}" target="_blank" rel="noopener noreferrer">${esc(v.length>70?v.slice(0,70)+'…':v)}</a>`:esc(v)+' <span class="fl">bukan link</span>'};
+function dmScore(a){let ok=0,isi=0;const cat={};DMQ.forEach(f=>{const s=scOf(a,f.id);if(a[f.id])isi++;ok+=s||0;cat[f.cat]=cat[f.cat]||{ok:0,n:0};cat[f.cat].ok+=s||0;cat[f.cat].n++});
+  const n=Math.round(ok/DMQ.length*100);return {ok,isi,tot:DMQ.length,n,lv:n>=80?'Sangat baik':n>=65?'Baik':n>=50?'Cukup':'Kurang',cat}}
+function porto(a){const sc=id=>scOf(a,id)||0;const kp=String(a.kampanye||''),al=Array.isArray(a.alat)?a.alat.length:0;
+  const part=[['Lama pengalaman',sc('lama')*5,20],['Jumlah akun dikelola',sc('jml_akun')*2.5,10],['Follower terbesar',sc('follower')*2.5,10],['Iklan berbayar',sc('ads')*5,15],
+   ['Bukti hasil kampanye',(lenOf(kp)>=120&&RX_ANGKA.test(kp+String(a.kampanye_angka||'')))?15:lenOf(kp)>=60?8:0,15],['Link portofolio',isURL(a.link_porto)?10:0,10],
+   ['Link karya foto & video',(isURL(a.link_foto)?5:0)+(isURL(a.link_video)?5:0),10],['Penguasaan aplikasi',Math.min(al,4)*2.5,10]];
+  const n=Math.round(part.reduce((s,p)=>s+p[1],0));return {n,part,lv:n>=70?'Kuat':n>=45?'Cukup':'Lemah'}}
+function produksi(a){const al=Array.isArray(a.alat)?a.alat:[];const vid=al.filter(x=>/CapCut|Premiere|After Effects|DaVinci|Final Cut|VN/.test(x)).length,fot=al.filter(x=>/Lightroom|Photoshop/.test(x)).length;
+  const r=a.rate||{};const k=scOf(a,'kamera')||0;const q=['q09','q17','q21','q22','q23','q24'].reduce((s,id)=>s+(scOf(a,id)||0),0);
+  const n=Math.round(Math.min(vid,3)/3*20+Math.min(fot,2)/2*10+k/3*20+q/6*30+((r.r_foto||0)+(r.r_video||0)+(r.r_edit||0))/12*20);return {n,vid,fot,k,q}}
+function kesediaan(a){const v=a.sedia||{};const tolak=SEDIA.filter(r=>v[r.id]===1);return {tolak,gugur:tolak.filter(r=>r.wajib),cat:tolak.filter(r=>!r.wajib)}}
+function kejujuran(a){const v=a.jujur||{};const lie=JUJUR.filter(j=>j.lie&&v[j.id]===0).length;return {lie,flag:lie>=3}}
+function selfRate(a){const v=a.rate||{};const xs=RATE.map(r=>v[r.id]).filter(x=>x!=null);return xs.length?xs.reduce((s,x)=>s+x,0)/xs.length:0}
+function komit(a){const k=kesediaan(a),j=kejujuran(a);let n=100-k.gugur.length*30-k.cat.length*8-(j.flag?10:0);
+  n-=(2-(scOf(a,'setelah')??2))*12;n-=(2-(scOf(a,'kegiatan_lain')??2))*8;if(a.mulai==='Lebih dari 1 minggu')n-=6;
+  n=Math.max(0,Math.min(100,n));return {n,lv:k.gugur.length?'Tidak memenuhi':n>=80?'Kuat':n>=60?'Cukup':'Lemah'}}
+function syarat(a){const L=[];if(a.jenjang&&!['S1','D4','S2'].includes(a.jenjang))L.push('Pendidikan '+a.jenjang+' (posisi ini untuk sarjana)');
+  if(a.status_mh==='Belum terdaftar')L.push('Belum terdaftar MagangHub');if(a.status_mh==='Sedang proses pendaftaran')L.push('Status MagangHub masih proses');
+  if(a.kegiatan_lain==='Ada, terikat jadwal tetap')L.push('Kegiatan lain terikat jadwal: '+(a.kegiatan_detail||'—'));
+  if(a.setelah==='Mungkin mencari peluang lain di tengah jalan')L.push('Berpotensi tidak menuntaskan magang');return L}
+function gate(a){const k=kesediaan(a),s=syarat(a),j=kejujuran(a),d=dmScore(a),sr=selfRate(a);
+  const items=[
+   {k:'G1',n:'Menolak ketentuan wajib',on:k.gugur.length>0,ev:k.gugur.length?k.gugur.map(r=>r.t).join(' · '):'Bersedia pada semua ketentuan wajib',gugur:1},
+   {k:'G2',n:'Bukan lulusan sarjana',on:!!a.jenjang&&!['S1','D4','S2'].includes(a.jenjang),ev:'Pendidikan: '+(a.jenjang||'—'),gugur:1},
+   {k:'C1',n:'Keinginan tampil baik',on:j.flag,ev:j.lie+'/5 pernyataan terlalu sempurna diakui (batas 3). Baca laporan diri dengan hati-hati.'},
+   {k:'C2',n:'Klaim kemampuan melebihi bukti',on:sr>=2.75&&d.n<50,ev:'Penilaian diri rata-rata '+RATE_COLS[Math.round(sr)]+' tetapi skor kompetensi '+d.n+'/100'},
+   {k:'C3',n:'Portofolio tanpa link yang bisa dibuka',on:!isURL(a.link_porto)||(!isURL(a.link_foto)&&!isURL(a.link_video)),ev:'Link portofolio/foto/video tidak berformat https://'}];
+  const gug=items.filter(i=>i.gugur&&i.on).length,cat=items.filter(i=>!i.gugur&&i.on).length;
+  return {items,gug,cat,st:gug?'X':cat>=2?'M':cat?'K':'H',label:gug?'Tidak memenuhi syarat':cat>=2?'Prioritas verifikasi':cat?'Perlu verifikasi':'Aman',syarat:s}}
+function nilai(a){const d=dmScore(a),p=porto(a),k=komit(a),pr=produksi(a);return {d,p,k,pr,n:Math.round(.40*p.n+.35*d.n+.15*pr.n+.10*k.n)}}
+const IND={K:['KUAT','#2E6B33'],C:['CUKUP','#A35F00'],D:['LEMAH','#B3121F']};
+const lvCls=l=>/Kuat|Sangat|Baik/.test(l)?'K':/Cukup/.test(l)?'C':'D';
+function proses(o){const m=o.m||{};const lt=m.lt||{},bl=m.bl||{};const tot=Object.values(lt).reduce((s,x)=>s+x,0);
+  return {mnt:Math.round(tot/60000),lt:LEVELS.map(l=>[l.title,Math.round((lt[l.key]||0)/60000),bl[l.key]||0]),blur:m.blur||0,blDM:bl.dm||0,mntDM:Math.round((lt.dm||0)/60000),late:(o.ts||0)>DEADLINE_TS,
+    chars:['akun_kelola','kampanye','motivasi','rencana30'].reduce((s,k)=>s+lenOf(o.a[k]),0)}}
+function narasi(a){const N=nilai(a),g=gate(a);const nm=a.panggilan||a.nama||'Peserta';
+  return `${nm} (${a.jenjang||'—'} ${a.jurusan||''}, ${a.kampus||'—'}). Pengalaman media sosial ${a.lama||'—'} di ${(a.jenis_akun||[]).join(', ')||'—'}; portofolio tergolong ${N.p.lv.toLowerCase()} (${N.p.n}/100). Skor kompetensi digital marketing ${N.d.n}/100 (${N.d.lv.toLowerCase()}, benar ${N.d.ok} dari ${N.d.tot}). Kemampuan produksi foto/video ${N.pr.n}/100. Kesediaan & komitmen: ${N.k.lv.toLowerCase()}. Status: ${g.label}${g.gug?' — '+g.items.filter(i=>i.gugur&&i.on).map(i=>i.n.toLowerCase()).join(', '):''}${g.cat?'; perlu diverifikasi: '+g.items.filter(i=>!i.gugur&&i.on).map(i=>i.n.toLowerCase()).join(', '):''}. Nilai biodata ${N.n}/100.`}
+function probes(a){const N=nilai(a),g=gate(a),o=[];
+  o.push('Minta peserta membuka akun yang ia kelola dan insight-nya di depan pewawancara; cocokkan dengan angka "'+(a.kampanye_angka||'—')+'".');
+  if(N.d.n<65)o.push('Skor kompetensi '+N.d.n+'/100: tanyakan cara menghitung engagement rate dan CTR dari contoh data nyata.');
+  if(!isURL(a.link_porto))o.push('Link portofolio tidak valid: minta dikirim ulang sebelum pengumuman Sabtu sore.');
+  g.items.filter(i=>i.on&&!i.gugur).forEach(i=>o.push('Verifikasi '+i.k+' ('+i.n+'): '+i.ev));
+  if(a.harap&&a.harap.includes('Uang saku'))o.push('Uang saku menjadi harapan utama: pastikan ia memahami ketentuan uang saku MagangHub.');
+  if(scOf(a,'setelah')===1)o.push('Masih ragu akan menuntaskan magang: tanyakan rencana kariernya 6–12 bulan ke depan.');
+  return o}
+
+
+/* ══════════ RUANG ASESOR ══════════ */
+const ENC_PRIV={"salt": "kdBIPtxn7tK6nroZb38F0A==", "iv": "w64U4qdl58TvBJ9v", "ct": "qSuyfa2QVZbWoW1aOhrbD+AI5k4UsBrBmMx1+6U7Uh/DxevaEp7Hh/uIkmM52914RBDU8be44FNR07JGL0tgq87xmp35LjT3C8hIhhe2sBds6jUMM6EwsoiIq9vC/fsrd1rnLhwPOjX49Q8kLoQtmqkPg2rd05ZxfpwscJkRjXeI5U0TYBwTmZR5jYNeHWQDIRULiRMW4dBrqRz7ua7C0jvwuoKTdFN1TNmowQrnEPdsOlNhidKfpppLDj/d37eilgApv+7uFPQjO3REP7PVz30gmhhUFoKW4zaEjZzl6QrDm8UzpGimnpBAMjHld5U7VZ5LpRuVUH+vaN7PTl07H7bylaxaxmrEA3brUkODOaK/Sg33y1LfaZOjnFg8lcLUDBvMzcg8qeKdYdRHXeh3ZTvbZlPoXAp/+BfD899ZZvSTGh+YBvRH/mSNO9lmEGohUWAmiWf5psWlGIPePnDDCFqTApEkSmr+0d38VbA/wedTnlozfO96wLlWDAFqcDDoUDyZYNTYFurcYFOjBEyr1wINxs8jLtisT5o+0IaMHyH/ziIt1HZPF6sKxrSJ/hjxNRKj3jL3W8niNN6tY9GUAyyfcRGAay9qn8hnExN94yQ3cIhnrmlLZdlf9ByddPSI4tiELPEmMxLq9uneky5EuLUL13LcIKoN4m7fzz0NK2IVvB8cZCe9pQahX9btw4+JcQuQMEZhfGxPjmZgUry1gX0rWECQ0gjUzzvgA8ROOZQppCMSy+/pbwv+0arluUZ4KSci7gXuXA/GSKylgDeuUaPi8Q8mq7/S61Lkhs+9P+ZBg0G+F1VSL9LXT/y8+no07ZcvDy5LOIhC7UyetU/G3hps7oHT2L+eS0/tAYiAnRwg2/+CsUy2EQf/tUY02V9pmJLWwZqqcWm6TBgrK0V4OGwGxMAVp3hCnu5WnWcQZU2HyNMgnE42IQjxJBXGJ32YHFihXKpb92zUcGNdCRHYETkMa9Ztw6CfM4+r9pr5qUAnYmULNJdoIT3dzvw3RvCUWnLMQhdDtJ+ofJyRcAa2/ZFQu9i9ROF5qI9CXQtycrjja0jZgP72SJL30AjI29Tke74QngO9ks5qRNplsrdZI9OL5jDNRM6l+CO27EAxFjOvBk5+waoN5urq4To59Qfc2aNf041vbhYCup9vcSzimmpD/w3K1ckM7ZMR5qe1tEyXLLwr2XBLMWzyUMUqAQrQZZAdOK9wF3xfC66ZQYHFsiMuny3qyUl+mrGgR1eSjOkcUuij/CutVL63HWIMEnVvWkh+iUz2wUBLyQMgHfWUexGBcLOxyuJs/2oSzMICIdL/deTCfK2XzQ9QDOCKl9tFjZuZMPlsbLJKSPsQM/9vJ3FGcsDwKd2Yir01466wRlQOk2hZutwFJhKRYuj978AXK99O7ecLC4EmSJ8a4/pGf47z2un+eSL9RnjsKjn5cNek+yakDvLp0LKifNnPprsk3aqISim15MqcZ4Y5ikXkwN0fU7AhizrNaiQIsKlWk601ZRp+TSoLDDztMOWTcc04+vAOPqNOVSLPg3niNKGjvlAbMm7NGTa+tJlT4OkbUn8WhnuCk1FFUqMGIBQrk12GU0oG+V8TEabTK+fikD6oLLYmrnO2oL91ejg8GaQVtmg/", "it": 250000};
+let roomAuth=false;var IS_ROOM_FILE=false,roomView='list',roomSel=null,roomFilter='Semua',roomQ='';
+const roomData=()=>store.get(ROOM_KEY,[]);const saveRoom=d=>store.set(ROOM_KEY,d);
+function setHeader(room,t){$('#btnRoomBack').hidden=!room||IS_ROOM_FILE&&!$('#vRoom').hidden;$('#hTitle').textContent=room?(t||'Ruang Asesor'):'Biodata & Portofolio Kandidat';$('#savePill').hidden=room}
+function leaveRoom(){history.replaceState(null,'',location.pathname+location.search);show(S.done&&$('#codeBox').value?'vDone':'vForm');setHeader(false)}
+$('#btnRoomBack').addEventListener('click',()=>{if(!$('#vList').hidden){show('vRoom');setHeader(true);renderRoom();return}leaveRoom()});
+const avHTML=(a,big)=>okFoto(a.foto)?`<img class="av" src="${a.foto}" alt="Foto ${esc(a.nama||'')}" loading="lazy">`:`<span class="av">${esc(initials(a.panggilan||a.nama))}</span>`;
+const fromB64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function unlock(pw){const sb=crypto.subtle;
+  const base=await sb.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+  const k=await sb.deriveKey({name:'PBKDF2',salt:fromB64(ENC_PRIV.salt),iterations:ENC_PRIV.it,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  const pk8=await sb.decrypt({name:'AES-GCM',iv:fromB64(ENC_PRIV.iv)},k,fromB64(ENC_PRIV.ct));
+  PRIV=await sb.importKey('pkcs8',pk8,{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt']);try{window._asTok=await sha256hex('ptdas26|'+pw)}catch(e){}}
+
+function gtChip(g){const c={H:'g',K:'',M:'',X:''}[g.st];return `<span class="fl ${c}"${g.st==='X'?' style="background:#B3121F;color:#fff"':g.st==='M'?' style="background:var(--warn-soft);color:var(--warn)"':''}>${esc(g.label)}</span>`}
+function renderRoom(){const R=$('#room');
+  if(!roomAuth){R.innerHTML=`<form class="card gate" id="gate"><h2 style="font-size:24px">Ruang Asesor · Biodata</h2><p style="margin:0;color:var(--muted)">Khusus Tim Asesor PT DAS. Masukkan kata sandi tim untuk membuka dasbor dan membaca biodata peserta.</p><label class="f"><span class="lbl">Kata sandi</span><input class="in" type="password" id="pw" autocomplete="off"></label><button class="btn btn-p" type="submit">Buka</button></form>`;
+    $('#gate').addEventListener('submit',async e=>{e.preventDefault();const b=e.submitter||$('#gate button');b.disabled=true;b.textContent='Membuka…';
+      try{await unlock($('#pw').value.trim());roomAuth=true;renderRoom()}catch(err){toast('Kata sandi salah');$('#pw').value='';b.disabled=false;b.textContent='Buka'}});setTimeout(()=>$('#pw')&&$('#pw').focus(),60);return}
+  if(roomView==='detail'){renderDetail(R);return}
+  const D=roomData().map(e=>Object.assign(e,{g:gate(e.a),N:nilai(e.a)}));
+  const hay=e=>{const {foto,...r}=e.a;return JSON.stringify(r).toLowerCase()};
+  const flt={Semua:()=>true,'Memenuhi syarat':e=>e.g.st!=='X','Tidak memenuhi':e=>e.g.st==='X','Perlu verifikasi':e=>e.g.st==='K'||e.g.st==='M'};
+  const list=D.filter(e=>(flt[roomFilter]||flt.Semua)(e)&&(!roomQ||hay(e).includes(roomQ.toLowerCase()))).sort((x,y)=>(x.g.st==='X')-(y.g.st==='X')||y.N.n-x.N.n);
+  const cnt=st=>D.filter(e=>e.g.st===st).length;
+  R.innerHTML=`<div class="dash-top"><div><h2>Biodata & Portofolio · Digital Marketing PT DAS</h2><p>${D.length} dari ${TOTAL_PESERTA} peserta sudah masuk. Urutan: nilai biodata tertinggi; yang tidak memenuhi syarat di bawah.</p></div>
+    <div class="row"><button class="btn btn-s btn-sm" id="bList" type="button">Daftar pertanyaan, kunci & panduan</button><button class="btn btn-s btn-sm" id="bCsv" type="button">Unduh CSV</button><button class="btn btn-s btn-sm" id="bZip" type="button">Unduh semua foto (ZIP)</button><button class="btn btn-danger btn-sm" id="bClr" type="button">Hapus semua</button></div></div>
+   <div class="card import"><label class="lbl" for="imp" style="font-weight:700">Tempel kode hasil peserta (bila ada yang terkirim manual)</label><span class="hint" style="font-size:13px;color:var(--muted)">Data dari server tertarik otomatis saat Ruang Asesor dibuka. Kode <b style="font-family:var(--f-mono)">DASB2.</b> dari WA juga bisa ditempel.</span><textarea class="in" id="imp" placeholder="DASB2.xxxxxxxx…"></textarea><div class="row"><button class="btn btn-p btn-sm" id="bImp" type="button">Masukkan ke dasbor</button>${SUBMIT_URL?'<button class="btn btn-p btn-sm" id="bSync" type="button">🔄 Tarik data terbaru dari server</button>':''}<label class="btn btn-s btn-sm" style="cursor:pointer">📄 Pilih file kode (.txt)<input type="file" id="impFile" accept=".txt,text/plain" multiple hidden></label></div></div>
+   <div class="stats"><div class="stat"><b>${D.length}</b><small>Biodata masuk</small></div><div class="stat"><b>${D.length-cnt('X')}</b><small>Memenuhi syarat</small></div><div class="stat"><b>${cnt('X')}</b><small>Tidak memenuhi</small></div><div class="stat"><b>${cnt('K')+cnt('M')}</b><small>Perlu verifikasi</small></div><div class="stat"><b>${D.length?Math.round(D.reduce((s,e)=>s+e.N.d.n,0)/D.length):0}</b><small>Rata-rata skor DM</small></div></div>
+   <div class="filters">${Object.keys(flt).map(k=>`<button type="button" class="chip ${roomFilter===k?'on':''}" data-flt="${k}">${k}</button>`).join('')}<input class="in" id="q" placeholder="Cari nama, kampus, kata kunci…" value="${esc(roomQ)}"></div>
+   ${list.length?`<div class="plist">${list.map((e,ix)=>{const a=e.a,N=e.N,p=proses(e);
+     return `<div class="card pc" tabindex="0" role="button" data-open="${esc(e.id)}"${e.g.st==='X'?' style="opacity:.82;border-color:#B3121F;border-width:2px"':''}><div class="pc-top">${avHTML(a)}<div style="min-width:0"><b>${ix+1}. ${esc(a.nama||'Tanpa nama')}</b><small>${esc(a.jenjang||'')} ${esc(a.jurusan||'')} · ${esc(a.kampus||'')}</small></div><span class="mixb">${N.n}</span></div>
+      <div class="flags">${gtChip(e.g)}<span class="fl ${N.p.lv==='Kuat'?'g':''}">Portofolio ${N.p.n}</span><span class="fl ${N.d.n>=65?'g':''}">Kompetensi DM ${N.d.n}</span><span class="fl">Produksi ${N.pr.n}</span><span class="fl">${esc(a.lama||'—')}</span>${p.late?'<span class="fl">Lewat tenggat</span>':''}${okFoto(a.foto)?'':'<span class="fl">Tanpa foto</span>'}</div></div>`}).join('')}</div>`
+     :`<div class="card empty"><b>${D.length?'Tidak ada yang cocok':'Belum ada biodata masuk'}</b><span>${D.length?'Ubah filter atau kata kunci.':'Tekan “Tarik data terbaru dari server” atau tempel kode hasil.'}</span></div>`}`;
+  $('#bImp').onclick=importCodes;if($('#bSync'))$('#bSync').onclick=()=>syncServer(true);if(SUBMIT_URL&&!window._synced){window._synced=1;syncServer(false)}$('#impFile').onchange=async e=>{const fs=[...e.target.files];if(!fs.length)return;let t='';for(const f of fs){try{t+='\n'+await f.text()}catch(err){}}$('#imp').value+=t;e.target.value='';importCodes()};$('#bCsv').onclick=exportCSV;$('#bZip').onclick=exportZip;$('#bList').onclick=()=>{show('vList');setHeader(true,'Daftar Pertanyaan & Panduan');renderList()};
+  armDanger($('#bClr'),()=>{saveRoom([]);renderRoom();toast('Semua data dihapus dari dasbor ini (data di server tetap aman)')});
+  R.querySelectorAll('[data-flt]').forEach(b=>b.onclick=()=>{roomFilter=b.dataset.flt;renderRoom()});
+  $('#q').oninput=e=>{roomQ=e.target.value;clearTimeout(window._qt);window._qt=setTimeout(()=>{renderRoom();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)},250)};
+  R.querySelectorAll('[data-open]').forEach(c=>{c.onclick=()=>{roomSel=c.dataset.open;roomView='detail';renderRoom();window.scrollTo(0,0)};c.onkeydown=e=>{if(e.key==='Enter')c.click()}})}
+const pkey=a=>((a.nama||'').trim().toLowerCase()+'|'+String(a.wa||'').replace(/\D/g,'').slice(-8));
+async function importCodes(){const codes=[...new Set($('#imp').value.match(CODE_RE)||[])];if(!codes.length){toast('Tidak ada kode hasil yang terbaca');return}
+  const D=roomData();let add=0,upd=0,bad=0;
+  for(const c of codes){const o=await decodeCode(c);if(!o||o.needKey){bad++;continue}const key=pkey(o.a);
+    const i=D.findIndex(e=>pkey(e.a)===key);const entry={id:'p'+o.ts+'_'+Math.random().toString(36).slice(2,6),ts:o.ts,a:o.a,m:o.m||{}};
+    if(i>-1){if(o.ts>=D[i].ts){D[i]=entry;upd++}}else{D.push(entry);add++}}
+  D.sort((x,y)=>(x.a.kategori||'').localeCompare(y.a.kategori||'')||(x.a.nama||'').localeCompare(y.a.nama||''));
+  if(!saveRoom(D.map(({g,...r})=>r))){toast('Penyimpanan browser penuh. Unduh CSV dulu, lalu hapus sebagian data.');return}renderRoom();
+  toast([add&&add+' peserta baru',upd&&upd+' diperbarui',bad&&bad+' kode rusak/terpotong'].filter(Boolean).join(' · ')||'Kode sudah ada di dasbor')}
+function fmtVal(f,v){if(f.type==='photo')return okFoto(v)?'Ada (lihat foto di atas)':v==='nanti'?'📩 Menyusul lewat WA (cek chat admin)':null;
+  if(!isFilled(f,v)&&!(v!=null&&String(v).trim()))return null;
+  if(f.type==='multi')return v.join(', ');if(f.type==='check')return v?'Ya, setuju':null;if(f.type==='scale')return v+' / '+f.max;
+  if(f.type==='rank')return v.map((ix,p)=>(p+1)+'. '+((f.items[ix]||{}).t||'')+' ['+((f.items[ix]||{}).k||'')+']').join('\n');
+  if(f.type==='grid')return v.length+' slot: '+v.join(', ');
+  if(f.type==='pairs')return f.items.map(p=>'• '+(v[p.id]==='a'?p.a:v[p.id]==='b'?p.b:'—')+(p.hi&&v[p.id]?(v[p.id]===p.hi?'  [target tinggi]':''):'')+(p.ind&&v[p.id]===p.ind?'  [lewat pihak ketiga]':'')).join('\n');
+  if(f.type==='matrix')return f.rows.map(r=>'• '+r.t+(r.fake?' [FIKTIF]':'')+(r.lie?' [TERLALU SEMPURNA]':'')+': '+(v[r.id]!=null?f.cols[v[r.id]]:'—')).join('\n');
+  if(f.type==='date'){const d=new Date(v);return isNaN(d)?v:d.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'})+(age(v)?' ('+age(v)+' th)':'')}
+  if(f.key&&f.scen){const k=keyOf({[f.id]:v},f.id);return v+(k?'  ['+({ok:'wajar',bias:'BIAS',err:'salah logika',bad:'MEMPERLUAS KONFLIK',mid:'menghindar'}[k])+']':'')}
+  return String(v)}
+function meterRow(l,v){return `<div class="kv"><div><small>${esc(l)}</small>${v}</div></div>`}
+
+function renderDetail(R){const D=roomData();const e=D.find(x=>x.id===roomSel);if(!e){roomView='list';renderRoom();return}
+  const a=e.a,g=gate(a),N=nilai(a),p=proses(e),ks=kesediaan(a),jj=kejujuran(a),sr=a.rate||{};
+  const q=t=>t?'“'+esc(String(t))+'”':'<span style="color:var(--muted)">—</span>';
+  const fmtDM=f=>{const v=a[f.id];if(!v)return '<span style="color:var(--muted)">Tidak dijawab</span>';const ok=scOf(a,f.id)===1;return esc(v)+(ok?' <b style="color:#1F7A3A">✓</b>':` <b style="color:#B3121F">✗</b> <small>(kunci: ${esc(f.opts[f.sc.indexOf(1)])})</small>`)};
+  const secs=LEVELS.map((L,i)=>`<section class="card sec"><h3><span class="num">P${i+1}</span>${esc(L.title)}</h3><dl style="margin:0">${L.fields.map(f=>{if(!shown(f,a)&&a[f.id]==null)return '';
+     if(f.cat)return `<div class="qa"><dt>${esc(f.label)} <span class="pill-s">${esc(DMCAT[f.cat])}</span></dt><dd>${fmtDM(f)}</dd></div>`;
+     if(/^link_/.test(f.id))return `<div class="qa"><dt>${esc(f.label)}</dt><dd>${linkHTML(a[f.id])}</dd></div>`;
+     const v=fmtVal(f,a[f.id]);return `<div class="qa"><dt>${esc(f.label)} <span class="pill-s">${esc(ASP[f.asp]||f.asp)}</span></dt><dd class="${v?'':'nil'}">${v?esc(v):'Tidak diisi'}</dd></div>`}).join('')}</dl></section>`).join('');
+  R.innerHTML=`<div class="pr-head"><img src="${$('.lg-btn img').src}" alt="PT DAS" style="height:46px"><div><b>Laporan Biodata & Portofolio · Digital Marketing PT DAS 2026</b><small>RAHASIA · hanya untuk Tim Asesor & Direksi · dicetak ${esc(new Date().toLocaleString('id-ID',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'}))}</small></div></div>
+   <div class="row noprint" style="justify-content:space-between"><button class="btn btn-s btn-sm" id="bBack" type="button">← Semua peserta</button><div class="row"><button class="btn btn-p btn-sm" id="bPrintDet" type="button">📄 Cetak laporan (PDF)</button><button class="btn btn-danger btn-sm" id="bDel" type="button">Hapus peserta ini</button></div></div>
+   <div class="card det-h">${okFoto(a.foto)?`<img src="${a.foto}" alt="Foto ${esc(a.nama||'')}" style="width:120px;aspect-ratio:4/5;object-fit:cover;border-radius:16px;box-shadow:var(--shadow)">`:avHTML(a)}<div style="flex:1;min-width:220px"><h2>${esc(a.nama||'Tanpa nama')}${a.panggilan?` <span style="color:var(--muted);font-weight:600;font-size:.7em">“${esc(a.panggilan)}”</span>`:''}</h2>
+    <div class="meta">${[esc((a.jenjang||'')+' '+(a.jurusan||'')),esc(a.kampus||''),a.lulus&&'lulus '+esc(a.lulus),a.ipk&&'IPK '+esc(a.ipk),age(a.tgl_lahir)&&age(a.tgl_lahir)+' tahun',esc(a.domisili||''),a.wa&&'WA '+esc(a.wa),a.email&&esc(a.email)].filter(Boolean).join(' · ')}</div>
+    <div class="meta" style="margin-top:6px">${gtChip(g)} ${g.syarat.map(x=>`<span class="fl">${esc(x)}</span>`).join(' ')} ${p.late?'<span class="fl">Masuk lewat tenggat</span>':''}</div>
+    ${okFoto(a.foto)?`<div class="meta noprint" style="margin-top:6px"><button type="button" class="linkbtn" id="bFoto">Unduh foto</button></div>`:''}</div><div class="mixbig"><b>${N.n}</b><small>Nilai biodata</small></div></div>
+   <section class="card sec anl"><h3><span class="num">R</span>Ringkasan untuk Direksi</h3><p class="narasi">${esc(narasi(a))}</p>
+    <div class="kgrid"><div><small>Portofolio & pengalaman</small><b>${N.p.n}/100</b><span>${esc(N.p.lv)}</span></div><div><small>Kompetensi digital marketing</small><b>${N.d.n}/100</b><span>${N.d.ok} dari ${N.d.tot} benar · ${esc(N.d.lv)}</span></div><div><small>Produksi foto & video</small><b>${N.pr.n}/100</b><span>${N.pr.vid} aplikasi video · ${N.pr.fot} aplikasi foto</span></div><div><small>Kesediaan & komitmen</small><b>${N.k.n}/100</b><span>${esc(N.k.lv)}</span></div></div>
+    <p class="small-m">Nilai biodata = 40% portofolio + 35% kompetensi DM + 15% produksi + 10% komitmen. Menolak ketentuan wajib atau bukan sarjana = tidak memenuhi syarat, apa pun nilainya.</p></section>
+   <div class="probe"><h3>Bahan pendalaman untuk wawancara</h3><ul>${probes(a).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+   <div class="hl"><div class="card"><h3>Syarat & verifikasi</h3>${g.items.map(i=>`<div class="gi"><span class="d ${i.on?'on':''}"></span><div><b>${i.k} · ${esc(i.n)}</b><small>${esc(i.ev)}</small></div><span class="pill-s"${i.on?` style="background:${i.gugur?'#B3121F':'var(--warn)'};color:#fff;border-color:transparent"`:''}>${i.on?(i.gugur?'Gugur':'Cek'):'Aman'}</span></div>`).join('')}
+     <h4 style="margin:14px 0 6px">Kesediaan pada ketentuan</h4><ul style="margin:0;padding-left:18px">${SEDIA.map(r=>{const v=(a.sedia||{})[r.id];return `<li>${esc(r.t)}${r.wajib?' <small>(wajib)</small>':''}: <b style="color:${v===1?'#B3121F':'#1F7A3A'}">${v==null?'—':SEDIA_COLS[v]}</b></li>`}).join('')}</ul></div>
+    <div class="card"><h3>Portofolio & bukti karya</h3>
+     ${meterRow('Link portofolio',linkHTML(a.link_porto))}${meterRow('Karya foto',linkHTML(a.link_foto))}${meterRow('Karya video',linkHTML(a.link_video))}${meterRow('Insight/hasil kampanye',linkHTML(a.link_insight))}
+     ${meterRow('Akun yang dikelola',q(a.akun_kelola))}${meterRow('Kampanye terbaik',q(a.kampanye)+'<br><b>Angka kunci:</b> '+esc(a.kampanye_angka||'—'))}
+     ${meterRow('Rincian skor portofolio',N.p.part.map(x=>esc(x[0])+' '+Math.round(x[1])+'/'+x[2]).join(' · '))}</div></div>
+   <div class="hl"><div class="card"><h3>Kompetensi DM per kelompok</h3>${Object.entries(N.d.cat).map(([k,v])=>meterRow(DMCAT[k],`<b>${v.ok} / ${v.n}</b> benar`)).join('')}
+     ${meterRow('Penilaian diri vs hasil',RATE.map(r=>esc(r.t)+': '+(sr[r.id]!=null?RATE_COLS[sr[r.id]]:'—')).join('<br>'))}</div>
+    <div class="card"><h3>Motivasi & komitmen</h3>${meterRow('Alasan memilih posisi ini',q(a.motivasi))}${meterRow('Rencana 30 hari pertama',q(a.rencana30))}
+     ${meterRow('Harapan dari magang',esc((a.harap||[]).join(', ')||'—'))}${meterRow('Bila belum ada posisi tetap',esc(a.setelah||'—'))}${meterRow('Kegiatan lain',esc(a.kegiatan_lain||'—')+(a.kegiatan_detail?' · '+esc(a.kegiatan_detail):''))}
+     ${meterRow('Keinginan tampil baik',jj.lie+'/5 pernyataan terlalu sempurna diakui'+(jj.flag?' · <b style="color:var(--warn)">baca laporan diri dengan hati-hati</b>':''))}
+     ${meterRow('Proses pengisian',p.mnt+' menit (soal DM '+p.mntDM+' menit) · keluar halaman '+p.blur+'× (saat soal DM '+p.blDM+'×) · '+p.chars+' huruf esai'+(p.late?' · lewat tenggat':''))}</div></div>
+   ${secs}`;
+  $('#bBack').onclick=()=>{roomView='list';renderRoom()};
+  $('#bPrintDet').onclick=()=>{document.body.classList.add('pr-detail');setTimeout(()=>{try{window.print()}catch(err){toast('Cetak tidak tersedia di tampilan ini.')}setTimeout(()=>document.body.classList.remove('pr-detail'),800)},60)};
+  const bf=$('#bFoto');if(bf)bf.onclick=()=>downloadURL(dataURLtoBlob(a.foto),phFileName(a));
+  armDanger($('#bDel'),()=>{saveRoom(roomData().filter(x=>x.id!==e.id));roomView='list';renderRoom();toast('Peserta dihapus dari dasbor')})}
+function flatVal(f,v){if(v==null)return '';if(f.type==='photo')return okFoto(v)?'Ada':v==='nanti'?'Menyusul (WA)':'Tidak';
+  if(f.type==='rank')return (v||[]).map(ix=>(f.items[ix]||{}).t).join(' > ');
+  if(f.type==='pairs')return f.items.map(p=>(v[p.id]==='a'?p.a:v[p.id]==='b'?p.b:'')).join(' | ');
+  if(f.type==='matrix')return f.rows.map(r=>r.t+': '+(v[r.id]!=null?f.cols[v[r.id]]:'')).join(' | ');
+  if(Array.isArray(v))return v.join(', ');if(v===true)return 'Ya';return String(v)}
+
+function exportCSV(){const D=roomData();if(!D.length){toast('Belum ada data peserta');return}
+  const qv=s=>{s=String(s==null?'':s);if(/^[=+\-@]|^0\d{6,}$/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};
+  const head=['Waktu masuk','Status','Nilai biodata','Portofolio','Kompetensi DM','DM benar','Produksi','Komitmen','Ketentuan wajib ditolak','Catatan syarat','Keinginan tampil baik','Menit pengisian','Keluar halaman',...ALL_FIELDS.map(f=>f.label.slice(0,80))];
+  const rows=D.map(e=>{const a=e.a,g=gate(a),N=nilai(a),p=proses(e);
+    return [new Date(e.ts).toLocaleString('id-ID'),g.label,N.n,N.p.n,N.d.n,N.d.ok,N.pr.n,N.k.n,kesediaan(a).gugur.map(r=>r.t).join(' | '),g.syarat.join(' | '),kejujuran(a).lie,p.mnt,p.blur,...ALL_FIELDS.map(f=>flatVal(f,a[f.id]))]});
+  const csv='﻿'+[head,...rows].map(r=>r.map(qv).join(';')).join('\r\n');
+  try{downloadURL(new Blob([csv],{type:'text/csv;charset=utf-8'}),'Biodata_Digital_Marketing_PTDAS_2026.csv');toast('CSV diunduh')}catch(err){toast('Unduhan diblokir.')}}
+/* ZIP sederhana (tanpa kompresi) untuk foto semua peserta */
+const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(u){let c=0xFFFFFFFF;for(let i=0;i<u.length;i++)c=CRC[(c^u[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0}
+function makeZip(files){const enc=new TextEncoder(),parts=[],cen=[];let off=0;
+  for(const f of files){const nm=enc.encode(f.name),d=f.data,crc=crc32(d),h=new DataView(new ArrayBuffer(30));
+    h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x0800,true);h.setUint32(14,crc,true);h.setUint32(18,d.length,true);h.setUint32(22,d.length,true);h.setUint16(26,nm.length,true);
+    parts.push(new Uint8Array(h.buffer),nm,d);const c=new DataView(new ArrayBuffer(46));
+    c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x0800,true);c.setUint32(16,crc,true);c.setUint32(20,d.length,true);c.setUint32(24,d.length,true);c.setUint16(28,nm.length,true);c.setUint32(42,off,true);
+    cen.push(new Uint8Array(c.buffer),nm);off+=30+nm.length+d.length}
+  const csz=cen.reduce((s,x)=>s+x.length,0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,csz,true);e.setUint32(16,off,true);
+  return new Blob([...parts,...cen,new Uint8Array(e.buffer)],{type:'application/zip'})}
+async function exportZip(){const D=roomData().filter(e=>okFoto(e.a.foto));if(!D.length){toast('Belum ada foto');return}
+  const seen={};const files=D.map(e=>{let n=phFileName(e.a);if(seen[n])n=n.replace('.jpg','_'+(++seen[n])+'.jpg');else seen[n]=1;
+    return {name:n,data:new Uint8Array(atob(e.a.foto.split(',')[1]).split('').map(c=>c.charCodeAt(0)))}});
+  downloadURL(makeZip(files),'Foto_Peserta_PT DAS_2026.zip');toast(files.length+' foto diunduh dalam ZIP')}
+
+/* ══════════ DAFTAR PERTANYAAN & PANDUAN ANALISA ══════════ */
+
+const TYPE_TXT={text:'Isian singkat',tel:'Isian nomor',number:'Isian angka',date:'Tanggal',textarea:'Esai singkat',chips:'Pilih satu',multi:'Pilih beberapa',scale:'Skala',check:'Centang persetujuan',pairs:'Ini atau itu',rank:'Urutkan',matrix:'Pilihan per baris',grid:'Kalender slot',photo:'Foto (selfie/galeri)'};
+function optsTxt(f){
+  if(f.cat)return f.opts.map((o,i)=>o+(f.sc[i]?' [KUNCI]':'')).join(' · ');
+  if(f.type==='chips'||f.type==='multi')return f.opts.map((o,i)=>o+(f.sc?' ['+f.sc[i]+']':'')).join(' · ');
+  if(f.type==='matrix')return f.rows.map(r=>r.t+(r.lie?' [LIE]':'')+(r.wajib?' [WAJIB]':'')).join(' · ')+'  →  pilihan: '+f.cols.join(' / ');
+  if(f.type==='photo')return 'Selfie atau galeri · dipotong 4:5 otomatis';
+  if(f.minc)return 'min. '+f.minc+' huruf';return ''}
+function renderList(){const total=LEVELS.reduce((s,l)=>s+l.mnt,0);let no=0;
+  $('#dp').innerHTML=`<div class="row noprint" style="justify-content:space-between"><button class="btn btn-s btn-sm" type="button" id="bBackRoom">← Ruang Asesor</button><button class="btn btn-p btn-sm" type="button" id="bPrint">Cetak / simpan PDF</button></div>
+   <header style="display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap"><div style="flex:1;min-width:260px"><span class="eyebrow" style="color:var(--amber)">Seleksi MagangHub PT DAS · Digital Marketing · Dokumen internal tim</span><h2>Biodata: Daftar Pertanyaan, Kunci & Panduan Analisa</h2>
+    <p style="color:var(--muted);margin-top:6px">${LEVELS.length} pos · ${ALL_FIELDS.length} butir · ±${total} menit · tenggat ${DEADLINE}. Kunci jawaban, skor, [LIE], dan [WAJIB] tidak tampil di layar peserta.</p></div>${document.querySelector('.logos').outerHTML}</header>
+   <div class="box"><h3>Cara membaca nilai</h3><ul>
+    <li><b>Syarat gugur</b>: menolak salah satu ketentuan bertanda [WAJIB] di Pos 5, atau pendidikan bukan S1/D4/S2.</li>
+    <li><b>Portofolio (0–100)</b>: lama pengalaman 20 · jumlah akun 10 · follower terbesar 10 · iklan berbayar 15 · bukti hasil kampanye (≥120 huruf dan memuat angka) 15 · link portofolio 10 · link foto & video 10 · aplikasi dikuasai 10.</li>
+    <li><b>Kompetensi DM (0–100)</b>: ${DMQ.length} soal, 4 kelompok (${Object.values(DMCAT).join(', ')}). ≥80 Sangat baik · 65–79 Baik · 50–64 Cukup · &lt;50 Kurang.</li>
+    <li><b>Produksi (0–100)</b>: aplikasi video & foto, perlengkapan, 6 soal produksi, dan penilaian diri foto/video/editing.</li>
+    <li><b>Komitmen (0–100)</b>: kesediaan, sikap bila belum diangkat, kegiatan lain, waktu mulai, dan skala keinginan tampil baik.</li>
+    <li><b>Nilai biodata</b> = 40% portofolio + 35% kompetensi DM + 15% produksi + 10% komitmen. Dipakai bersama nilai Psikotes untuk memilih 8 peserta Sabtu sore.</li>
+    <li><b>Verifikasi</b> (bukan gugur): C1 keinginan tampil baik (≥3 dari 5), C2 klaim kemampuan tinggi tetapi skor DM &lt;50, C3 link karya tidak valid.</li></ul></div>
+   <h3>Daftar pertanyaan</h3>
+   <table><thead><tr><th>No</th><th>Pertanyaan dan pilihan</th><th>Tipe</th><th>Aspek</th></tr></thead><tbody>
+   ${LEVELS.map((L,li)=>`<tr><td colspan="4" class="lvh">Pos ${li+1} · ${esc(L.title)} · ±${L.mnt} menit</td></tr>`+L.fields.map(f=>{no++;const o=optsTxt(f);
+     return `<tr><td>${no}</td><td>${esc(f.label)}${f.show?' <span class="opt">(muncul bersyarat)</span>':''}${o?`<span class="opt">${esc(o)}</span>`:''}</td><td>${esc(TYPE_TXT[f.type]||f.type)}${f.req?'':'<span class="opt">opsional</span>'}</td><td class="asp">${esc(f.cat?DMCAT[f.cat]:(ASP[f.asp]||f.asp))}</td></tr>`}).join('')).join('')}
+   </tbody></table>`;
+  $('#bPrint').onclick=()=>{document.body.classList.add('pr-list');setTimeout(()=>{try{window.print()}catch(e){toast('Cetak tidak tersedia di tampilan ini.')}setTimeout(()=>document.body.classList.remove('pr-list'),800)},60)};
+  $('#bBackRoom').onclick=()=>{show('vRoom');setHeader(true);renderRoom()};
+}
+
+
+/* ══════════ KAMERA LAPTOP & PENYIMPANAN AMAN ══════════ */
+const IS_DESK=!(matchMedia('(pointer:coarse)').matches||/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent||''))&&!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia);
+let CAM=null;
+function camClose(){try{CAM&&CAM.getTracks().forEach(t=>t.stop())}catch(e){}CAM=null;const m=document.getElementById('camModal');if(m)m.remove()}
+function camFallback(msg){camClose();toast(msg);const g=document.querySelector('input[data-photoin="galeri"]');if(g)setTimeout(()=>g.click(),300)}
+async function camOpen(){camClose();
+  document.body.insertAdjacentHTML('beforeend','<div class="cpmodal" id="camModal"><div class="cpbox"><h3>Selfie dengan kamera laptop</h3><p>Hadapkan wajah ke kamera, posisikan di tengah, cahaya dari depan. Bila browser bertanya izin kamera, pilih <b>Izinkan / Allow</b>.</p><div class="camwrap"><video id="camV" autoplay playsinline muted></video><div class="camguide"></div></div><div class="bk-row"><button class="btn btn-p" type="button" id="camShot" disabled>📸 Ambil foto</button><button class="btn btn-s" type="button" id="camFile">Pilih file foto saja</button><button class="btn btn-s" type="button" id="camX">Batal</button></div></div></div>');
+  document.getElementById('camX').onclick=camClose;
+  document.getElementById('camFile').onclick=()=>{camClose();const g=document.querySelector('input[data-photoin="galeri"]');if(g)g.click()};
+  try{CAM=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:1280},height:{ideal:960}},audio:false})}
+  catch(e){camFallback(e&&e.name==='NotAllowedError'?'Izin kamera ditolak. Silakan pilih file foto dari laptop.':'Kamera laptop tidak terdeteksi. Silakan pilih file foto dari laptop.');return}
+  const v=document.getElementById('camV');if(!v){camClose();return}v.srcObject=CAM;
+  v.onloadedmetadata=()=>{v.play().catch(()=>{});document.getElementById('camShot').disabled=false};
+  document.getElementById('camShot').onclick=()=>{const w=v.videoWidth,h=v.videoHeight;if(!w||!h){toast('Kamera belum siap, tunggu sebentar.');return}
+    const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(v,0,0,w,h);
+    c.toBlob(bl=>{camClose();if(!bl){toast('Foto gagal diambil. Coba lagi atau pilih file.');return}window._phPick=Date.now();phLoad(bl,'kamera')},'image/jpeg',.92)}}
+document.addEventListener('click',e=>{if(!IS_DESK)return;const lb=e.target.closest&&e.target.closest('label.ph-pick');if(!lb||!lb.querySelector('input[data-photoin="kamera"]'))return;
+  e.preventDefault();e.stopPropagation();window._phPick=Date.now();camOpen()},true);
+/* simpan draf seketika saat tab ditutup / disembunyikan, supaya bisa dilanjutkan */
+function flushDraft(){try{clearTimeout(saveT);if(typeof S!=='undefined')store.set(DRAFT_KEY,{a:S.a,lvl:S.lvl,max:S.max,done:S.done,m:S.m,ts:Date.now()})}catch(e){}}
+addEventListener('pagehide',flushDraft);addEventListener('beforeunload',flushDraft);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)flushDraft()});
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+(function(){const d=store.get(DRAFT_KEY,null);if(d&&d.a&&Object.keys(d.a).length>1&&!location.hash){setTimeout(()=>toast(d.done?'Selamat datang kembali. Kode hasil Anda masih tersimpan di bawah.':'Selamat datang kembali. Jawaban Anda tersimpan, silakan lanjutkan dari Pos '+((d.lvl||0)+1)+'.'),900)}})();
+
+/* ══════════ KIRIM OTOMATIS KE ASESOR ══════════ */
+const SUBMIT_URL="";const SENT_KEY='dasdm26_bio_sent';
+const sha256hex=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(x=>x.toString(16).padStart(2,'0')).join('');
+const codeId=c=>c.length+':'+c.slice(-24);
+function autoUI(st,msg){const b=$('#autoSt'),man=$('#manualSend'),sm=$('#btnShowManual');if(!b)return;b.hidden=false;b.className='autost '+st;b.innerHTML=msg;
+  if(st==='ok'){man.hidden=true;sm.hidden=false;$('#wipeRow').hidden=false}else{man.hidden=false;sm.hidden=true}}
+let autoBusy=false;
+async function autoSend(code,manual){if(!SUBMIT_URL||!code||autoBusy)return;
+  const sent=store.get(SENT_KEY,null);if(sent&&sent.id===codeId(code)&&!manual){autoUI('ok','✅ <b>Hasil Anda sudah tersimpan di Ruang Asesor</b> ('+new Date(sent.at).toLocaleString('id-ID',{dateStyle:'medium',timeStyle:'short'})+'). Anda <b>tidak perlu</b> mengirim kode lagi. Terima kasih!');return}
+  autoBusy=true;autoUI('wait','⏳ <b>Menyimpan hasil Anda ke Ruang Asesor…</b> Jangan tutup halaman ini dulu.');
+  const body=JSON.stringify({v:1,app:'bio',code,nama:S.a.nama||'',wa:S.a.wa||'',info:(S.a.jenjang||'')+' '+(S.a.jurusan||''),tgl:new Date().toISOString().slice(0,10),mnt:proses({a:S.a,m:S.m,ts:Date.now()}).mnt});let ok=false;
+  for(let i=0;i<3&&!ok;i++){try{const r=await fetch(SUBMIT_URL,{method:'POST',body,redirect:'follow'});const j=await r.json();ok=!!(j&&j.ok)}catch(e){}if(!ok)await new Promise(r=>setTimeout(r,1500*(i+1)))}
+  autoBusy=false;
+  if(ok){store.set(SENT_KEY,{id:codeId(code),at:Date.now()});autoUI('ok','✅ <b>Hasil Anda sudah tersimpan otomatis di Ruang Asesor.</b> Anda <b>tidak perlu</b> mengirim kode lagi. Terima kasih, sampai jumpa di psikotes Zoom Sabtu pagi!')}
+  else autoUI('bad','⚠️ <b>Penyimpanan otomatis belum berhasil</b> (biasanya karena sinyal internet). <button class="btn btn-p btn-sm" type="button" id="btnRetry">🔄 Coba simpan lagi</button><br><small>Atau kirim kode secara manual lewat salah satu cara di bawah.</small>')}
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='btnRetry')autoSend($('#codeBox').value,true);if(e.target&&e.target.id==='btnShowManual'){$('#manualSend').hidden=false;e.target.hidden=true}});
+addEventListener('online',()=>{const c=$('#codeBox')&&$('#codeBox').value;if(c&&!$('#vDone').hidden){const s=store.get(SENT_KEY,null);if(!s||s.id!==codeId(c))autoSend(c)}});
+const _showDone0=showDone;showDone=function(code,ts,ok,quiet){_showDone0(code,ts,ok,quiet);autoSend(code)};
+
+async function syncServer(loud){if(!SUBMIT_URL)return;if(!window._asTok){toast('Masuk ulang ke Ruang Asesor dulu.');return}
+  const bt=$('#bSync');if(bt){bt.disabled=true;bt.textContent='⏳ Menarik data…'}
+  try{const r=await fetch(SUBMIT_URL+'?app=bio&t='+window._asTok+'&_='+Date.now());const j=await r.json();
+    if(!j.ok){toast(j.err==='akses'?'Server menolak: kata sandi tidak cocok dengan server.':'Server belum siap: '+(j.err||''));return}
+    const codes=(j.rows||[]).map(x=>x[1]).filter(Boolean);const D=roomData();const have=new Set(D.map(e=>e.code||''));
+    if(!codes.length){if(loud)toast('Belum ada data masuk di server.');return}
+    $('#imp').value=codes.join('\n');await importCodes();window._lastSync=Date.now()}
+  catch(e){if(loud)toast('Gagal menghubungi server. Cek internet lalu coba lagi.')}
+  finally{const b2=$('#bSync');if(b2){b2.disabled=false;b2.textContent='🔄 Tarik data terbaru dari server'}}}
+/* ══════════ BOOT ══════════ */
+(function(){const ua=navigator.userAgent||'';const inApp=/; wv\)|FBAN|FBAV|Instagram|WhatsApp|Line\//i.test(ua)||location.protocol==='content:';const h=$('#openHint');if(h&&inApp){h.classList.add('warn');h.innerHTML='⚠️ <b>Anda membuka file ini langsung dari WhatsApp.</b> Itu boleh, asal <b>halaman ini jangan ditutup</b> sampai kode terkirim. Kalau perlu membuka aplikasi lain, kembalilah ke sini lewat <b>tombol tab browser</b> (kotak berangka di kanan atas), <b>jangan</b> mengetuk file dari WhatsApp lagi, karena file yang dibuka ulang bisa mulai dari kosong.'}})();
+function openAsesor(){show('vRoom');setHeader(true);renderRoom();history.replaceState(null,'','#asesor')}
+$('#btnAsesor').addEventListener('click',()=>{if(!$('#vRoom').hidden||!$('#vList').hidden){leaveRoom();history.replaceState(null,'',location.pathname+location.search);return}openAsesor()});
+if(location.hash==='#asesor'){renderCard();openAsesor()}
+else if(S.done){renderCard();const c=savedCode();if(c&&(!c.sig||c.sig===JSON.stringify(S.a)))showDone(c.code,c.ts,true,true);else finish(true).catch(showInsecure)}
+else renderCard();
+
+})();
+</script>
+</body>
+</html>
