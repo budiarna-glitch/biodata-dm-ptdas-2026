@@ -592,31 +592,31 @@ const ASP={ID:'Identitas & syarat',PD:'Pendidikan',PF:'Pengalaman & portofolio',
 const DMCAT={S:'Strategi & konsep',H:'Hitungan metrik',P:'Produksi foto & video',E:'Etika & operasional'};
 const Q=(id,cat,label,opts,k)=>({id,cat,label,type:'chips',opts,sc:opts.map((_,i)=>i===k?1:0),req:1,full:1,asp:'DM',why:'Kunci: '+opts[k]});
 const DMQ=[
- Q('q01','H','Engagement rate (ER) sebuah postingan dihitung dari…',['Jumlah follower ÷ jumlah postingan','(Like + komentar + share + save) ÷ jangkauan atau follower × 100%','Jumlah view ÷ durasi video','Jumlah like ÷ jumlah komentar'],1),
- Q('q02','S','Apa arti CTR (click-through rate)?',['Klik ÷ tayangan (impressions) × 100%','Konversi ÷ klik × 100%','Biaya ÷ klik','Tayangan ÷ jangkauan'],0),
- Q('q03','S','Apa beda reach dan impressions?',['Keduanya sama saja','Reach = jumlah like; impressions = jumlah follower baru','Reach = jumlah akun unik yang melihat; impressions = total berapa kali konten tampil','Reach = tayangan berbayar; impressions = tayangan organik'],2),
- Q('q04','H','Iklan Rp1.500.000 menghasilkan 300.000 impressions. Berapa CPM-nya?',['Rp500','Rp15.000','Rp50.000','Rp5.000'],3),
- Q('q05','H','Anggaran iklan Rp2.000.000 menghasilkan 40 pembelian. Berapa CPA (biaya per akuisisi)?',['Rp50.000','Rp80.000','Rp20.000','Rp5.000'],0),
- Q('q06','H','Biaya iklan Rp1.000.000, omzet dari iklan Rp4.000.000. Berapa ROAS-nya?',['0,25','3','4 (400%)','5'],2),
- Q('q07','H','Sebuah postingan menjangkau 8.000 akun dan mendapat 400 like, 60 komentar, 20 share, 120 save. Berapa ER berdasarkan jangkauan?',['5%','6%','12,5%','7,5%'],3),
- Q('q08','H','Iklan tayang 50.000 kali dan diklik 750 kali. Berapa CTR-nya?',['1,5%','0,15%','15%','7,5%'],0),
- Q('q09','P','Pada video pendek (Reels/TikTok), "hook" paling efektif diletakkan di…',['Akhir video','1–3 detik pertama','Tengah video','Caption saja'],1),
- Q('q10','S','Urutan funnel pemasaran yang tepat adalah…',['Konversi → Kesadaran → Pertimbangan → Loyalitas','Loyalitas → Pertimbangan → Kesadaran → Konversi','Kesadaran → Pertimbangan → Konversi → Loyalitas','Pertimbangan → Kesadaran → Loyalitas → Konversi'],2),
- Q('q11','S','Tujuan kampanye: menambah kunjungan ke website toko online. Objective Meta Ads yang paling tepat adalah…',['Awareness','Engagement','App promotion','Traffic'],3),
- Q('q12','S','Retargeting adalah…',['Menayangkan iklan ke orang yang pernah berinteraksi dengan brand atau website','Mengganti target pasar setiap bulan','Mengunggah ulang konten lama','Menghapus iklan yang gagal'],0),
- Q('q13','S','Content pillar adalah…',['Jadwal jam posting harian','Beberapa tema utama konten yang diulang secara terencana','Tiang lampu untuk studio foto','Jumlah konten per minggu'],1),
- Q('q14','S','A/B testing pada konten atau iklan berarti…',['Membuat dua akun berbeda','Menguji ke dua kota sekaligus','Membandingkan dua versi dengan satu perbedaan untuk melihat mana yang lebih efektif','Memposting konten yang sama dua kali'],2),
- Q('q15','S','UGC (user generated content) adalah…',['Konten yang dibuat pelanggan/pengguna tentang brand','Konten buatan tim internal','Iklan berbayar di Google','Konten yang dibuat dengan AI'],0),
- Q('q16','S','Cara paling tepat menentukan jam posting terbaik adalah…',['Mengikuti artikel di internet','Selera admin','Melihat data insight jam aktif audiens akun sendiri','Mengikuti jam kerja kantor'],2),
- Q('q17','P','Rasio aspek video untuk Reels/TikTok yang ideal adalah…',['16:9','1:1','4:3','9:16'],3),
- Q('q18','E','Ada komentar negatif yang mulai viral tentang produk perusahaan. Respons pertama yang paling tepat…',['Tanggapi cepat dan sopan, akui keluhan, arahkan ke jalur pribadi, laporkan ke atasan','Hapus semua komentar negatif','Balas dan debat agar terlihat tegas','Diamkan sampai reda sendiri'],0),
- Q('q19','E','Menggunakan lagu populer di konten akun bisnis sebaiknya…',['Pakai lagu apa pun asal sedang viral','Pakai musik dari pustaka resmi platform untuk bisnis atau musik berlisensi','Ambil dari YouTube lalu unggah ulang','Tidak masalah karena semua orang melakukannya'],1),
- Q('q20','S','KPI yang paling tepat untuk kampanye awareness adalah…',['Jumlah pembelian','ROAS','Jangkauan (reach) dan impressions','CPA'],2),
- Q('q21','P','Teknik rule of thirds dalam fotografi berarti…',['Memotret tiga kali lalu pilih yang terbaik','Menempatkan objek utama pada garis atau titik potong sepertiga bingkai','Memakai tiga lampu sekaligus','Mengurangi exposure sepertiga stop'],1),
- Q('q22','P','Tiga pengaturan utama "exposure triangle" pada kamera adalah…',['ISO, aperture, shutter speed','White balance, fokus, zoom','Resolusi, frame rate, bitrate','Kontras, saturasi, ketajaman'],0),
- Q('q23','P','Agar hasil slow motion halus, video sebaiknya direkam di…',['24 fps lalu diperlambat','30 fps lalu dipercepat','Resolusi 4K tanpa memperhatikan fps','60–120 fps lalu diperlambat saat editing'],3),
- Q('q24','P','B-roll dalam produksi video adalah…',['Rekaman utama narasumber','Gulungan kabel cadangan','Footage pendukung yang disisipkan di atas narasi utama','Bagian akhir video'],2),
- Q('q25','E','Penggunaan hashtag yang paling efektif adalah…',['Selalu 30 hashtag populer','Beberapa hashtag relevan yang sesuai niche dan audiens','Tanpa hashtag sama sekali','Hashtag acak yang sedang trending'],1)
+ Q('q01','H','Engagement rate (ER) sebuah postingan dihitung dari…',['Jumlah share ÷ jumlah follower baru','Jumlah follower ÷ jumlah postingan','(Like + komentar + share + save) ÷ jangkauan atau follower × 100%','Jumlah view ÷ durasi video','Jumlah like ÷ jumlah komentar'],2),
+ Q('q02','S','Apa arti CTR (click-through rate)?',['Klik ÷ tayangan (impressions) × 100%','Konversi ÷ klik × 100%','Jumlah komentar ÷ jumlah like × 100%','Biaya ÷ klik','Tayangan ÷ jangkauan'],0),
+ Q('q03','S','Apa beda reach dan impressions?',['Keduanya sama saja','Reach = jumlah like; impressions = jumlah follower baru','Reach = jumlah akun unik yang melihat; impressions = total berapa kali konten tampil','Reach = tayangan berbayar; impressions = tayangan organik','Reach = jumlah klik; impressions = jumlah share'],2),
+ Q('q04','H','Iklan Rp1.500.000 menghasilkan 300.000 impressions. Berapa CPM-nya?',['Rp500','Rp15.000','Rp50.000','Rp5.000','Rp50'],3),
+ Q('q05','H','Anggaran iklan Rp2.000.000 menghasilkan 40 pembelian. Berapa CPA (biaya per akuisisi)?',['Rp40.000','Rp50.000','Rp80.000','Rp20.000','Rp5.000'],1),
+ Q('q06','H','Biaya iklan Rp1.000.000, omzet dari iklan Rp4.000.000. Berapa ROAS-nya?',['0,25','2','3','4 (400%)','5'],3),
+ Q('q07','H','Sebuah postingan menjangkau 8.000 akun dan mendapat 400 like, 60 komentar, 20 share, 120 save. Berapa ER berdasarkan jangkauan?',['5%','6%','12,5%','7,5%','10%'],3),
+ Q('q08','H','Iklan tayang 50.000 kali dan diklik 750 kali. Berapa CTR-nya?',['1,5%','0,15%','15%','7,5%','3%'],0),
+ Q('q09','P','Pada video pendek (Reels/TikTok), "hook" paling efektif diletakkan di…',['Akhir video','1–3 detik pertama','Tengah video','Caption saja','Setelah logo brand muncul di akhir'],1),
+ Q('q10','S','Urutan funnel pemasaran yang tepat adalah…',['Konversi → Kesadaran → Pertimbangan → Loyalitas','Loyalitas → Pertimbangan → Kesadaran → Konversi','Kesadaran → Pertimbangan → Konversi → Loyalitas','Kesadaran → Konversi → Pertimbangan → Loyalitas','Pertimbangan → Kesadaran → Loyalitas → Konversi'],2),
+ Q('q11','S','Tujuan kampanye: menambah kunjungan ke website toko online. Objective Meta Ads yang paling tepat adalah…',['Awareness','Engagement','App promotion','Traffic','Video views'],3),
+ Q('q12','S','Retargeting adalah…',['Menayangkan iklan ke orang yang pernah berinteraksi dengan brand atau website','Mengganti target pasar setiap bulan','Mengunggah ulang konten lama','Menghapus iklan yang gagal','Meniru target pasar kompetitor dengan konten serupa'],0),
+ Q('q13','S','Content pillar adalah…',['Jadwal jam posting harian','Beberapa tema utama konten yang diulang secara terencana','Tiang lampu untuk studio foto','Akun utama yang menjadi penopang akun-akun lain','Jumlah konten per minggu'],1),
+ Q('q14','S','A/B testing pada konten atau iklan berarti…',['Membuat dua akun berbeda','Menguji ke dua kota sekaligus','Membandingkan dua versi dengan satu perbedaan untuk melihat mana yang lebih efektif','Memposting konten yang sama dua kali','Membagi satu konten menjadi bagian A dan B lalu diposting bersambung'],2),
+ Q('q15','S','UGC (user generated content) adalah…',['Konten yang dibuat pelanggan/pengguna tentang brand','Konten buatan tim internal','Iklan berbayar di Google','Konten yang dibuat oleh agensi periklanan','Konten yang dibuat dengan AI'],0),
+ Q('q16','S','Cara paling tepat menentukan jam posting terbaik adalah…',['Mengikuti artikel di internet','Memposting sebanyak mungkin di semua jam','Selera admin','Melihat data insight jam aktif audiens akun sendiri','Mengikuti jam kerja kantor'],3),
+ Q('q17','P','Rasio aspek video untuk Reels/TikTok yang ideal adalah…',['21:9','16:9','1:1','4:3','9:16'],4),
+ Q('q18','E','Ada komentar negatif yang mulai viral tentang produk perusahaan. Respons pertama yang paling tepat…',['Tanggapi cepat dan sopan, akui keluhan, arahkan ke jalur pribadi, laporkan ke atasan','Hapus semua komentar negatif','Balas dan debat agar terlihat tegas','Diamkan sampai reda sendiri','Minta teman membanjiri kolom komentar dengan komentar positif'],0),
+ Q('q19','E','Menggunakan lagu populer di konten akun bisnis sebaiknya…',['Pakai lagu populer apa saja asal durasinya di bawah 30 detik','Pakai lagu apa pun asal sedang viral','Pakai musik dari pustaka resmi platform untuk bisnis atau musik berlisensi','Ambil dari YouTube lalu unggah ulang','Tidak masalah karena semua orang melakukannya'],2),
+ Q('q20','S','KPI yang paling tepat untuk kampanye awareness adalah…',['Jumlah pelanggan yang membeli ulang','Jumlah pembelian','ROAS','Jangkauan (reach) dan impressions','CPA'],3),
+ Q('q21','P','Teknik rule of thirds dalam fotografi berarti…',['Memotret tiga kali lalu pilih yang terbaik','Menempatkan objek utama pada garis atau titik potong sepertiga bingkai','Membagi waktu pemotretan menjadi tiga sesi','Memakai tiga lampu sekaligus','Mengurangi exposure sepertiga stop'],1),
+ Q('q22','P','Tiga pengaturan utama "exposure triangle" pada kamera adalah…',['Flash, tripod, reflektor','ISO, aperture, shutter speed','White balance, fokus, zoom','Resolusi, frame rate, bitrate','Kontras, saturasi, ketajaman'],1),
+ Q('q23','P','Agar hasil slow motion halus, video sebaiknya direkam di…',['24 fps lalu diperlambat','30 fps lalu dipercepat','Resolusi 4K tanpa memperhatikan fps','15 fps lalu diperlambat','60–120 fps lalu diperlambat saat editing'],4),
+ Q('q24','P','B-roll dalam produksi video adalah…',['Rekaman salah ambil (blooper)','Rekaman utama narasumber','Gulungan kabel cadangan','Footage pendukung yang disisipkan di atas narasi utama','Bagian akhir video'],3),
+ Q('q25','E','Penggunaan hashtag yang paling efektif adalah…',['Selalu 30 hashtag populer','Beberapa hashtag relevan yang sesuai niche dan audiens','Tanpa hashtag sama sekali','Hashtag yang sama untuk semua konten tanpa melihat topiknya','Hashtag acak yang sedang trending'],1)
 ];
 const RATE_COLS=['Pemula','Dasar','Cukup','Mahir','Ahli'];
 const RATE=[{id:'r_foto',t:'Fotografi produk/acara'},{id:'r_video',t:'Videografi (pengambilan gambar)'},{id:'r_edit',t:'Editing video'},{id:'r_desain',t:'Desain grafis'},{id:'r_copy',t:'Copywriting / caption'},{id:'r_ads',t:'Iklan berbayar (Meta/TikTok/Google Ads)'},{id:'r_data',t:'Analisis data insight'},{id:'r_strategi',t:'Menyusun strategi & kalender konten'}];
@@ -631,7 +631,7 @@ const SEDIA=[
  {id:'k7',t:'Menjaga kerahasiaan data perusahaan dan menandatangani NDA',wajib:1},
  {id:'k8',t:'Tidak memposting materi perusahaan di akun pribadi tanpa izin',wajib:1},
  {id:'k9',t:'Bertugas liputan/produksi di luar kantor atau di luar jam kerja bila dijadwalkan'},
- {id:'k10',t:'Mengikuti program MagangHub sampai selesai sesuai ketentuan (uang saku program, bukan gaji karyawan)',wajib:1},
+ {id:'k10',t:'Mengikuti program MagangHub sampai selesai sesuai ketentuan',wajib:1},
  {id:'k11',t:'Memakai perangkat pribadi (HP/laptop) untuk bekerja bila fasilitas kantor belum tersedia'},
  {id:'k12',t:'Bekerja dalam tim kecil dengan tugas beragam, tidak hanya satu bidang'}
 ];
@@ -649,7 +649,7 @@ const JUJUR=[
 const ALAT=['CapCut','Adobe Premiere Pro','After Effects','DaVinci Resolve','Final Cut Pro','VN','Adobe Lightroom','Adobe Photoshop','Canva','Figma','Adobe Illustrator','Meta Business Suite','Google Analytics'];
 const LEVELS=[
  {key:'diri',title:'Data Diri',short:'Identitas & kontak',mnt:6,badge:'Siap Melangkah',
-  intro:'Biodata ini wajib diisi sebelum psikotes Zoom ('+DEADLINE+'). Sekitar 35–45 menit, sebagian besar cukup diketuk. Jawaban tersimpan otomatis, jadi boleh dicicil di browser yang sama.',
+  intro:'Sekitar 35–45 menit, sebagian besar cukup diketuk. Jawaban tersimpan otomatis, jadi boleh dicicil di browser yang sama.',
   fields:[
    {id:'izin',label:'Saya sudah membaca penjelasan ini dan bersedia mengisi dengan jujur.',type:'check',req:1,full:1,asp:'ID',
     note:'🔒 Biodata ini dipakai Tim Asesor PT Distribusi Air Santri untuk seleksi posisi Digital Marketing program MagangHub. Jawaban terkunci (terenkripsi) dan hanya dibaca Tim Asesor & Direksi PT DAS. Yang ikut tercatat: lama pengisian tiap bagian dan berapa kali halaman ditinggalkan. Data disimpan paling lama 12 bulan.'},
@@ -661,9 +661,11 @@ const LEVELS=[
    {id:'tgl_lahir',label:'Tanggal lahir',type:'date',req:1,asp:'ID'},
    {id:'domisili',label:'Kota domisili saat ini',type:'text',req:1,asp:'ID',ph:'mis. Sidoarjo'},
    {id:'alamat',label:'Alamat tinggal sekarang',type:'text',req:1,full:1,asp:'ID',ph:'Jalan, RT/RW, kelurahan, kecamatan'},
+   {id:'tinggal_bersama',label:'Di alamat tersebut, Anda tinggal bersama siapa saja?',type:'textarea',req:1,full:1,asp:'ID',ph:'mis. ayah, ibu, dan 2 adik; atau kos sendiri; atau bersama paman dan bibi'},
    {id:'wa',label:'Nomor WhatsApp aktif',type:'tel',req:1,asp:'ID',ph:'mis. 081234567890'},
    {id:'email',label:'Email',type:'text',req:1,asp:'ID',ph:'nama@email.com'},
-   {id:'nikah',label:'Status pernikahan',type:'chips',opts:['Belum menikah','Menikah','Lainnya'],req:1,full:1,asp:'ID'},
+   {id:'anak_ke',label:'Anak ke-',type:'number',min:1,max:20,req:1,asp:'ID',ph:'mis. 2'},
+   {id:'saudara',label:'Dari berapa bersaudara',type:'number',min:1,max:20,req:1,asp:'ID',ph:'mis. 4'},
    {id:'sm_ig',label:'Instagram pribadi',type:'text',asp:'ID',ph:'@namaakun',hint:'Tulis nama akun (@...) atau link. Kosongkan bila tidak punya.',tag:'Akun media sosial pribadi'},
    {id:'sm_tiktok',label:'TikTok pribadi',type:'text',asp:'ID',ph:'@namaakun'},
    {id:'sm_yt',label:'YouTube',type:'text',asp:'ID',ph:'nama channel atau link'},
@@ -678,7 +680,6 @@ const LEVELS=[
    {id:'kampus',label:'Nama kampus',type:'text',req:1,asp:'PD'},
    {id:'lulus',label:'Tahun lulus',type:'number',req:1,asp:'PD',ph:'mis. 2025'},
    {id:'ipk',label:'IPK terakhir',type:'text',asp:'PD',ph:'mis. 3,45'},
-   {id:'status_mh',label:'Status Anda di program MagangHub',type:'chips',opts:['Sudah terdaftar resmi sebagai peserta MagangHub','Sedang proses pendaftaran','Belum terdaftar'],req:1,full:1,asp:'ID'},
    {id:'sertifikat',label:'Pelatihan/sertifikasi yang relevan (digital marketing, ads, fotografi, videografi, desain)',type:'textarea',full:1,asp:'PD',ph:'mis. Google Digital Garage 2025; Meta Blueprint; Kelas fotografi produk 2024'},
    {id:'organisasi',label:'Pengalaman organisasi/kepanitiaan yang paling relevan',type:'textarea',full:1,asp:'PD',ph:'mis. Divisi Pubdok BEM 2023–2024: mengelola IG kampus'}
   ]},
@@ -706,8 +707,7 @@ const LEVELS=[
    {id:'rate',label:'Nilai kemampuan Anda sendiri secara jujur',type:'matrix',rows:RATE,cols:RATE_COLS,req:1,full:1,asp:'SR',hint:'Akan dicocokkan dengan hasil tes dan tugas produksi, jadi pilih yang paling sesuai kenyataan.'}
   ]},
  {key:'dm',title:'Kompetensi Digital Marketing',short:'25 soal pilihan',mnt:15,badge:'Si Strategis',
-  intro:'25 soal tentang metrik, strategi, iklan, produksi foto/video, dan etika media sosial. Kerjakan sendiri tanpa mencari di internet; skor dipakai untuk seleksi. Ketuk satu jawaban yang paling tepat.',
-  trust:'Soal hitungan boleh memakai kalkulator. Jawab semua soal; tebakan lebih baik daripada kosong.',
+  intro:'25 soal tentang metrik, strategi, iklan, produksi foto/video, dan etika media sosial. Kerjakan sendiri tanpa kalkulator dan tanpa mencari di internet; skor dipakai untuk seleksi. Ketuk satu jawaban yang paling tepat.',
   fields:DMQ},
  {key:'komit',title:'Kesediaan & Komitmen',short:'Aturan & budaya kerja',mnt:6,badge:'Si Amanah',
   intro:'PT DAS adalah perusahaan yang sedang berkembang dengan budaya kerja islami. Jawab jujur: tidak ada gunanya mengaku bersedia bila sebenarnya tidak.',
@@ -719,15 +719,7 @@ const LEVELS=[
    {id:'kegiatan_detail',label:'Sebutkan kegiatannya dan jadwalnya',type:'text',req:1,full:1,asp:'KS',show:a=>a.kegiatan_lain&&a.kegiatan_lain!=='Tidak ada'},
    {id:'jujur',label:'Kebiasaan kecil: pilih yang paling sesuai dengan Anda',type:'matrix',rows:JUJUR,cols:JUJUR_COLS,req:1,full:1,asp:'JJ'},
    {id:'motivasi',label:'Mengapa Anda menginginkan posisi Digital Marketing di PT DAS?',type:'textarea',req:1,full:1,asp:'MT',minc:80},
-   {id:'rencana30',label:'Bila terpilih, apa yang akan Anda lakukan di 30 hari pertama untuk media sosial PT DAS?',type:'textarea',req:1,full:1,asp:'MT',minc:60}
-  ]},
- {key:'akhir',title:'Penutup',short:'Kesiapan tes',mnt:2,badge:'Siap Dites',
-  intro:'Hampir selesai. Setelah ini kode hasil terkirim otomatis ke Tim Asesor.',
-  fields:[
-   {id:'perangkat',label:'Perangkat untuk psikotes Zoom Sabtu',type:'chips',opts:['Laptop dengan kamera','Laptop + HP untuk kamera Zoom','HP saja'],req:1,full:1,asp:'ID'},
-   {id:'mulai',label:'Bila terpilih, kapan Anda bisa mulai?',type:'chips',opts:['Siap kapan saja','Dalam 1 minggu','Lebih dari 1 minggu'],req:1,full:1,asp:'KS'},
-   {id:'sumber',label:'Dari mana Anda mengetahui lowongan ini?',type:'chips',opts:['Portal MagangHub','Media sosial PT DAS','Teman/keluarga','Kampus','Lainnya'],req:1,full:1,asp:'ID'},
-   {id:'pesan',label:'Hal lain yang ingin Anda sampaikan kepada Tim Asesor (opsional)',type:'textarea',full:1,asp:'MT'},
+   {id:'rencana30',label:'Bila terpilih, apa yang akan Anda lakukan di 30 hari pertama untuk media sosial PT DAS?',type:'textarea',req:1,full:1,asp:'MT',minc:60},
    {id:'benar',label:'Saya menyatakan seluruh data dan karya yang saya lampirkan adalah benar dan milik/hasil kerja saya sendiri.',type:'check',req:1,full:1,asp:'ID'}
   ]}
 ];
@@ -977,7 +969,7 @@ function fieldHTML(f){
   const scene=f.scene?`<div class="scene">${esc(f.scene)}</div>`:'';
   switch(f.type){
     case 'text':case 'tel':case 'number':case 'date':
-      return `<div class="${cls}" data-wrap="${f.id}">${tag}<label for="f_${f.id}">${esc(f.label)}${req}</label>${hint}<input class="in" id="f_${f.id}" data-f="${f.id}" type="${f.type}" ${f.type==='number'?'inputmode="numeric" min="1990" max="2026"':''} placeholder="${esc(f.ph||'')}" value="${esc(v||'')}" autocomplete="off"></div>`;
+      return `<div class="${cls}" data-wrap="${f.id}">${tag}<label for="f_${f.id}">${esc(f.label)}${req}</label>${hint}<input class="in" id="f_${f.id}" data-f="${f.id}" type="${f.type}" ${f.type==='number'?`inputmode="numeric" min="${f.min??1990}" max="${f.max??2026}"`:''} placeholder="${esc(f.ph||'')}" value="${esc(v||'')}" autocomplete="off"></div>`;
     case 'textarea':{const cnt=f.minc?`<span class="cnt ${lenOf(v)>=f.minc?'ok':''}" id="cnt_${f.id}">${esc(cntTxt(f,v))}</span>`:'';
       return `<div class="${cls}" data-wrap="${f.id}">${tag}<label for="f_${f.id}">${esc(f.label)}${req}</label>${hint}<textarea class="in" id="f_${f.id}" data-f="${f.id}" maxlength="2000" placeholder="${esc(f.ph||'')}">${esc(v||'')}</textarea>${cnt}${f.skip?`<button type="button" class="skipbtn" data-skip="${f.id}">Lewati: belum ingin cerita</button>`:''}</div>`}
     case 'photo':return photoFieldHTML(f,cls,req,v);
@@ -1146,10 +1138,10 @@ function kesediaan(a){const v=a.sedia||{};const tolak=SEDIA.filter(r=>v[r.id]===
 function kejujuran(a){const v=a.jujur||{};const lie=JUJUR.filter(j=>j.lie&&v[j.id]===0).length;return {lie,flag:lie>=3}}
 function selfRate(a){const v=a.rate||{};const xs=RATE.map(r=>v[r.id]).filter(x=>x!=null);return xs.length?xs.reduce((s,x)=>s+x,0)/xs.length:0}
 function komit(a){const k=kesediaan(a),j=kejujuran(a);let n=100-k.gugur.length*30-k.cat.length*8-(j.flag?10:0);
-  n-=(2-(scOf(a,'setelah')??2))*12;n-=(2-(scOf(a,'kegiatan_lain')??2))*8;if(a.mulai==='Lebih dari 1 minggu')n-=6;
+  n-=(2-(scOf(a,'setelah')??2))*12;n-=(2-(scOf(a,'kegiatan_lain')??2))*8;
   n=Math.max(0,Math.min(100,n));return {n,lv:k.gugur.length?'Tidak memenuhi':n>=80?'Kuat':n>=60?'Cukup':'Lemah'}}
 function syarat(a){const L=[];if(a.jenjang&&!['S1','D4','S2'].includes(a.jenjang))L.push('Pendidikan '+a.jenjang+' (posisi ini untuk sarjana)');
-  if(a.status_mh==='Belum terdaftar')L.push('Belum terdaftar MagangHub');if(a.status_mh==='Sedang proses pendaftaran')L.push('Status MagangHub masih proses');
+  
   if(a.kegiatan_lain==='Ada, terikat jadwal tetap')L.push('Kegiatan lain terikat jadwal: '+(a.kegiatan_detail||'—'));
   if(a.setelah==='Mungkin mencari peluang lain di tengah jalan')L.push('Berpotensi tidak menuntaskan magang');return L}
 function gate(a){const k=kesediaan(a),s=syarat(a),j=kejujuran(a),d=dmScore(a),sr=selfRate(a);
@@ -1322,7 +1314,7 @@ function renderList(){const total=LEVELS.reduce((s,l)=>s+l.mnt,0);let no=0;
     <li><b>Portofolio (0–100)</b>: lama pengalaman 20 · jumlah akun 10 · follower terbesar 10 · iklan berbayar 15 · bukti hasil kampanye (≥120 huruf dan memuat angka) 15 · link portofolio 10 · link foto & video 10 · aplikasi dikuasai 10.</li>
     <li><b>Kompetensi DM (0–100)</b>: ${DMQ.length} soal, 4 kelompok (${Object.values(DMCAT).join(', ')}). ≥80 Sangat baik · 65–79 Baik · 50–64 Cukup · &lt;50 Kurang.</li>
     <li><b>Produksi (0–100)</b>: aplikasi video & foto, perlengkapan, 6 soal produksi, dan penilaian diri foto/video/editing.</li>
-    <li><b>Komitmen (0–100)</b>: kesediaan, sikap bila belum diangkat, kegiatan lain, waktu mulai, dan skala keinginan tampil baik.</li>
+    <li><b>Komitmen (0–100)</b>: kesediaan, sikap bila belum diangkat, kegiatan lain, dan skala keinginan tampil baik.</li>
     <li><b>Nilai biodata</b> = 40% portofolio + 35% kompetensi DM + 15% produksi + 10% komitmen. Dipakai bersama nilai Psikotes untuk memilih 8 peserta Sabtu sore.</li>
     <li><b>Verifikasi</b> (bukan gugur): C1 keinginan tampil baik (≥3 dari 5), C2 klaim kemampuan tinggi tetapi skor DM &lt;50, C3 link karya tidak valid.</li></ul></div>
    <h3>Daftar pertanyaan</h3>
