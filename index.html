@@ -1361,7 +1361,7 @@ try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}ca
 (function(){const d=store.get(DRAFT_KEY,null);if(d&&d.a&&Object.keys(d.a).length>1&&!location.hash){setTimeout(()=>toast(d.done?'Selamat datang kembali. Kode hasil Anda masih tersimpan di bawah.':'Selamat datang kembali. Jawaban Anda tersimpan, silakan lanjutkan dari Pos '+((d.lvl||0)+1)+'.'),900)}})();
 
 /* ══════════ KIRIM OTOMATIS KE ASESOR ══════════ */
-const SUBMIT_URL="";const SENT_KEY='dasdm26_bio_sent';
+const SUBMIT_URL="https://script.google.com/macros/s/AKfycby-31nCy5FSCSeBJsxYm0CPsmm-qowm5B1BNsGNqYki16jWqdRzuqSRSqrbLVh59YDHzw/exec";const SENT_KEY='dasdm26_bio_sent';
 const sha256hex=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(x=>x.toString(16).padStart(2,'0')).join('');
 const codeId=c=>c.length+':'+c.slice(-24);
 function autoUI(st,msg){const b=$('#autoSt'),man=$('#manualSend'),sm=$('#btnShowManual');if(!b)return;b.hidden=false;b.className='autost '+st;b.innerHTML=msg;
