@@ -673,7 +673,7 @@ const LEVELS=[
    {id:'sm_lain',label:'Akun lain (Facebook, X, Threads, Behance, dll.)',type:'text',asp:'ID'}
   ]},
  {key:'studi',title:'Pendidikan & Pelatihan',short:'Riwayat belajar',mnt:4,badge:'Si Pembelajar',
-  intro:'Posisi ini ditujukan untuk lulusan sarjana. Isi sesuai ijazah terakhir.',
+  intro:'Posisi ini ditujukan untuk lulusan D3/S1 atau sederajat. Isi sesuai ijazah terakhir.',
   fields:[
    {id:'jenjang',label:'Pendidikan terakhir',type:'chips',opts:['S1','D4','D3','S2','SMA/SMK'],req:1,full:1,asp:'PD'},
    {id:'jurusan',label:'Jurusan / program studi',type:'text',req:1,asp:'PD',ph:'mis. Ilmu Komunikasi'},
@@ -1140,14 +1140,13 @@ function selfRate(a){const v=a.rate||{};const xs=RATE.map(r=>v[r.id]).filter(x=>
 function komit(a){const k=kesediaan(a),j=kejujuran(a);let n=100-k.gugur.length*30-k.cat.length*8-(j.flag?10:0);
   n-=(2-(scOf(a,'setelah')??2))*12;n-=(2-(scOf(a,'kegiatan_lain')??2))*8;
   n=Math.max(0,Math.min(100,n));return {n,lv:k.gugur.length?'Tidak memenuhi':n>=80?'Kuat':n>=60?'Cukup':'Lemah'}}
-function syarat(a){const L=[];if(a.jenjang&&!['S1','D4','S2'].includes(a.jenjang))L.push('Pendidikan '+a.jenjang+' (posisi ini untuk sarjana)');
+function syarat(a){const L=[];if(a.jenjang&&/SMA|SMK/.test(a.jenjang))L.push('Pendidikan '+a.jenjang+' (posisi ini untuk lulusan D3/S1)');
   
   if(a.kegiatan_lain==='Ada, terikat jadwal tetap')L.push('Kegiatan lain terikat jadwal: '+(a.kegiatan_detail||'—'));
   if(a.setelah==='Mungkin mencari peluang lain di tengah jalan')L.push('Berpotensi tidak menuntaskan magang');return L}
 function gate(a){const k=kesediaan(a),s=syarat(a),j=kejujuran(a),d=dmScore(a),sr=selfRate(a);
   const items=[
    {k:'G1',n:'Menolak ketentuan wajib',on:k.gugur.length>0,ev:k.gugur.length?k.gugur.map(r=>r.t).join(' · '):'Bersedia pada semua ketentuan wajib',gugur:1},
-   {k:'G2',n:'Bukan lulusan sarjana',on:!!a.jenjang&&!['S1','D4','S2'].includes(a.jenjang),ev:'Pendidikan: '+(a.jenjang||'—'),gugur:1},
    {k:'C1',n:'Keinginan tampil baik',on:j.flag,ev:j.lie+'/5 pernyataan terlalu sempurna diakui (batas 3). Baca laporan diri dengan hati-hati.'},
    {k:'C2',n:'Klaim kemampuan melebihi bukti',on:sr>=2.75&&d.n<50,ev:'Penilaian diri rata-rata '+RATE_COLS[Math.round(sr)]+' tetapi skor kompetensi '+d.n+'/100'},
    {k:'C3',n:'Portofolio tanpa link yang bisa dibuka',on:!isURL(a.link_porto)||(!isURL(a.link_foto)&&!isURL(a.link_video)),ev:'Link portofolio/foto/video tidak berformat https://'}];
@@ -1248,7 +1247,7 @@ function renderDetail(R){const D=roomData();const e=D.find(x=>x.id===roomSel);if
     ${okFoto(a.foto)?`<div class="meta noprint" style="margin-top:6px"><button type="button" class="linkbtn" id="bFoto">Unduh foto</button></div>`:''}</div><div class="mixbig"><b>${N.n}</b><small>Nilai biodata</small></div></div>
    <section class="card sec anl"><h3><span class="num">R</span>Ringkasan untuk Direksi</h3><p class="narasi">${esc(narasi(a))}</p>
     <div class="kgrid"><div><small>Portofolio & pengalaman</small><b>${N.p.n}/100</b><span>${esc(N.p.lv)}</span></div><div><small>Kompetensi digital marketing</small><b>${N.d.n}/100</b><span>${N.d.ok} dari ${N.d.tot} benar · ${esc(N.d.lv)}</span></div><div><small>Produksi foto & video</small><b>${N.pr.n}/100</b><span>${N.pr.vid} aplikasi video · ${N.pr.fot} aplikasi foto</span></div><div><small>Kesediaan & komitmen</small><b>${N.k.n}/100</b><span>${esc(N.k.lv)}</span></div></div>
-    <p class="small-m">Nilai biodata = 40% portofolio + 35% kompetensi DM + 15% produksi + 10% komitmen. Menolak ketentuan wajib atau bukan sarjana = tidak memenuhi syarat, apa pun nilainya.</p></section>
+    <p class="small-m">Nilai biodata = 40% portofolio + 35% kompetensi DM + 15% produksi + 10% komitmen. Menolak ketentuan wajib = tidak memenuhi syarat, apa pun nilainya. Lulusan D3 dan S1 diperlakukan sama.</p></section>
    <div class="probe"><h3>Bahan pendalaman untuk wawancara</h3><ul>${probes(a).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
    <div class="hl"><div class="card"><h3>Syarat & verifikasi</h3>${g.items.map(i=>`<div class="gi"><span class="d ${i.on?'on':''}"></span><div><b>${i.k} · ${esc(i.n)}</b><small>${esc(i.ev)}</small></div><span class="pill-s"${i.on?` style="background:${i.gugur?'#B3121F':'var(--warn)'};color:#fff;border-color:transparent"`:''}>${i.on?(i.gugur?'Gugur':'Cek'):'Aman'}</span></div>`).join('')}
      <h4 style="margin:14px 0 6px">Kesediaan pada ketentuan</h4><ul style="margin:0;padding-left:18px">${SEDIA.map(r=>{const v=(a.sedia||{})[r.id];return `<li>${esc(r.t)}${r.wajib?' <small>(wajib)</small>':''}: <b style="color:${v===1?'#B3121F':'#1F7A3A'}">${v==null?'—':SEDIA_COLS[v]}</b></li>`}).join('')}</ul></div>
